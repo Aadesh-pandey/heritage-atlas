@@ -1,0 +1,635 @@
+{
+ "sources": {
+  "jp_hist": {
+   "title": "History (Jaunpur)",
+   "publisher": "District Administration Jaunpur",
+   "url": "https://jaunpur.nic.in/history/"
+  },
+  "jp_isd": {
+   "title": "District Level Information of Jaunpur (Uttar Pradesh)",
+   "publisher": "India Stat Districts (secondary compilation of Census 2011)",
+   "url": "https://www.indiastatdistricts.com/uttarpradesh/jaunpur-district"
+  },
+  "jp_c11": {
+   "title": "Jaunpur District - Population",
+   "publisher": "census2011.co.in (secondary; reproduces Census of India 2011 figures)",
+   "url": "https://census2011.co.in/census/district/565-jaunpur.html"
+  },
+  "jp_vi": {
+   "title": "Jaunpur District, Uttar Pradesh",
+   "publisher": "villageinfo.in (secondary; based on Census 2011)",
+   "url": "https://villageinfo.in/uttar-pradesh/jaunpur/"
+  },
+  "lhi": {
+   "title": "Jaunpur: Seat of the Sharqi Sultanate",
+   "publisher": "Live History India",
+   "url": "https://livehistoryindia.com/story/amazing-india/jaunpur-seat-of-the-sharqui-sultanate"
+  },
+  "mw": {
+   "title": "Jaunpur Sultanate",
+   "publisher": "Mintage World",
+   "url": "https://www.mintageworld.com/history/detail/18-jaunpur-sultanate"
+  },
+  "nios": {
+   "title": "Senior Secondary History, Lesson 11",
+   "publisher": "National Institute of Open Schooling (Government of India)",
+   "url": "https://www.nios.ac.in/media/documents/SrSec315NEW/315_LG_E/315_LG_E_L11.pdf"
+  },
+  "jp_book": {
+   "title": "Shiraz-i Hind: A History of Jaunpur Sultanate (2017), list of illustrations",
+   "publisher": "academia.edu",
+   "url": "https://www.academia.edu/36986170"
+  },
+  "pr_demo": {
+   "title": "Demography (prints 59,54,390; Census tables give 5,954,391)",
+   "publisher": "District Administration Prayagraj",
+   "url": "https://allahabad.nic.in/demography"
+  },
+  "pr_div": {
+   "title": "Division - At a Glance",
+   "publisher": "Prayagraj Division (Government of Uttar Pradesh)",
+   "url": "https://prayagrajdivision.nic.in/?p=7011"
+  },
+  "pr_hist": {
+   "title": "History",
+   "publisher": "District Administration Prayagraj",
+   "url": "https://prayagraj.nic.in/history/"
+  },
+  "pr_hist2": {
+   "title": "History (timeline)",
+   "publisher": "District Administration Prayagraj",
+   "url": "https://prayagraj.nic.in/?p=2733"
+  },
+  "pr_places": {
+   "title": "Places of Interest",
+   "publisher": "District Administration Prayagraj",
+   "url": "https://prayagraj.nic.in/?p=2809"
+  },
+  "pr_press": {
+   "title": "Inscription of Kumbh Mela on the Representative List of Intangible Cultural Heritage of Humanity (7 Dec 2017)",
+   "publisher": "District Administration Prayagraj",
+   "url": "https://prayagraj.nic.in/inscription-of-kumbh-mela-on-the-representative-list-of-intangible-cultural-heritage-of-humanity/"
+  },
+  "kumbh_hist": {
+   "title": "History",
+   "publisher": "Kumbh Mela, Government of Uttar Pradesh",
+   "url": "https://kumbh.gov.in/en/history"
+  },
+  "ib": {
+   "title": "Prayagraj",
+   "publisher": "Incredible India, Ministry of Tourism",
+   "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/prayagraj"
+  },
+  "unesco": {
+   "title": "Kumbh Mela (element 01258)",
+   "publisher": "UNESCO Intangible Cultural Heritage",
+   "url": "https://ich.unesco.org/en/rl/kumbh-mela-01258"
+  },
+  "unesco_dec": {
+   "title": "Decision 12.COM 11.B.12",
+   "publisher": "UNESCO Intergovernmental Committee",
+   "url": "https://ich.unesco.org/en/decisions/12.COM/11.B.12"
+  },
+  "pr_vi": {
+   "title": "Prayagraj District, Uttar Pradesh",
+   "publisher": "villageinfo.in (secondary; based on Census 2011)",
+   "url": "https://villageinfo.in/uttar-pradesh/prayagraj/"
+  },
+  "pr_isd": {
+   "title": "District Level Information of Prayagraj (Allahabad)",
+   "publisher": "India Stat Districts (secondary compilation of Census 2011)",
+   "url": "https://www.indiastatdistricts.com/uttarpradesh/prayagraj-allahabad-district"
+  },
+  "lok": {
+   "title": "Lok Sabha Unstarred Question No. 91: Industrial Activities in Jaunpur District (7 Dec 2022)",
+   "publisher": "Ministry of Commerce and Industry, Government of India",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/1467812/1/AU91.pdf"
+  },
+  "pr_anand": {
+   "title": "Anand Bhawan",
+   "publisher": "District Administration Prayagraj",
+   "url": "https://prayagraj.nic.in/?p=24255"
+  },
+  "pr_anand_tp": {
+   "title": "Anand Bhawan (tourist place)",
+   "publisher": "District Administration Prayagraj",
+   "url": "https://prayagraj.nic.in/tourist-place/anand-bhawan/"
+  },
+  "ib_anand": {
+   "title": "Anand Bhawan",
+   "publisher": "Incredible India, Ministry of Tourism",
+   "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/prayagraj/anand-bhawan"
+  },
+  "nri_swaraj": {
+   "title": "Swaraj Bhawan",
+   "publisher": "Government of Uttar Pradesh (nri.up.gov.in)",
+   "url": "https://nri.up.gov.in/en/article/swaraj-bhawan"
+  },
+  "ib_heritage": {
+   "title": "Prayagraj heritage",
+   "publisher": "Incredible India, Ministry of Tourism",
+   "url": "https://prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/prayagraj/heritage.html"
+  },
+  "ib_pilgrim": {
+   "title": "Pilgrimage through time: Allahabad's heritage and spiritual resonance",
+   "publisher": "Incredible India, Ministry of Tourism",
+   "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/prayagraj/pilgrimage-through-time-allahabads-heritage-and-spiritual-resonance"
+  },
+  "pmo_nehru": {
+   "title": "Shri Jawaharlal Nehru",
+   "publisher": "Prime Minister's Office, Government of India",
+   "url": "https://www.pmindia.gov.in/en/former-prime-minister/shri-jawaharlal-nehru/"
+  },
+  "bio": {
+   "title": "Jawaharlal Nehru",
+   "publisher": "Biography.com (A&E Networks)",
+   "url": "https://www.biography.com/political-figure/jawaharlal-nehru"
+  },
+  "wiki_places": {
+   "title": "List of tourist attractions in Prayagraj",
+   "publisher": "Wikipedia (secondary)",
+   "url": "https://en.wikipedia.org/wiki/Places_of_interest_in_Allahabad"
+  },
+  "wiki_jp": {
+   "title": "Jaunpur, Uttar Pradesh (coordinates)",
+   "publisher": "Wikipedia (secondary)",
+   "url": "https://en.wikipedia.org/wiki/Jaunpur,_Uttar_Pradesh"
+  },
+  "wiki_pr": {
+   "title": "Prayagraj (coordinates)",
+   "publisher": "Wikipedia (secondary)",
+   "url": "https://en.wikipedia.org/wiki/Prayagraj"
+  },
+  "wiki_anand": {
+   "title": "Anand Bhavan (coordinates)",
+   "publisher": "Wikipedia (secondary)",
+   "url": "https://en.wikipedia.org/wiki/Anand_Bhawan"
+  },
+  "wiki_swaraj": {
+   "title": "Swaraj Bhavan (coordinates)",
+   "publisher": "Wikipedia (secondary)",
+   "url": "https://en.wikipedia.org/wiki/Swaraj_Bhavan"
+  }
+ },
+ "districts": [
+  {
+   "state_slug": "uttar-pradesh",
+   "slug": "jaunpur",
+   "headquarters": "Jaunpur",
+   "area_km2": 4038,
+   "population": 4494204,
+   "census_year": 2011,
+   "overview": "Jaunpur is a district in the Varanasi division of Uttar Pradesh. Its headquarters is the city of Jaunpur on the Gomti river, which became the capital of the Sharqi sultanate in the late 14th century.",
+   "src": [
+    "jp_isd",
+    "jp_c11",
+    "lhi",
+    "wiki_jp"
+   ],
+   "events": [
+    {
+     "era": "medieval",
+     "year_start": 1359,
+     "period_label": "Mid-14th century (1359 in many references)",
+     "title": "City of Jaunpur founded",
+     "description": "Firoz Shah Tughlaq, the Delhi Sultan, is credited with founding the city and naming it after his cousin Muhammad bin Tughlaq, whose given name was Jauna Khan. The district website tells the city's origins differently, so treat the exact date as approximate.",
+     "class": "interpretation",
+     "src": [
+      "lhi",
+      "mw"
+     ]
+    },
+    {
+     "era": "medieval",
+     "year_start": 1194,
+     "period_label": "1194",
+     "title": "Qutb-ud-din Aibak attacks Mandev (Jafrabad)",
+     "description": "The district website records that Aibak attacked Mandev, identified there with present-day Jafrabad, defeated the local ruler Udaypal, left authority with a local appointee and moved on towards Benares.",
+     "class": "verified_fact",
+     "src": [
+      "jp_hist"
+     ]
+    },
+    {
+     "era": "medieval",
+     "year_start": 1393,
+     "year_end": 1394,
+     "period_label": "1393-1394",
+     "title": "Malik Sarwar founds the Sharqi dynasty at Jaunpur",
+     "description": "Malik Sarwar was sent to govern the eastern provinces with the title Malik-us-Sharq, made Jaunpur his capital and founded the Sharqi dynasty. Sources give 1393 for his appointment and 1394 for his break from Delhi.",
+     "class": "verified_fact",
+     "src": [
+      "jp_hist",
+      "lhi",
+      "nios"
+     ]
+    },
+    {
+     "era": "medieval",
+     "year_start": 1408,
+     "period_label": "1408",
+     "title": "Atala Masjid completed",
+     "description": "The Atala Masjid was completed in 1408 under the Sharqi ruler Ibrahim Shah. Sources differ on when its construction began.",
+     "class": "verified_fact",
+     "src": [
+      "jp_hist",
+      "lhi"
+     ]
+    },
+    {
+     "era": "medieval",
+     "year_start": 1484,
+     "year_end": 1525,
+     "period_label": "1484-1525",
+     "title": "Lodi rule at Jaunpur",
+     "description": "Bahlul Lodi's attack in 1484 forced the last Sharqi ruler, Husain Shah, to flee. The district website dates Lodi rule at Jaunpur from 1484 to 1525.",
+     "class": "verified_fact",
+     "src": [
+      "jp_hist",
+      "nios"
+     ]
+    },
+    {
+     "era": "medieval",
+     "year_start": 1567,
+     "period_label": "1567",
+     "title": "Akbar suppresses a rebellion near Jaunpur",
+     "description": "According to the district website, Akbar marched in person against the rebel Ali Quli Khan, who was killed in the fighting. Akbar then appointed Munim Khan as ruler and returned.",
+     "class": "verified_fact",
+     "src": [
+      "jp_hist"
+     ]
+    },
+    {
+     "era": "medieval",
+     "year_start": 1722,
+     "period_label": "1722",
+     "title": "Jaunpur passes to the Nawab of Awadh",
+     "description": "After about a century and a half under the Mughals, the district website says Jaunpur was given to the Nawab of Awadh in 1722.",
+     "class": "verified_fact",
+     "src": [
+      "jp_hist"
+     ]
+    },
+    {
+     "era": "modern",
+     "year_start": 1775,
+     "period_label": "1775",
+     "title": "Jaunpur and Benares pass to the English",
+     "description": "The district website says that in 1775 Jaunpur, together with Benares, passed from the ruler of Benares to the English.",
+     "class": "verified_fact",
+     "src": [
+      "jp_hist"
+     ]
+    },
+    {
+     "era": "modern",
+     "year_start": 1818,
+     "period_label": "1818",
+     "title": "First Deputy Collectorate established",
+     "description": "A Deputy Collectorate was set up at Jaunpur in 1818 and later became a separate district, according to the district website.",
+     "class": "verified_fact",
+     "src": [
+      "jp_hist"
+     ]
+    }
+   ],
+   "monuments": [
+    {
+     "name": "Atala Masjid",
+     "kind": "mosque",
+     "built_period": "Completed 1408",
+     "description": "A mosque of the Sharqi period, completed in 1408 under Ibrahim Shah.",
+     "class": "verified_fact",
+     "src": [
+      "jp_hist",
+      "lhi"
+     ]
+    },
+    {
+     "name": "Jama Masjid",
+     "kind": "mosque",
+     "built_period": "Begun under Ibrahim Shah; completed under Husain Shah",
+     "description": "The district website says Ibrahim Shah began the Jama Masjid (and a Bari Masjid) and Husain Shah completed them.",
+     "class": "verified_fact",
+     "src": [
+      "jp_hist"
+     ]
+    },
+    {
+     "name": "Shahi Pul (Shahi Bridge)",
+     "kind": "other",
+     "built_period": "Reign of Akbar",
+     "description": "A bridge at Jaunpur that the district website says was built during Akbar's reign.",
+     "class": "verified_fact",
+     "src": [
+      "jp_hist"
+     ]
+    },
+    {
+     "name": "Shahi Qila (Jaunpur Fort)",
+     "kind": "fort",
+     "built_period": "14th century (Tughlaq era)",
+     "description": "A fort at Jaunpur. A published history of the Sharqi sultanate attributes its main gate to Firoz Shah Tughlaq.",
+     "class": "interpretation",
+     "src": [
+      "jp_book"
+     ]
+    }
+   ],
+   "culture": [
+    {
+     "topic": "language",
+     "title": "Languages",
+     "description": "Hindi is the main language of the district, and Bhojpuri is also spoken (Census 2011 compilations).",
+     "class": "verified_fact",
+     "src": [
+      "jp_isd",
+      "jp_vi"
+     ]
+    },
+    {
+     "topic": "art",
+     "title": "Learning and the arts under the Sharqis",
+     "description": "The district administration describes the Sharqi period as one in which Jaunpur rose in education, culture, music, art and literature, with notable Hindu-Muslim harmony.",
+     "class": "interpretation",
+     "src": [
+      "jp_hist"
+     ]
+    },
+    {
+     "topic": "industry",
+     "title": "Industrial estates and registered units",
+     "description": "In a Lok Sabha reply of 7 December 2022 the Government of India said Jaunpur has five mini and major industrial estates covering 26.656 acres, plus the Satharia Industrial Development Authority on 508 acres. Udyam registration records listed 18,573 units employing 1,61,601 people.",
+     "class": "verified_fact",
+     "src": [
+      "lok"
+     ]
+    },
+    {
+     "topic": "fact",
+     "title": "Known as Shiraz-i Hind",
+     "description": "Jaunpur is known as Shiraz-i Hind, 'the Shiraz of India'. A 2017 history of the Jaunpur sultanate carries the name in its title and lists a Shiraz-i Hind Mahotsava held at Jaunpur.",
+     "class": "verified_fact",
+     "src": [
+      "jp_book"
+     ]
+    }
+   ],
+   "tourism": [],
+   "personalities": [
+    {
+     "name": "Malik Sarwar",
+     "category": "Ruler, founder of the Sharqi dynasty",
+     "summary": "Sent to govern the eastern provinces with the title Malik-us-Sharq, he made Jaunpur his capital and founded the Sharqi dynasty. The district website says he died in 1398.",
+     "class": "verified_fact",
+     "src": [
+      "jp_hist",
+      "lhi"
+     ]
+    },
+    {
+     "name": "Ibrahim Shah Sharqi",
+     "category": "Ruler",
+     "summary": "A Sharqi sultan who ruled Jaunpur for 34 years from 1402. The district website describes him as an able ruler who followed a policy of goodwill towards Hindus; the Atala Masjid was completed under him in 1408.",
+     "class": "verified_fact",
+     "src": [
+      "jp_hist",
+      "nios"
+     ]
+    }
+   ],
+   "lat": 25.73,
+   "lng": 82.68
+  },
+  {
+   "state_slug": "uttar-pradesh",
+   "slug": "prayagraj",
+   "headquarters": "Prayagraj",
+   "area_km2": 5482,
+   "population": 5954391,
+   "census_year": 2011,
+   "overview": "Prayagraj, formerly Allahabad, is a district of Uttar Pradesh in the Prayagraj division. The city lies at the Sangam, the confluence of the Ganga and Yamuna rivers, and is one of the places where the Kumbh Mela is held.",
+   "src": [
+    "pr_demo",
+    "pr_div",
+    "ib",
+    "wiki_pr"
+   ],
+   "events": [
+    {
+     "era": "ancient",
+     "year_start": -600,
+     "period_label": "c. 600 BCE",
+     "title": "A kingdom covers part of the present district",
+     "description": "The official Kumbh Mela website says a kingdom covered part of what is now Prayagraj district around 600 BCE.",
+     "class": "interpretation",
+     "src": [
+      "kumbh_hist"
+     ]
+    },
+    {
+     "era": "ancient",
+     "period_label": "Mauryan and Sunga periods",
+     "title": "Mauryan and Sunga remains in the district",
+     "description": "Mauryan antiquities have been excavated at Bhita, and the official Kumbh Mela website notes Sunga-period artefacts found across the district.",
+     "class": "verified_fact",
+     "src": [
+      "kumbh_hist"
+     ]
+    },
+    {
+     "era": "medieval",
+     "year_start": 1575,
+     "period_label": "1575 (other histories give 1574-1584)",
+     "title": "Akbar founds Illahabas",
+     "description": "Akbar founded an imperial city at the Sangam called Illahabas, later Allahabad. The district website dates this to 1575, while other histories place the city and fort between 1574 and 1584.",
+     "class": "verified_fact",
+     "src": [
+      "pr_hist",
+      "kumbh_hist"
+     ]
+    },
+    {
+     "era": "modern",
+     "year_start": 1801,
+     "period_label": "1801",
+     "title": "The city passes to the British",
+     "description": "The district website says the British history of the city began in 1801, when the Nawab of Oudh ceded it. The British army used the fort for military purposes.",
+     "class": "verified_fact",
+     "src": [
+      "pr_hist2"
+     ]
+    },
+    {
+     "era": "modern",
+     "year_start": 2017,
+     "period_label": "7 December 2017",
+     "title": "UNESCO inscribes the Kumbh Mela",
+     "description": "UNESCO's Intergovernmental Committee inscribed the Kumbh Mela on the Representative List of the Intangible Cultural Heritage of Humanity. The festival is held in four Indian cities, Prayagraj among them.",
+     "class": "verified_fact",
+     "src": [
+      "unesco",
+      "unesco_dec",
+      "pr_press"
+     ]
+    },
+    {
+     "era": "modern",
+     "year_start": 1870,
+     "period_label": "1870",
+     "title": "Alfred Park is laid out",
+     "description": "Incredible India says the 133-acre park, now Chandra Shekhar Azad Park, was established in 1870 and is believed to commemorate Prince Alfred's visit to the city.",
+     "class": "interpretation",
+     "src": [
+      "ib_heritage",
+      "ib_pilgrim"
+     ]
+    },
+    {
+     "era": "modern",
+     "year_start": 1931,
+     "period_label": "1931",
+     "title": "Chandra Shekhar Azad dies in Alfred Park",
+     "description": "During the independence struggle the revolutionary Chandra Shekhar Azad ended his life in the park rather than be captured by British forces. The park was later renamed after him.",
+     "class": "verified_fact",
+     "src": [
+      "ib_pilgrim",
+      "wiki_places"
+     ]
+    }
+   ],
+   "monuments": [
+    {
+     "name": "Allahabad Fort",
+     "kind": "fort",
+     "built_period": "16th century",
+     "description": "A fort built by the Mughal emperor Akbar at the Sangam. Incredible India lists the Ashoka Pillar and the Patalpuri Temple as part of it.",
+     "class": "verified_fact",
+     "src": [
+      "ib",
+      "pr_hist"
+     ]
+    },
+    {
+     "name": "Anand Bhawan",
+     "kind": "museum",
+     "built_period": "1930s (sources differ)",
+     "description": "A historic house museum belonging to the Nehru family, per the district website. Incredible India says it became the family's residence in the 1930s, when Swaraj Bhawan became the Congress headquarters.",
+     "class": "verified_fact",
+     "src": [
+      "pr_anand",
+      "ib_anand",
+      "wiki_anand"
+     ],
+     "lat": 25.459376,
+     "lng": 81.8599815
+    },
+    {
+     "name": "Swaraj Bhawan",
+     "kind": "building",
+     "built_period": null,
+     "description": "A palatial mansion owned by Motilal Nehru and the ancestral home of the Nehru family, which became a centre of the Indian independence movement. The district website notes that Indira Gandhi was born here.",
+     "class": "verified_fact",
+     "src": [
+      "nri_swaraj",
+      "pr_anand_tp",
+      "wiki_swaraj"
+     ],
+     "lat": 25.460097,
+     "lng": 81.860599
+    },
+    {
+     "name": "Chandra Shekhar Azad Park",
+     "kind": "other",
+     "built_period": "1870",
+     "description": "A 133-acre park, earlier known as Alfred Park, renamed after the freedom fighter Chandra Shekhar Azad.",
+     "class": "verified_fact",
+     "src": [
+      "ib_heritage",
+      "ib_pilgrim"
+     ]
+    },
+    {
+     "name": "Allahabad Museum",
+     "kind": "museum",
+     "built_period": null,
+     "description": "A museum inside the park compound. Incredible India says it displays the revolver Chandra Shekhar Azad used.",
+     "class": "verified_fact",
+     "src": [
+      "ib_heritage"
+     ]
+    }
+   ],
+   "culture": [
+    {
+     "topic": "festival",
+     "title": "Kumbh Mela",
+     "description": "UNESCO describes the Kumbh Mela as the largest peaceful gathering of pilgrims on earth, in which participants bathe in a sacred river.",
+     "class": "verified_fact",
+     "src": [
+      "unesco",
+      "unesco_dec"
+     ]
+    },
+    {
+     "topic": "language",
+     "title": "Languages",
+     "description": "Hindi is the main language of the district, and Urdu is also widely spoken (Census 2011 compilations).",
+     "class": "verified_fact",
+     "src": [
+      "pr_vi",
+      "pr_isd"
+     ]
+    }
+   ],
+   "tourism": [
+    {
+     "name": "Triveni Sangam",
+     "description": "The confluence of the Ganga and Yamuna, traditionally also of the Saraswati, a belief held by pilgrims. It is busiest during the Kumbh and Maha Kumbh.",
+     "best_time": null,
+     "travel_info": "About 7 km from Civil Lines, overlooked by the eastern ramparts of Akbar's fort. Boats to the Sangam can be hired at the ghat near the fort.",
+     "src": [
+      "ib",
+      "pr_places"
+     ]
+    }
+   ],
+   "personalities": [
+    {
+     "name": "Jawaharlal Nehru",
+     "category": "Statesman, first Prime Minister of India",
+     "birth_year": 1889,
+     "death_year": 1964,
+     "summary": "Born in Allahabad on 14 November 1889, according to the Prime Minister's Office biography. He served as India's first Prime Minister from 15 August 1947 to 27 May 1964. The exact house of his birth is not stated here.",
+     "class": "verified_fact",
+     "src": [
+      "pmo_nehru"
+     ]
+    },
+    {
+     "name": "Motilal Nehru",
+     "category": "Lawyer and political leader",
+     "summary": "Jawaharlal Nehru's father, a prominent lawyer and political leader, and the owner of the Swaraj Bhawan mansion.",
+     "class": "verified_fact",
+     "src": [
+      "nri_swaraj",
+      "ib_heritage",
+      "bio"
+     ]
+    },
+    {
+     "name": "Chandra Shekhar Azad",
+     "category": "Freedom fighter (associated with the city)",
+     "summary": "A revolutionary who ended his life in Alfred Park in Prayagraj rather than fall into British hands. The park is now named after him.",
+     "class": "verified_fact",
+     "src": [
+      "ib_pilgrim"
+     ]
+    }
+   ],
+   "lat": 25.43583,
+   "lng": 81.84639
+  }
+ ]
+}

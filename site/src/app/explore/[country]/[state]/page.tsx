@@ -1,0 +1,28 @@
+import { notFound } from "next/navigation";
+import Shell from "@/components/Shell";
+import SearchList from "@/components/SearchList";
+import { createClient } from "@/lib/supabase/server";
+
+export default async function StatePage({ params }: { params: Promise<{ country: string; state: string }> }) {
+  const { country, state } = await params;
+  const supabase = await createClient();
+  const { data: c } = await supabase.from("countries").select("id,name").eq("iso2", country.toUpperCase()).maybeSingle();
+  if (!c) notFound();
+  const { data: s } = await supabase.from("states").select("id,name").eq("country_id", c.id).eq("slug", state).maybeSingle();
+  if (!s) notFound();
+  const { data: districts } = await supabase.from("districts").select("name,slug").eq("state_id", s.id).order("name");
+  const items = (districts ?? []).map((d) => ({ href: `/explore/${country}/${state}/${d.slug}`, label: d.name }));
+  return (
+    <Shell
+      crumbs={[
+        { label: "Home", href: "/" },
+        { label: c.name, href: `/explore/${country}` },
+        { label: s.name },
+      ]}
+    >
+      <h1 className="mb-1 font-serif text-2xl">Select your district</h1>
+      <p className="mb-4 text-sm opacity-70">{s.name}: {items.length} districts</p>
+      {items.length ? <SearchList items={items} placeholder="Search districts" /> : <p>Information currently unavailable.</p>}
+    </Shell>
+  );
+}
