@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Compass } from "lucide-react";
 import SearchBox from "@/components/SearchBox";
+import Credit from "@/components/Credit";
 
 export default function Home() {
   return (
@@ -20,6 +21,7 @@ export default function Home() {
       </section>
       <footer className="px-6 pb-8 text-center text-sm text-[#F3EBDD]/60">
         Heritage Atlas. Built step by step.
+        <Credit className="!py-1" />
       </footer>
     </main>
   );

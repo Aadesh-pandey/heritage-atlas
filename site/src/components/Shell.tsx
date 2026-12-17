@@ -1,5 +1,6 @@
 import Link from "next/link";
 import SearchBox from "@/components/SearchBox";
+import Credit from "@/components/Credit";
 import { createClient } from "@/lib/supabase/server";
 
 export type Crumb = { label: string; href?: string };
@@ -17,6 +18,7 @@ export default async function Shell({ crumbs, query, children }: { crumbs: Crumb
       <header className="flex items-center justify-between gap-3 bg-[#0B1F3A] px-4 py-3 text-[#F3EBDD]">
         <Link href="/" className="font-serif text-lg tracking-wide">HERITAGE ATLAS</Link>
         <div className="flex items-center gap-2">
+          <Link href="/dashboard" className="rounded-lg border border-[#F3EBDD]/40 px-3 py-1.5 text-sm">My space</Link>
           {isAdmin && <Link href="/admin" className="rounded-lg bg-[#C9A24B] px-3 py-1.5 text-sm font-medium text-[#0B1F3A]">Admin</Link>}
           <form action="/auth/signout" method="post">
             <button className="rounded-lg border border-[#C9A24B] px-3 py-1.5 text-sm text-[#C9A24B]">Log out</button>
@@ -35,6 +37,7 @@ export default async function Shell({ crumbs, query, children }: { crumbs: Crumb
         </nav>
         {children}
       </div>
+      <Credit />
     </main>
   );
 }

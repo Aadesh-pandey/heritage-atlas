@@ -5,6 +5,9 @@ import MapLoader from "@/components/MapLoader";
 import type { Point } from "@/components/MapView";
 import { createClient } from "@/lib/supabase/server";
 import { submitCorrection } from "@/app/explore/actions";
+import FavouriteButton from "@/components/FavouriteButton";
+import BookmarkButton from "@/components/BookmarkButton";
+import TrackView from "@/components/TrackView";
 
 const UNAVAILABLE = "Information currently unavailable";
 const BADGE: Record<string, string> = {
@@ -19,6 +22,8 @@ const ERAS: [string, string][] = [
 ];
 
 type Src = { entity_id: number; title: string; publisher: string | null; url: string | null };
+type Img = { id: number; url: string; caption: string | null; credit: string | null; license: string | null };
+const ERA_LABEL: Record<string, string> = { ancient: "Ancient", medieval: "Medieval", modern: "Modern" };
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Row = { id: number; class?: string } & Record<string, any>;
 
@@ -108,6 +113,30 @@ export default async function DistrictPage({
   ]);
   const of = (list: Src[], id: number) => list.filter((x) => x.entity_id === id);
 
+  async function imagesFor(type: string, ids: number[]): Promise<Img[]> {
+    if (!ids.length) return [];
+    const { data } = await supabase.from("images").select("id,url,caption,credit,license").eq("entity_type", type).in("entity_id", ids);
+    return (data ?? []) as Img[];
+  }
+  const [imD, imM, imT] = await Promise.all([
+    imagesFor("district", [d.id]),
+    imagesFor("monument", monuments.map((r) => r.id)),
+    imagesFor("tourism", tourism.map((r) => r.id)),
+  ]);
+  const gallery = [...imD, ...imM, ...imT];
+
+  const { data: { user } } = await supabase.auth.getUser();
+  let isFav = false;
+  const bookmarked = new Set<number>();
+  if (user) {
+    const fav = await supabase.from("favourites").select("district_id").eq("user_id", user.id).eq("district_id", d.id).maybeSingle();
+    isFav = !!fav.data;
+    if (events.length) {
+      const bm = await supabase.from("bookmarks").select("event_id").eq("user_id", user.id).in("event_id", events.map((e) => e.id));
+      ((bm.data ?? []) as { event_id: number }[]).forEach((x) => bookmarked.add(x.event_id));
+    }
+  }
+
   const points: Point[] = [];
   if (d.lat != null && d.lng != null) points.push({ lat: Number(d.lat), lng: Number(d.lng), label: `${d.name} (district marker)`, kind: "district" });
   for (const m of monuments) {
@@ -129,8 +158,14 @@ export default async function DistrictPage({
         { label: d.name },
       ]}
     >
-      <h1 className="font-serif text-3xl">{d.name}</h1>
-      <p className="mb-4 text-sm opacity-70">{s.name}, {c.name}</p>
+      {user && <TrackView districtId={d.id} />}
+      <div className="flex items-start justify-between gap-3">
+        <div>
+          <h1 className="font-serif text-3xl">{d.name}</h1>
+          <p className="mb-4 text-sm opacity-70">{s.name}, {c.name}</p>
+        </div>
+        <FavouriteButton districtId={d.id} initial={isFav} />
+      </div>
 
       <div className="space-y-3">
         <Section title="Introduction" empty={false}>
@@ -154,6 +189,20 @@ export default async function DistrictPage({
           </p>
         </Section>
 
+        <Section title="Timeline" empty={!events.length}>
+          <ol className="ml-2 space-y-4 border-l-2 border-[#C9A24B]/50 pl-4">
+            {events.map((e) => (
+              <li key={e.id} className="relative">
+                <span className="absolute -left-[1.4rem] top-1.5 h-2.5 w-2.5 rounded-full bg-[#C9A24B]" />
+                <p className="text-xs font-semibold text-[#8a6d1f]">
+                  {e.period_label ?? e.year_start ?? "Date unavailable"} · {ERA_LABEL[e.era] ?? e.era}
+                </p>
+                <p className="font-medium">{e.title}<Badge c={e.class} /></p>
+              </li>
+            ))}
+          </ol>
+        </Section>
+
         {ERAS.map(([era, title]) => {
           const list = events.filter((e) => e.era === era);
           return (
@@ -161,7 +210,10 @@ export default async function DistrictPage({
               {list.map((e) => (
                 <article key={e.id}>
                   <p className="text-xs font-semibold text-[#8a6d1f]">{e.period_label ?? e.year_start ?? ""}</p>
-                  <h3 className="font-medium">{e.title}<Badge c={e.class} /></h3>
+                  <div className="flex items-start justify-between gap-2">
+                    <h3 className="font-medium">{e.title}<Badge c={e.class} /></h3>
+                    <BookmarkButton eventId={e.id} initial={bookmarked.has(e.id)} />
+                  </div>
                   <p className="text-sm">{e.description}</p>
                   <Sources list={of(se, e.id)} />
                 </article>
@@ -213,6 +265,20 @@ export default async function DistrictPage({
               <Sources list={of(st, t.id)} />
             </article>
           ))}
+        </Section>
+
+        <Section title="Photo Gallery" empty={!gallery.length}>
+          <div className="grid grid-cols-2 gap-3">
+            {gallery.map((g) => (
+              <figure key={g.id}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={g.url} alt={g.caption ?? ""} loading="lazy" className="h-32 w-full rounded object-cover" />
+                <figcaption className="mt-1 text-xs opacity-80">
+                  {g.caption}{g.credit ? ` · Credit: ${g.credit}` : ""}{g.license ? ` (${g.license})` : ""}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         </Section>
 
         <Section title="Economy and Development" empty={!econ.length}>

@@ -3,6 +3,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Compass } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
+import Credit from "@/components/Credit";
 
 type Mode = "login" | "register" | "forgot";
 const TITLES: Record<Mode, string> = {
@@ -88,6 +89,7 @@ export default function LoginPage() {
           </button>
           {mode === "login" && <button onClick={switchTo("forgot")} className="underline">Forgot password?</button>}
         </div>
+        <Credit className="mt-2 !pb-0 text-[#0B1F3A]" />
       </div>
     </main>
   );
