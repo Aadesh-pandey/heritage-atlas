@@ -4,6 +4,7 @@ import Shell from "@/components/Shell";
 import MapLoader from "@/components/MapLoader";
 import type { Point } from "@/components/MapView";
 import { createClient } from "@/lib/supabase/server";
+import { submitCorrection } from "@/app/explore/actions";
 
 const UNAVAILABLE = "Information currently unavailable";
 const BADGE: Record<string, string> = {
@@ -55,8 +56,13 @@ function Section({ title, empty, children }: { title: string; empty: boolean; ch
 
 export default async function DistrictPage({
   params,
-}: { params: Promise<{ country: string; state: string; district: string }> }) {
+  searchParams,
+}: {
+  params: Promise<{ country: string; state: string; district: string }>;
+  searchParams: Promise<{ correction?: string }>;
+}) {
   const { country, state, district } = await params;
+  const { correction } = await searchParams;
   const supabase = await createClient();
   const { data: c } = await supabase.from("countries").select("id,name").eq("iso2", country.toUpperCase()).maybeSingle();
   if (!c) notFound();
@@ -235,6 +241,18 @@ export default async function DistrictPage({
         characterisation, or an attribution that depends on one source. Local traditions and legends are always labelled.
         Census figures are for 2011; boundaries may have changed since.
       </p>
+      <section id="correction" className="mt-6 rounded-lg bg-white p-4">
+        <h2 className="mb-2 font-serif text-lg">Report a correction</h2>
+        {correction === "sent" && <p className="mb-2 text-sm text-green-800">Thank you. Our team will review it.</p>}
+        {correction === "short" && <p className="mb-2 text-sm text-red-700">Please write at least 10 characters.</p>}
+        {correction === "error" && <p className="mb-2 text-sm text-red-700">Could not send. Please try again.</p>}
+        <form action={submitCorrection.bind(null, "district", d.id, `/explore/${country}/${state}/${district}`)} className="space-y-2">
+          <textarea name="message" rows={3} required minLength={10} maxLength={2000}
+            placeholder="What is wrong or missing? A source link helps."
+            className="w-full rounded-lg border border-[#C9A24B]/40 px-3 py-2 text-sm" />
+          <button className="rounded-lg bg-[#0B1F3A] px-4 py-2 text-sm text-[#F3EBDD]">Send</button>
+        </form>
+      </section>
       <Link href="/explore" className="mt-4 inline-block text-sm underline">Change location</Link>
     </Shell>
   );
