@@ -8,6 +8,10 @@ import { submitCorrection } from "@/app/explore/actions";
 import FavouriteButton from "@/components/FavouriteButton";
 import BookmarkButton from "@/components/BookmarkButton";
 import TrackView from "@/components/TrackView";
+import ShareButton from "@/components/ShareButton";
+import PrintButton from "@/components/PrintButton";
+import { getLang } from "@/lib/lang";
+import { makeT } from "@/lib/i18n";
 
 const UNAVAILABLE = "Information currently unavailable";
 const BADGE: Record<string, string> = {
@@ -27,17 +31,17 @@ const ERA_LABEL: Record<string, string> = { ancient: "Ancient", medieval: "Medie
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Row = { id: number; class?: string } & Record<string, any>;
 
-function Badge({ c }: { c?: string }) {
+function Badge({ c, tr }: { c?: string; tr: (s: string) => string }) {
   if (!c) return null;
   return (
     <span className="ml-2 whitespace-nowrap rounded-full border border-[#C9A24B] px-2 py-0.5 align-middle text-[10px] uppercase tracking-wide text-[#8a6d1f]">
-      {BADGE[c] ?? c}
+      {tr(BADGE[c] ?? c)}
     </span>
   );
 }
 
-function Sources({ list }: { list: Src[] }) {
-  if (!list.length) return <p className="mt-1 text-xs italic opacity-60">No source listed</p>;
+function Sources({ list, tr }: { list: Src[]; tr: (s: string) => string }) {
+  if (!list.length) return <p className="mt-1 text-xs italic opacity-60">{tr("No source listed")}</p>;
   return (
     <ul className="mt-2 space-y-0.5 text-xs opacity-80">
       {list.map((s, i) => (
@@ -50,11 +54,11 @@ function Sources({ list }: { list: Src[] }) {
   );
 }
 
-function Section({ title, empty, children }: { title: string; empty: boolean; children?: React.ReactNode }) {
+function Section({ title, empty, emptyText, children }: { title: string; empty: boolean; emptyText?: string; children?: React.ReactNode }) {
   return (
     <section className="rounded-lg bg-white p-4">
       <h2 className="mb-2 font-serif text-lg">{title}</h2>
-      {empty ? <p className="text-sm italic opacity-60">{UNAVAILABLE}</p> : <div className="space-y-4">{children}</div>}
+      {empty ? <p className="text-sm italic opacity-60">{emptyText ?? UNAVAILABLE}</p> : <div className="space-y-4">{children}</div>}
     </section>
   );
 }
@@ -68,6 +72,7 @@ export default async function DistrictPage({
 }) {
   const { country, state, district } = await params;
   const { correction } = await searchParams;
+  const tr = makeT(await getLang());
   const supabase = await createClient();
   const { data: c } = await supabase.from("countries").select("id,name").eq("iso2", country.toUpperCase()).maybeSingle();
   if (!c) notFound();
@@ -78,6 +83,10 @@ export default async function DistrictPage({
     .select("id,name,overview,area_km2,population,census_year,headquarters,lat,lng")
     .eq("state_id", s.id).eq("slug", district).maybeSingle();
   if (!d) notFound();
+
+  const { data: nearbyRows } = await supabase
+    .from("districts").select("name,slug").eq("state_id", s.id).neq("id", d.id).order("name").limit(12);
+  const nearby = (nearbyRows ?? []) as { name: string; slug: string }[];
 
   const [ev, mo, cu, to, pe] = await Promise.all([
     supabase.from("historical_events").select("*").eq("district_id", d.id).order("year_start", { ascending: true, nullsFirst: false }),
@@ -152,36 +161,36 @@ export default async function DistrictPage({
   return (
     <Shell
       crumbs={[
-        { label: "Home", href: "/" },
+        { label: tr("Home"), href: "/" },
         { label: c.name, href: `/explore/${country}` },
         { label: s.name, href: `/explore/${country}/${state}` },
         { label: d.name },
       ]}
     >
       {user && <TrackView districtId={d.id} />}
-      <div className="flex items-start justify-between gap-3">
-        <div>
-          <h1 className="font-serif text-3xl">{d.name}</h1>
-          <p className="mb-4 text-sm opacity-70">{s.name}, {c.name}</p>
-        </div>
-        <FavouriteButton districtId={d.id} initial={isFav} />
+      <h1 className="font-serif text-3xl">{d.name}</h1>
+      <p className="mb-3 text-sm opacity-70">{s.name}, {c.name}</p>
+      <div className="no-print mb-4 flex flex-wrap gap-2">
+        <FavouriteButton districtId={d.id} initial={isFav} saveLabel={tr("Save")} savedLabel={tr("Saved")} />
+        <ShareButton title={`${d.name} | Heritage Atlas`} label={tr("Share")} copiedLabel={tr("Link copied")} />
+        <PrintButton label={tr("Download PDF")} />
       </div>
 
       <div className="space-y-3">
-        <Section title="Introduction" empty={false}>
-          <p className="text-sm">{d.overview ?? UNAVAILABLE}</p>
+        <Section title={tr("Introduction")} emptyText={tr(UNAVAILABLE)} empty={false}>
+          <p className="text-sm">{d.overview ?? tr(UNAVAILABLE)}</p>
           <dl>
             {facts.map(([k, v]) => (
               <div key={k} className="flex justify-between gap-4 border-b border-[#C9A24B]/20 py-2 last:border-0">
-                <dt className="text-sm opacity-70">{k}</dt>
-                <dd className="text-right text-sm">{v}</dd>
+                <dt className="text-sm opacity-70">{tr(k)}</dt>
+                <dd className="text-right text-sm">{v === UNAVAILABLE ? tr(UNAVAILABLE) : v}</dd>
               </div>
             ))}
           </dl>
-          <Sources list={sd} />
+          <Sources tr={tr} list={sd} />
         </Section>
 
-        <Section title="Location Map" empty={!points.length}>
+        <Section title={tr("Location Map")} emptyText={tr(UNAVAILABLE)} empty={!points.length}>
           <MapLoader points={points} />
           <p className="text-xs opacity-70">
             Dark marker: the district&rsquo;s main city, not its boundary. Gold markers: places with known coordinates.
@@ -189,7 +198,7 @@ export default async function DistrictPage({
           </p>
         </Section>
 
-        <Section title="Timeline" empty={!events.length}>
+        <Section title={tr("Timeline")} emptyText={tr(UNAVAILABLE)} empty={!events.length}>
           <ol className="ml-2 space-y-4 border-l-2 border-[#C9A24B]/50 pl-4">
             {events.map((e) => (
               <li key={e.id} className="relative">
@@ -197,7 +206,7 @@ export default async function DistrictPage({
                 <p className="text-xs font-semibold text-[#8a6d1f]">
                   {e.period_label ?? e.year_start ?? "Date unavailable"} · {ERA_LABEL[e.era] ?? e.era}
                 </p>
-                <p className="font-medium">{e.title}<Badge c={e.class} /></p>
+                <p className="font-medium">{e.title}<Badge tr={tr} c={e.class} /></p>
               </li>
             ))}
           </ol>
@@ -206,68 +215,68 @@ export default async function DistrictPage({
         {ERAS.map(([era, title]) => {
           const list = events.filter((e) => e.era === era);
           return (
-            <Section key={era} title={title} empty={!list.length}>
+            <Section key={era} title={tr(title)} emptyText={tr(UNAVAILABLE)} empty={!list.length}>
               {list.map((e) => (
                 <article key={e.id}>
                   <p className="text-xs font-semibold text-[#8a6d1f]">{e.period_label ?? e.year_start ?? ""}</p>
                   <div className="flex items-start justify-between gap-2">
-                    <h3 className="font-medium">{e.title}<Badge c={e.class} /></h3>
+                    <h3 className="font-medium">{e.title}<Badge tr={tr} c={e.class} /></h3>
                     <BookmarkButton eventId={e.id} initial={bookmarked.has(e.id)} />
                   </div>
                   <p className="text-sm">{e.description}</p>
-                  <Sources list={of(se, e.id)} />
+                  <Sources tr={tr} list={of(se, e.id)} />
                 </article>
               ))}
             </Section>
           );
         })}
 
-        <Section title="Culture and Traditions" empty={!cult.length}>
+        <Section title={tr("Culture and Traditions")} emptyText={tr(UNAVAILABLE)} empty={!cult.length}>
           {cult.map((x) => (
             <article key={x.id}>
-              <h3 className="font-medium">{x.title}<Badge c={x.class} /></h3>
+              <h3 className="font-medium">{x.title}<Badge tr={tr} c={x.class} /></h3>
               <p className="text-sm">{x.description}</p>
-              <Sources list={of(sc, x.id)} />
+              <Sources tr={tr} list={of(sc, x.id)} />
             </article>
           ))}
         </Section>
 
-        <Section title="Famous Personalities" empty={!people.length}>
+        <Section title={tr("Famous Personalities")} emptyText={tr(UNAVAILABLE)} empty={!people.length}>
           {people.map((p) => (
             <article key={p.id}>
-              <h3 className="font-medium">{p.name}<Badge c={p.class} /></h3>
+              <h3 className="font-medium">{p.name}<Badge tr={tr} c={p.class} /></h3>
               <p className="text-xs opacity-70">
                 {p.category}{p.birth_year ? ` (${p.birth_year}${p.death_year ? `-${p.death_year}` : ""})` : ""}
               </p>
               <p className="text-sm">{p.summary}</p>
-              <Sources list={of(sp, p.id)} />
+              <Sources tr={tr} list={of(sp, p.id)} />
             </article>
           ))}
         </Section>
 
-        <Section title="Historical Places" empty={!monuments.length}>
+        <Section title={tr("Historical Places")} emptyText={tr(UNAVAILABLE)} empty={!monuments.length}>
           {monuments.map((m) => (
             <article key={m.id}>
-              <h3 className="font-medium">{m.name}<Badge c={m.class} /></h3>
+              <h3 className="font-medium">{m.name}<Badge tr={tr} c={m.class} /></h3>
               {m.built_period && <p className="text-xs opacity-70">{m.built_period}</p>}
               <p className="text-sm">{m.description}</p>
-              <Sources list={of(sm, m.id)} />
+              <Sources tr={tr} list={of(sm, m.id)} />
             </article>
           ))}
         </Section>
 
-        <Section title="Tourism Guide" empty={!tourism.length}>
+        <Section title={tr("Tourism Guide")} emptyText={tr(UNAVAILABLE)} empty={!tourism.length}>
           {tourism.map((t) => (
             <article key={t.id}>
               <h3 className="font-medium">{t.name}</h3>
               <p className="text-sm">{t.description}</p>
-              {t.travel_info && <p className="mt-1 text-sm"><span className="opacity-70">Getting there: </span>{t.travel_info}</p>}
-              <Sources list={of(st, t.id)} />
+              {t.travel_info && <p className="mt-1 text-sm"><span className="opacity-70">{tr("Getting there:")} </span>{t.travel_info}</p>}
+              <Sources tr={tr} list={of(st, t.id)} />
             </article>
           ))}
         </Section>
 
-        <Section title="Photo Gallery" empty={!gallery.length}>
+        <Section title={tr("Photo Gallery")} emptyText={tr(UNAVAILABLE)} empty={!gallery.length}>
           <div className="grid grid-cols-2 gap-3">
             {gallery.map((g) => (
               <figure key={g.id}>
@@ -281,24 +290,34 @@ export default async function DistrictPage({
           </div>
         </Section>
 
-        <Section title="Economy and Development" empty={!econ.length}>
+        <Section title={tr("Economy and Development")} emptyText={tr(UNAVAILABLE)} empty={!econ.length}>
           {econ.map((x) => (
             <article key={x.id}>
-              <h3 className="font-medium">{x.title}<Badge c={x.class} /></h3>
+              <h3 className="font-medium">{x.title}<Badge tr={tr} c={x.class} /></h3>
               <p className="text-sm">{x.description}</p>
-              <Sources list={of(sc, x.id)} />
+              <Sources tr={tr} list={of(sc, x.id)} />
             </article>
           ))}
         </Section>
 
-        <Section title="Interesting Facts" empty={!facts2.length}>
+        <Section title={tr("Interesting Facts")} emptyText={tr(UNAVAILABLE)} empty={!facts2.length}>
           {facts2.map((x) => (
             <article key={x.id}>
-              <h3 className="font-medium">{x.title}<Badge c={x.class} /></h3>
+              <h3 className="font-medium">{x.title}<Badge tr={tr} c={x.class} /></h3>
               <p className="text-sm">{x.description}</p>
-              <Sources list={of(sc, x.id)} />
+              <Sources tr={tr} list={of(sc, x.id)} />
             </article>
           ))}
+        </Section>
+
+        <Section title={tr("Nearby districts")} emptyText={tr(UNAVAILABLE)} empty={!nearby.length}>
+          <ul className="flex flex-wrap gap-2">
+            {nearby.map((n) => (
+              <li key={n.slug}>
+                <Link href={`/explore/${country}/${state}/${n.slug}`} className="inline-block rounded-full border border-[#C9A24B] px-3 py-1 text-sm">{n.name}</Link>
+              </li>
+            ))}
+          </ul>
         </Section>
       </div>
 
@@ -307,8 +326,8 @@ export default async function DistrictPage({
         characterisation, or an attribution that depends on one source. Local traditions and legends are always labelled.
         Census figures are for 2011; boundaries may have changed since.
       </p>
-      <section id="correction" className="mt-6 rounded-lg bg-white p-4">
-        <h2 className="mb-2 font-serif text-lg">Report a correction</h2>
+      <section id="correction" className="no-print mt-6 rounded-lg bg-white p-4">
+        <h2 className="mb-2 font-serif text-lg">{tr("Report a correction")}</h2>
         {correction === "sent" && <p className="mb-2 text-sm text-green-800">Thank you. Our team will review it.</p>}
         {correction === "short" && <p className="mb-2 text-sm text-red-700">Please write at least 10 characters.</p>}
         {correction === "error" && <p className="mb-2 text-sm text-red-700">Could not send. Please try again.</p>}
@@ -316,10 +335,10 @@ export default async function DistrictPage({
           <textarea name="message" rows={3} required minLength={10} maxLength={2000}
             placeholder="What is wrong or missing? A source link helps."
             className="w-full rounded-lg border border-[#C9A24B]/40 px-3 py-2 text-sm" />
-          <button className="rounded-lg bg-[#0B1F3A] px-4 py-2 text-sm text-[#F3EBDD]">Send</button>
+          <button className="rounded-lg bg-[#0B1F3A] px-4 py-2 text-sm text-[#F3EBDD]">{tr("Send")}</button>
         </form>
       </section>
-      <Link href="/explore" className="mt-4 inline-block text-sm underline">Change location</Link>
+      <Link href="/explore" className="no-print mt-4 inline-block text-sm underline">{tr("Change location")}</Link>
     </Shell>
   );
 }

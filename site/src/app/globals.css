@@ -12,15 +12,24 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Dark mode: flips the whole page, then flips photos and the always-dark pages back. */
+html.dark { background-color: #0c1422; }
+html.dark body { filter: invert(1) hue-rotate(180deg); }
+html.dark body img, html.dark body video { filter: invert(1) hue-rotate(180deg); }
+html.dark body .keep-dark { filter: invert(1) hue-rotate(180deg); }
+
+/* Print / Save as PDF */
+@media print {
+  .no-print { display: none !important; }
+  html.dark { background-color: #fff !important; }
+  html.dark body, html.dark body img, html.dark body video, html.dark body .keep-dark { filter: none !important; }
+  main { background: #fff !important; }
+  section { break-inside: avoid; }
 }

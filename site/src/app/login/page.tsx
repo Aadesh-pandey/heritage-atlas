@@ -59,7 +59,7 @@ export default function LoginPage() {
   const switchTo = (m: Mode) => () => { setMode(m); setMsg(null); };
 
   return (
-    <main className="relative flex min-h-screen items-center justify-center overflow-hidden bg-[#0B1F3A] p-4">
+    <main className="keep-dark relative flex min-h-screen items-center justify-center overflow-hidden bg-[#0B1F3A] p-4">
       <div className="absolute inset-0 animate-pulse bg-[radial-gradient(circle_at_30%_20%,#C9A24B33,transparent_55%)] [animation-duration:6s]" />
       <div className="relative w-full max-w-md rounded-2xl bg-[#F3EBDD] p-8 shadow-2xl">
         <div className="mb-6 text-center">

@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Heart } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 
-export default function FavouriteButton({ districtId, initial }: { districtId: number; initial: boolean }) {
+export default function FavouriteButton({ districtId, initial, saveLabel = "Save", savedLabel = "Saved" }: { districtId: number; initial: boolean; saveLabel?: string; savedLabel?: string }) {
   const [on, setOn] = useState(initial);
   const [busy, setBusy] = useState(false);
 
@@ -27,7 +27,7 @@ export default function FavouriteButton({ districtId, initial }: { districtId: n
       className="flex items-center gap-1.5 rounded-lg border border-[#C9A24B] px-3 py-1.5 text-sm disabled:opacity-60"
     >
       <Heart size={16} className={on ? "fill-[#C9A24B] text-[#C9A24B]" : ""} />
-      {on ? "Saved" : "Save"}
+      {on ? savedLabel : saveLabel}
     </button>
   );
 }

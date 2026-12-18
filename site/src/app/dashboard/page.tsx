@@ -2,6 +2,8 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import Shell from "@/components/Shell";
 import { createClient } from "@/lib/supabase/server";
+import { getLang } from "@/lib/lang";
+import { makeT } from "@/lib/i18n";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type R = any;
@@ -9,6 +11,7 @@ const path = (d: R) => `/explore/${d.states.countries.iso2.toLowerCase()}/${d.st
 const DIST = "name,slug,states(name,slug,countries(iso2,name))";
 
 export default async function Dashboard() {
+  const tr = makeT(await getLang());
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/login");
@@ -24,16 +27,16 @@ export default async function Dashboard() {
   const recents = ((rec.data ?? []) as R[]).filter((x) => x.districts);
 
   const box = "rounded-lg bg-white p-4";
-  const none = <p className="text-sm italic opacity-60">Nothing here yet.</p>;
+  const none = <p className="text-sm italic opacity-60">{tr("Nothing here yet.")}</p>;
 
   return (
-    <Shell crumbs={[{ label: "Home", href: "/" }, { label: "My dashboard" }]}>
-      <h1 className="font-serif text-2xl">Hello, {prof.data?.display_name ?? user.email}</h1>
+    <Shell crumbs={[{ label: tr("Home"), href: "/" }, { label: tr("My dashboard") }]}>
+      <h1 className="font-serif text-2xl">{tr("Hello,")} {prof.data?.display_name ?? user.email}</h1>
       <p className="mb-4 text-sm opacity-70">{user.email}</p>
 
       <div className="space-y-3">
         <section className={box}>
-          <h2 className="mb-2 font-serif text-lg">Favourite locations</h2>
+          <h2 className="mb-2 font-serif text-lg">{tr("Favourite locations")}</h2>
           {favs.length ? (
             <ul className="space-y-1">
               {favs.map((x, i) => (
@@ -45,7 +48,7 @@ export default async function Dashboard() {
         </section>
 
         <section className={box}>
-          <h2 className="mb-2 font-serif text-lg">Bookmarked events</h2>
+          <h2 className="mb-2 font-serif text-lg">{tr("Bookmarked events")}</h2>
           {marks.length ? (
             <ul className="space-y-2">
               {marks.map((x, i) => (
@@ -60,7 +63,7 @@ export default async function Dashboard() {
         </section>
 
         <section className={box}>
-          <h2 className="mb-2 font-serif text-lg">Recently explored</h2>
+          <h2 className="mb-2 font-serif text-lg">{tr("Recently explored")}</h2>
           {recents.length ? (
             <ul className="space-y-1">
               {recents.map((x, i) => (
@@ -71,7 +74,7 @@ export default async function Dashboard() {
           ) : none}
         </section>
       </div>
-      <Link href="/explore" className="mt-4 inline-block text-sm underline">Change location</Link>
+      <Link href="/explore" className="mt-4 inline-block text-sm underline">{tr("Change location")}</Link>
     </Shell>
   );
 }
