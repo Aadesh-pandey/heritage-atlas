@@ -8,6 +8,7 @@ import { submitCorrection } from "@/app/explore/actions";
 import FavouriteButton from "@/components/FavouriteButton";
 import BookmarkButton from "@/components/BookmarkButton";
 import TrackView from "@/components/TrackView";
+import TrustPopup from "@/components/TrustPopup";
 import ShareButton from "@/components/ShareButton";
 import PrintButton from "@/components/PrintButton";
 import { getLang } from "@/lib/lang";
@@ -167,6 +168,7 @@ export default async function DistrictPage({
         { label: d.name },
       ]}
     >
+      <TrustPopup />
       {user && <TrackView districtId={d.id} />}
       <h1 className="font-serif text-3xl">{d.name}</h1>
       <p className="mb-3 text-sm opacity-70">{s.name}, {c.name}</p>

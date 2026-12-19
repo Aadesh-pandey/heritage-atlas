@@ -1,0 +1,14520 @@
+{
+"AD": [
+{
+"name": "Andorra la Vella",
+"slug": "andorra-la-vella"
+},
+{
+"name": "Canillo",
+"slug": "canillo"
+},
+{
+"name": "Encamp",
+"slug": "encamp"
+},
+{
+"name": "Escaldes-Engordany",
+"slug": "escaldes-engordany"
+},
+{
+"name": "La Massana",
+"slug": "la-massana"
+},
+{
+"name": "Ordino",
+"slug": "ordino"
+},
+{
+"name": "Sant Julià de Lòria",
+"slug": "sant-julia-de-loria"
+}
+],
+"AE": [
+{
+"name": "Abū Z̧aby",
+"slug": "abu-zaby"
+},
+{
+"name": "Al Fujayrah",
+"slug": "al-fujayrah"
+},
+{
+"name": "Ash Shāriqah",
+"slug": "ash-shariqah"
+},
+{
+"name": "Dubayy",
+"slug": "dubayy"
+},
+{
+"name": "Ra’s al Khaymah",
+"slug": "ras-al-khaymah"
+},
+{
+"name": "Umm al Qaywayn",
+"slug": "umm-al-qaywayn"
+},
+{
+"name": "‘Ajmān",
+"slug": "ajman"
+}
+],
+"AF": [
+{
+"name": "Badakhshān",
+"slug": "badakhshan"
+},
+{
+"name": "Baghlān",
+"slug": "baghlan"
+},
+{
+"name": "Balkh",
+"slug": "balkh"
+},
+{
+"name": "Bādghīs",
+"slug": "badghis"
+},
+{
+"name": "Bāmyān",
+"slug": "bamyan"
+},
+{
+"name": "Dāykundī",
+"slug": "daykundi"
+},
+{
+"name": "Farāh",
+"slug": "farah"
+},
+{
+"name": "Fāryāb",
+"slug": "faryab"
+},
+{
+"name": "Ghaznī",
+"slug": "ghazni"
+},
+{
+"name": "Ghōr",
+"slug": "ghor"
+},
+{
+"name": "Helmand",
+"slug": "helmand"
+},
+{
+"name": "Herāt",
+"slug": "herat"
+},
+{
+"name": "Jowzjān",
+"slug": "jowzjan"
+},
+{
+"name": "Kandahār",
+"slug": "kandahar"
+},
+{
+"name": "Khōst",
+"slug": "khost"
+},
+{
+"name": "Kunaṟ",
+"slug": "kunar"
+},
+{
+"name": "Kunduz",
+"slug": "kunduz"
+},
+{
+"name": "Kābul",
+"slug": "kabul"
+},
+{
+"name": "Kāpīsā",
+"slug": "kapisa"
+},
+{
+"name": "Laghmān",
+"slug": "laghman"
+},
+{
+"name": "Lōgar",
+"slug": "logar"
+},
+{
+"name": "Nangarhār",
+"slug": "nangarhar"
+},
+{
+"name": "Nīmrōz",
+"slug": "nimroz"
+},
+{
+"name": "Nūristān",
+"slug": "nuristan"
+},
+{
+"name": "Paktiyā",
+"slug": "paktiya"
+},
+{
+"name": "Paktīkā",
+"slug": "paktika"
+},
+{
+"name": "Panjshayr",
+"slug": "panjshayr"
+},
+{
+"name": "Parwān",
+"slug": "parwan"
+},
+{
+"name": "Samangān",
+"slug": "samangan"
+},
+{
+"name": "Sar-e Pul",
+"slug": "sar-e-pul"
+},
+{
+"name": "Takhār",
+"slug": "takhar"
+},
+{
+"name": "Uruzgān",
+"slug": "uruzgan"
+},
+{
+"name": "Wardak",
+"slug": "wardak"
+},
+{
+"name": "Zābul",
+"slug": "zabul"
+}
+],
+"AG": [
+{
+"name": "Barbuda",
+"slug": "barbuda"
+},
+{
+"name": "Redonda",
+"slug": "redonda"
+},
+{
+"name": "Saint George",
+"slug": "saint-george"
+},
+{
+"name": "Saint John",
+"slug": "saint-john"
+},
+{
+"name": "Saint Mary",
+"slug": "saint-mary"
+},
+{
+"name": "Saint Paul",
+"slug": "saint-paul"
+},
+{
+"name": "Saint Peter",
+"slug": "saint-peter"
+},
+{
+"name": "Saint Philip",
+"slug": "saint-philip"
+}
+],
+"AL": [
+{
+"name": "Berat",
+"slug": "berat"
+},
+{
+"name": "Dibër",
+"slug": "diber"
+},
+{
+"name": "Durrës",
+"slug": "durres"
+},
+{
+"name": "Elbasan",
+"slug": "elbasan"
+},
+{
+"name": "Fier",
+"slug": "fier"
+},
+{
+"name": "Gjirokastër",
+"slug": "gjirokaster"
+},
+{
+"name": "Korçë",
+"slug": "korce"
+},
+{
+"name": "Kukës",
+"slug": "kukes"
+},
+{
+"name": "Lezhë",
+"slug": "lezhe"
+},
+{
+"name": "Shkodër",
+"slug": "shkoder"
+},
+{
+"name": "Tiranë",
+"slug": "tirane"
+},
+{
+"name": "Vlorë",
+"slug": "vlore"
+}
+],
+"AM": [
+{
+"name": "Aragac̣otn",
+"slug": "aragacotn"
+},
+{
+"name": "Ararat",
+"slug": "ararat"
+},
+{
+"name": "Armavir",
+"slug": "armavir"
+},
+{
+"name": "Erevan",
+"slug": "erevan"
+},
+{
+"name": "Geġark'unik'",
+"slug": "gegark-unik"
+},
+{
+"name": "Kotayk'",
+"slug": "kotayk"
+},
+{
+"name": "Loṙi",
+"slug": "lori"
+},
+{
+"name": "Syunik'",
+"slug": "syunik"
+},
+{
+"name": "Tavuš",
+"slug": "tavus"
+},
+{
+"name": "Vayoć Jor",
+"slug": "vayoc-jor"
+},
+{
+"name": "Širak",
+"slug": "sirak"
+}
+],
+"AO": [
+{
+"name": "Bengo",
+"slug": "bengo"
+},
+{
+"name": "Benguela",
+"slug": "benguela"
+},
+{
+"name": "Bié",
+"slug": "bie"
+},
+{
+"name": "Cabinda",
+"slug": "cabinda"
+},
+{
+"name": "Cuando Cubango",
+"slug": "cuando-cubango"
+},
+{
+"name": "Cuanza-Norte",
+"slug": "cuanza-norte"
+},
+{
+"name": "Cuanza-Sul",
+"slug": "cuanza-sul"
+},
+{
+"name": "Cunene",
+"slug": "cunene"
+},
+{
+"name": "Huambo",
+"slug": "huambo"
+},
+{
+"name": "Huíla",
+"slug": "huila"
+},
+{
+"name": "Luanda",
+"slug": "luanda"
+},
+{
+"name": "Lunda-Norte",
+"slug": "lunda-norte"
+},
+{
+"name": "Lunda-Sul",
+"slug": "lunda-sul"
+},
+{
+"name": "Malange",
+"slug": "malange"
+},
+{
+"name": "Moxico",
+"slug": "moxico"
+},
+{
+"name": "Namibe",
+"slug": "namibe"
+},
+{
+"name": "Uíge",
+"slug": "uige"
+},
+{
+"name": "Zaire",
+"slug": "zaire"
+}
+],
+"AR": [
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires"
+},
+{
+"name": "Catamarca",
+"slug": "catamarca"
+},
+{
+"name": "Chaco",
+"slug": "chaco"
+},
+{
+"name": "Chubut",
+"slug": "chubut"
+},
+{
+"name": "Ciudad Autónoma de Buenos Aires",
+"slug": "ciudad-autonoma-de-buenos-aires"
+},
+{
+"name": "Corrientes",
+"slug": "corrientes"
+},
+{
+"name": "Córdoba",
+"slug": "cordoba"
+},
+{
+"name": "Entre Ríos",
+"slug": "entre-rios"
+},
+{
+"name": "Formosa",
+"slug": "formosa"
+},
+{
+"name": "Jujuy",
+"slug": "jujuy"
+},
+{
+"name": "La Pampa",
+"slug": "la-pampa"
+},
+{
+"name": "La Rioja",
+"slug": "la-rioja"
+},
+{
+"name": "Mendoza",
+"slug": "mendoza"
+},
+{
+"name": "Misiones",
+"slug": "misiones"
+},
+{
+"name": "Neuquén",
+"slug": "neuquen"
+},
+{
+"name": "Río Negro",
+"slug": "rio-negro"
+},
+{
+"name": "Salta",
+"slug": "salta"
+},
+{
+"name": "San Juan",
+"slug": "san-juan"
+},
+{
+"name": "San Luis",
+"slug": "san-luis"
+},
+{
+"name": "Santa Cruz",
+"slug": "santa-cruz"
+},
+{
+"name": "Santa Fe",
+"slug": "santa-fe"
+},
+{
+"name": "Santiago del Estero",
+"slug": "santiago-del-estero"
+},
+{
+"name": "Tierra del Fuego",
+"slug": "tierra-del-fuego"
+},
+{
+"name": "Tucumán",
+"slug": "tucuman"
+}
+],
+"AT": [
+{
+"name": "Burgenland",
+"slug": "burgenland"
+},
+{
+"name": "Kärnten",
+"slug": "karnten"
+},
+{
+"name": "Niederösterreich",
+"slug": "niederosterreich"
+},
+{
+"name": "Oberösterreich",
+"slug": "oberosterreich"
+},
+{
+"name": "Salzburg",
+"slug": "salzburg"
+},
+{
+"name": "Steiermark",
+"slug": "steiermark"
+},
+{
+"name": "Tirol",
+"slug": "tirol"
+},
+{
+"name": "Vorarlberg",
+"slug": "vorarlberg"
+},
+{
+"name": "Wien",
+"slug": "wien"
+}
+],
+"AU": [
+{
+"name": "Australian Capital Territory",
+"slug": "australian-capital-territory"
+},
+{
+"name": "New South Wales",
+"slug": "new-south-wales"
+},
+{
+"name": "Northern Territory",
+"slug": "northern-territory"
+},
+{
+"name": "Queensland",
+"slug": "queensland"
+},
+{
+"name": "South Australia",
+"slug": "south-australia"
+},
+{
+"name": "Tasmania",
+"slug": "tasmania"
+},
+{
+"name": "Victoria",
+"slug": "victoria"
+},
+{
+"name": "Western Australia",
+"slug": "western-australia"
+}
+],
+"AZ": [
+{
+"name": "Abşeron",
+"slug": "abseron"
+},
+{
+"name": "Astara",
+"slug": "astara"
+},
+{
+"name": "Ağcabədi",
+"slug": "agcabdi"
+},
+{
+"name": "Ağdam",
+"slug": "agdam"
+},
+{
+"name": "Ağdaş",
+"slug": "agdas"
+},
+{
+"name": "Ağstafa",
+"slug": "agstafa"
+},
+{
+"name": "Ağsu",
+"slug": "agsu"
+},
+{
+"name": "Bakı",
+"slug": "baki"
+},
+{
+"name": "Balakən",
+"slug": "balakn"
+},
+{
+"name": "Beyləqan",
+"slug": "beylqan"
+},
+{
+"name": "Biləsuvar",
+"slug": "bilsuvar"
+},
+{
+"name": "Bərdə",
+"slug": "brd"
+},
+{
+"name": "Cəbrayıl",
+"slug": "cbrayil"
+},
+{
+"name": "Cəlilabad",
+"slug": "clilabad"
+},
+{
+"name": "Daşkəsən",
+"slug": "dasksn"
+},
+{
+"name": "Füzuli",
+"slug": "fuzuli"
+},
+{
+"name": "Goranboy",
+"slug": "goranboy"
+},
+{
+"name": "Göygöl",
+"slug": "goygol"
+},
+{
+"name": "Göyçay",
+"slug": "goycay"
+},
+{
+"name": "Gədəbəy",
+"slug": "gdby"
+},
+{
+"name": "Gəncə",
+"slug": "gnc"
+},
+{
+"name": "Hacıqabul",
+"slug": "haciqabul"
+},
+{
+"name": "İmişli",
+"slug": "imisli"
+},
+{
+"name": "İsmayıllı",
+"slug": "ismayilli"
+},
+{
+"name": "Kürdəmir",
+"slug": "kurdmir"
+},
+{
+"name": "Kəlbəcər",
+"slug": "klbcr"
+},
+{
+"name": "Laçın",
+"slug": "lacin"
+},
+{
+"name": "Lerik",
+"slug": "lerik"
+},
+{
+"name": "Lənkəran (municipality)",
+"slug": "lnkran-la"
+},
+{
+"name": "Lənkəran (rayon)",
+"slug": "lnkran-lan"
+},
+{
+"name": "Masallı",
+"slug": "masalli"
+},
+{
+"name": "Mingəçevir",
+"slug": "mingcevir"
+},
+{
+"name": "Naftalan",
+"slug": "naftalan"
+},
+{
+"name": "Naxçıvan",
+"slug": "naxcivan"
+},
+{
+"name": "Neftçala",
+"slug": "neftcala"
+},
+{
+"name": "Oğuz",
+"slug": "oguz"
+},
+{
+"name": "Qax",
+"slug": "qax"
+},
+{
+"name": "Qazax",
+"slug": "qazax"
+},
+{
+"name": "Qobustan",
+"slug": "qobustan"
+},
+{
+"name": "Quba",
+"slug": "quba"
+},
+{
+"name": "Qubadlı",
+"slug": "qubadli"
+},
+{
+"name": "Qusar",
+"slug": "qusar"
+},
+{
+"name": "Qəbələ",
+"slug": "qbl"
+},
+{
+"name": "Saatlı",
+"slug": "saatli"
+},
+{
+"name": "Sabirabad",
+"slug": "sabirabad"
+},
+{
+"name": "Salyan",
+"slug": "salyan"
+},
+{
+"name": "Samux",
+"slug": "samux"
+},
+{
+"name": "Siyəzən",
+"slug": "siyzn"
+},
+{
+"name": "Sumqayıt",
+"slug": "sumqayit"
+},
+{
+"name": "Tovuz",
+"slug": "tovuz"
+},
+{
+"name": "Tərtər",
+"slug": "trtr"
+},
+{
+"name": "Ucar",
+"slug": "ucar"
+},
+{
+"name": "Xankəndi",
+"slug": "xankndi"
+},
+{
+"name": "Xaçmaz",
+"slug": "xacmaz"
+},
+{
+"name": "Xocalı",
+"slug": "xocali"
+},
+{
+"name": "Xocavənd",
+"slug": "xocavnd"
+},
+{
+"name": "Xızı",
+"slug": "xizi"
+},
+{
+"name": "Yardımlı",
+"slug": "yardimli"
+},
+{
+"name": "Yevlax (municipality)",
+"slug": "yevlax-ye"
+},
+{
+"name": "Yevlax (rayon)",
+"slug": "yevlax-yev"
+},
+{
+"name": "Zaqatala",
+"slug": "zaqatala"
+},
+{
+"name": "Zəngilan",
+"slug": "zngilan"
+},
+{
+"name": "Zərdab",
+"slug": "zrdab"
+},
+{
+"name": "Şabran",
+"slug": "sabran"
+},
+{
+"name": "Şamaxı",
+"slug": "samaxi"
+},
+{
+"name": "Şirvan",
+"slug": "sirvan"
+},
+{
+"name": "Şuşa",
+"slug": "susa"
+},
+{
+"name": "Şəki (municipality)",
+"slug": "ski-sa"
+},
+{
+"name": "Şəki (rayon)",
+"slug": "ski-sak"
+},
+{
+"name": "Şəmkir",
+"slug": "smkir"
+}
+],
+"BA": [
+{
+"name": "Brčko distrikt",
+"slug": "brcko-distrikt"
+},
+{
+"name": "Federacija Bosne i Hercegovine",
+"slug": "federacija-bosne-i-hercegovine"
+},
+{
+"name": "Republika Srpska",
+"slug": "republika-srpska"
+}
+],
+"BB": [
+{
+"name": "Christ Church",
+"slug": "christ-church"
+},
+{
+"name": "Saint Andrew",
+"slug": "saint-andrew"
+},
+{
+"name": "Saint George",
+"slug": "saint-george"
+},
+{
+"name": "Saint James",
+"slug": "saint-james"
+},
+{
+"name": "Saint John",
+"slug": "saint-john"
+},
+{
+"name": "Saint Joseph",
+"slug": "saint-joseph"
+},
+{
+"name": "Saint Lucy",
+"slug": "saint-lucy"
+},
+{
+"name": "Saint Michael",
+"slug": "saint-michael"
+},
+{
+"name": "Saint Peter",
+"slug": "saint-peter"
+},
+{
+"name": "Saint Philip",
+"slug": "saint-philip"
+},
+{
+"name": "Saint Thomas",
+"slug": "saint-thomas"
+}
+],
+"BD": [
+{
+"name": "Barishal",
+"slug": "barishal"
+},
+{
+"name": "Chattogram",
+"slug": "chattogram"
+},
+{
+"name": "Dhaka",
+"slug": "dhaka"
+},
+{
+"name": "Khulna",
+"slug": "khulna"
+},
+{
+"name": "Mymensingh",
+"slug": "mymensingh"
+},
+{
+"name": "Rajshahi",
+"slug": "rajshahi"
+},
+{
+"name": "Rangpur",
+"slug": "rangpur"
+},
+{
+"name": "Sylhet",
+"slug": "sylhet"
+}
+],
+"BE": [
+{
+"name": "Bruxelles-Capitale, Région de",
+"slug": "bruxelles-capitale-region-de"
+},
+{
+"name": "Vlaams Gewest",
+"slug": "vlaams-gewest"
+},
+{
+"name": "wallonne, Région",
+"slug": "wallonne-region"
+}
+],
+"BF": [
+{
+"name": "Boucle du Mouhoun",
+"slug": "boucle-du-mouhoun"
+},
+{
+"name": "Cascades",
+"slug": "cascades"
+},
+{
+"name": "Centre",
+"slug": "centre"
+},
+{
+"name": "Centre-Est",
+"slug": "centre-est"
+},
+{
+"name": "Centre-Nord",
+"slug": "centre-nord"
+},
+{
+"name": "Centre-Ouest",
+"slug": "centre-ouest"
+},
+{
+"name": "Centre-Sud",
+"slug": "centre-sud"
+},
+{
+"name": "Est",
+"slug": "est"
+},
+{
+"name": "Hauts-Bassins",
+"slug": "hauts-bassins"
+},
+{
+"name": "Nord",
+"slug": "nord"
+},
+{
+"name": "Plateau-Central",
+"slug": "plateau-central"
+},
+{
+"name": "Sahel",
+"slug": "sahel"
+},
+{
+"name": "Sud-Ouest",
+"slug": "sud-ouest"
+}
+],
+"BG": [
+{
+"name": "Blagoevgrad",
+"slug": "blagoevgrad"
+},
+{
+"name": "Burgas",
+"slug": "burgas"
+},
+{
+"name": "Dobrich",
+"slug": "dobrich"
+},
+{
+"name": "Gabrovo",
+"slug": "gabrovo"
+},
+{
+"name": "Haskovo",
+"slug": "haskovo"
+},
+{
+"name": "Kardzhali",
+"slug": "kardzhali"
+},
+{
+"name": "Kyustendil",
+"slug": "kyustendil"
+},
+{
+"name": "Lovech",
+"slug": "lovech"
+},
+{
+"name": "Montana",
+"slug": "montana"
+},
+{
+"name": "Pazardzhik",
+"slug": "pazardzhik"
+},
+{
+"name": "Pernik",
+"slug": "pernik"
+},
+{
+"name": "Pleven",
+"slug": "pleven"
+},
+{
+"name": "Plovdiv",
+"slug": "plovdiv"
+},
+{
+"name": "Razgrad",
+"slug": "razgrad"
+},
+{
+"name": "Ruse",
+"slug": "ruse"
+},
+{
+"name": "Shumen",
+"slug": "shumen"
+},
+{
+"name": "Silistra",
+"slug": "silistra"
+},
+{
+"name": "Sliven",
+"slug": "sliven"
+},
+{
+"name": "Smolyan",
+"slug": "smolyan"
+},
+{
+"name": "Sofia",
+"slug": "sofia"
+},
+{
+"name": "Sofia (stolitsa)",
+"slug": "sofia-stolitsa"
+},
+{
+"name": "Stara Zagora",
+"slug": "stara-zagora"
+},
+{
+"name": "Targovishte",
+"slug": "targovishte"
+},
+{
+"name": "Varna",
+"slug": "varna"
+},
+{
+"name": "Veliko Tarnovo",
+"slug": "veliko-tarnovo"
+},
+{
+"name": "Vidin",
+"slug": "vidin"
+},
+{
+"name": "Vratsa",
+"slug": "vratsa"
+},
+{
+"name": "Yambol",
+"slug": "yambol"
+}
+],
+"BH": [
+{
+"name": "Al Janūbīyah",
+"slug": "al-janubiyah"
+},
+{
+"name": "Al Muḩarraq",
+"slug": "al-muharraq"
+},
+{
+"name": "Al ‘Āşimah",
+"slug": "al-asimah"
+},
+{
+"name": "Ash Shamālīyah",
+"slug": "ash-shamaliyah"
+}
+],
+"BI": [
+{
+"name": "Bubanza",
+"slug": "bubanza"
+},
+{
+"name": "Bujumbura Mairie",
+"slug": "bujumbura-mairie"
+},
+{
+"name": "Bujumbura Rural",
+"slug": "bujumbura-rural"
+},
+{
+"name": "Bururi",
+"slug": "bururi"
+},
+{
+"name": "Cankuzo",
+"slug": "cankuzo"
+},
+{
+"name": "Cibitoke",
+"slug": "cibitoke"
+},
+{
+"name": "Gitega",
+"slug": "gitega"
+},
+{
+"name": "Karuzi",
+"slug": "karuzi"
+},
+{
+"name": "Kayanza",
+"slug": "kayanza"
+},
+{
+"name": "Kirundo",
+"slug": "kirundo"
+},
+{
+"name": "Makamba",
+"slug": "makamba"
+},
+{
+"name": "Muramvya",
+"slug": "muramvya"
+},
+{
+"name": "Muyinga",
+"slug": "muyinga"
+},
+{
+"name": "Mwaro",
+"slug": "mwaro"
+},
+{
+"name": "Ngozi",
+"slug": "ngozi"
+},
+{
+"name": "Rumonge",
+"slug": "rumonge"
+},
+{
+"name": "Rutana",
+"slug": "rutana"
+},
+{
+"name": "Ruyigi",
+"slug": "ruyigi"
+}
+],
+"BJ": [
+{
+"name": "Alibori",
+"slug": "alibori"
+},
+{
+"name": "Atacora",
+"slug": "atacora"
+},
+{
+"name": "Atlantique",
+"slug": "atlantique"
+},
+{
+"name": "Borgou",
+"slug": "borgou"
+},
+{
+"name": "Collines",
+"slug": "collines"
+},
+{
+"name": "Couffo",
+"slug": "couffo"
+},
+{
+"name": "Donga",
+"slug": "donga"
+},
+{
+"name": "Littoral",
+"slug": "littoral"
+},
+{
+"name": "Mono",
+"slug": "mono"
+},
+{
+"name": "Ouémé",
+"slug": "oueme"
+},
+{
+"name": "Plateau",
+"slug": "plateau"
+},
+{
+"name": "Zou",
+"slug": "zou"
+}
+],
+"BN": [
+{
+"name": "Belait",
+"slug": "belait"
+},
+{
+"name": "Brunei-Muara",
+"slug": "brunei-muara"
+},
+{
+"name": "Temburong",
+"slug": "temburong"
+},
+{
+"name": "Tutong",
+"slug": "tutong"
+}
+],
+"BO": [
+{
+"name": "Chuquisaca",
+"slug": "chuquisaca"
+},
+{
+"name": "Cochabamba",
+"slug": "cochabamba"
+},
+{
+"name": "El Beni",
+"slug": "el-beni"
+},
+{
+"name": "La Paz",
+"slug": "la-paz"
+},
+{
+"name": "Oruro",
+"slug": "oruro"
+},
+{
+"name": "Pando",
+"slug": "pando"
+},
+{
+"name": "Potosí",
+"slug": "potosi"
+},
+{
+"name": "Santa Cruz",
+"slug": "santa-cruz"
+},
+{
+"name": "Tarija",
+"slug": "tarija"
+}
+],
+"BQ": [
+{
+"name": "Bonaire",
+"slug": "bonaire"
+},
+{
+"name": "Saba",
+"slug": "saba"
+},
+{
+"name": "Sint Eustatius",
+"slug": "sint-eustatius"
+}
+],
+"BR": [
+{
+"name": "Acre",
+"slug": "acre"
+},
+{
+"name": "Alagoas",
+"slug": "alagoas"
+},
+{
+"name": "Amapá",
+"slug": "amapa"
+},
+{
+"name": "Amazonas",
+"slug": "amazonas"
+},
+{
+"name": "Bahia",
+"slug": "bahia"
+},
+{
+"name": "Ceará",
+"slug": "ceara"
+},
+{
+"name": "Distrito Federal",
+"slug": "distrito-federal"
+},
+{
+"name": "Espírito Santo",
+"slug": "espirito-santo"
+},
+{
+"name": "Goiás",
+"slug": "goias"
+},
+{
+"name": "Maranhão",
+"slug": "maranhao"
+},
+{
+"name": "Mato Grosso",
+"slug": "mato-grosso"
+},
+{
+"name": "Mato Grosso do Sul",
+"slug": "mato-grosso-do-sul"
+},
+{
+"name": "Minas Gerais",
+"slug": "minas-gerais"
+},
+{
+"name": "Paraná",
+"slug": "parana"
+},
+{
+"name": "Paraíba",
+"slug": "paraiba"
+},
+{
+"name": "Pará",
+"slug": "para"
+},
+{
+"name": "Pernambuco",
+"slug": "pernambuco"
+},
+{
+"name": "Piauí",
+"slug": "piaui"
+},
+{
+"name": "Rio de Janeiro",
+"slug": "rio-de-janeiro"
+},
+{
+"name": "Rio Grande do Norte",
+"slug": "rio-grande-do-norte"
+},
+{
+"name": "Rio Grande do Sul",
+"slug": "rio-grande-do-sul"
+},
+{
+"name": "Rondônia",
+"slug": "rondonia"
+},
+{
+"name": "Roraima",
+"slug": "roraima"
+},
+{
+"name": "Santa Catarina",
+"slug": "santa-catarina"
+},
+{
+"name": "Sergipe",
+"slug": "sergipe"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo"
+},
+{
+"name": "Tocantins",
+"slug": "tocantins"
+}
+],
+"BS": [
+{
+"name": "Acklins",
+"slug": "acklins"
+},
+{
+"name": "Berry Islands",
+"slug": "berry-islands"
+},
+{
+"name": "Bimini",
+"slug": "bimini"
+},
+{
+"name": "Black Point",
+"slug": "black-point"
+},
+{
+"name": "Cat Island",
+"slug": "cat-island"
+},
+{
+"name": "Central Abaco",
+"slug": "central-abaco"
+},
+{
+"name": "Central Andros",
+"slug": "central-andros"
+},
+{
+"name": "Central Eleuthera",
+"slug": "central-eleuthera"
+},
+{
+"name": "City of Freeport",
+"slug": "city-of-freeport"
+},
+{
+"name": "Crooked Island and Long Cay",
+"slug": "crooked-island-and-long-cay"
+},
+{
+"name": "East Grand Bahama",
+"slug": "east-grand-bahama"
+},
+{
+"name": "Exuma",
+"slug": "exuma"
+},
+{
+"name": "Grand Cay",
+"slug": "grand-cay"
+},
+{
+"name": "Harbour Island",
+"slug": "harbour-island"
+},
+{
+"name": "Hope Town",
+"slug": "hope-town"
+},
+{
+"name": "Inagua",
+"slug": "inagua"
+},
+{
+"name": "Long Island",
+"slug": "long-island"
+},
+{
+"name": "Mangrove Cay",
+"slug": "mangrove-cay"
+},
+{
+"name": "Mayaguana",
+"slug": "mayaguana"
+},
+{
+"name": "Moore's Island",
+"slug": "moore-s-island"
+},
+{
+"name": "New Providence",
+"slug": "new-providence"
+},
+{
+"name": "North Abaco",
+"slug": "north-abaco"
+},
+{
+"name": "North Andros",
+"slug": "north-andros"
+},
+{
+"name": "North Eleuthera",
+"slug": "north-eleuthera"
+},
+{
+"name": "Ragged Island",
+"slug": "ragged-island"
+},
+{
+"name": "Rum Cay",
+"slug": "rum-cay"
+},
+{
+"name": "San Salvador",
+"slug": "san-salvador"
+},
+{
+"name": "South Abaco",
+"slug": "south-abaco"
+},
+{
+"name": "South Andros",
+"slug": "south-andros"
+},
+{
+"name": "South Eleuthera",
+"slug": "south-eleuthera"
+},
+{
+"name": "Spanish Wells",
+"slug": "spanish-wells"
+},
+{
+"name": "West Grand Bahama",
+"slug": "west-grand-bahama"
+}
+],
+"BT": [
+{
+"name": "Bumthang",
+"slug": "bumthang"
+},
+{
+"name": "Chhukha",
+"slug": "chhukha"
+},
+{
+"name": "Dagana",
+"slug": "dagana"
+},
+{
+"name": "Gasa",
+"slug": "gasa"
+},
+{
+"name": "Haa",
+"slug": "haa"
+},
+{
+"name": "Lhuentse",
+"slug": "lhuentse"
+},
+{
+"name": "Monggar",
+"slug": "monggar"
+},
+{
+"name": "Paro",
+"slug": "paro"
+},
+{
+"name": "Pema Gatshel",
+"slug": "pema-gatshel"
+},
+{
+"name": "Punakha",
+"slug": "punakha"
+},
+{
+"name": "Samdrup Jongkhar",
+"slug": "samdrup-jongkhar"
+},
+{
+"name": "Samtse",
+"slug": "samtse"
+},
+{
+"name": "Sarpang",
+"slug": "sarpang"
+},
+{
+"name": "Thimphu",
+"slug": "thimphu"
+},
+{
+"name": "Trashi Yangtse",
+"slug": "trashi-yangtse"
+},
+{
+"name": "Trashigang",
+"slug": "trashigang"
+},
+{
+"name": "Trongsa",
+"slug": "trongsa"
+},
+{
+"name": "Tsirang",
+"slug": "tsirang"
+},
+{
+"name": "Wangdue Phodrang",
+"slug": "wangdue-phodrang"
+},
+{
+"name": "Zhemgang",
+"slug": "zhemgang"
+}
+],
+"BW": [
+{
+"name": "Central",
+"slug": "central"
+},
+{
+"name": "Chobe",
+"slug": "chobe"
+},
+{
+"name": "Francistown",
+"slug": "francistown"
+},
+{
+"name": "Gaborone",
+"slug": "gaborone"
+},
+{
+"name": "Ghanzi",
+"slug": "ghanzi"
+},
+{
+"name": "Jwaneng",
+"slug": "jwaneng"
+},
+{
+"name": "Kgalagadi",
+"slug": "kgalagadi"
+},
+{
+"name": "Kgatleng",
+"slug": "kgatleng"
+},
+{
+"name": "Kweneng",
+"slug": "kweneng"
+},
+{
+"name": "Lobatse",
+"slug": "lobatse"
+},
+{
+"name": "North East",
+"slug": "north-east"
+},
+{
+"name": "North West",
+"slug": "north-west"
+},
+{
+"name": "Selibe Phikwe",
+"slug": "selibe-phikwe"
+},
+{
+"name": "South East",
+"slug": "south-east"
+},
+{
+"name": "Southern",
+"slug": "southern"
+},
+{
+"name": "Sowa Town",
+"slug": "sowa-town"
+}
+],
+"BY": [
+{
+"name": "Bresckaja voblasć",
+"slug": "bresckaja-voblasc"
+},
+{
+"name": "Gomel'skaja oblast'",
+"slug": "gomel-skaja-oblast"
+},
+{
+"name": "Gorod Minsk",
+"slug": "gorod-minsk"
+},
+{
+"name": "Grodnenskaja oblast'",
+"slug": "grodnenskaja-oblast"
+},
+{
+"name": "Mahilioŭskaja voblasć",
+"slug": "mahiliouskaja-voblasc"
+},
+{
+"name": "Minskaja oblast'",
+"slug": "minskaja-oblast"
+},
+{
+"name": "Viciebskaja voblasć",
+"slug": "viciebskaja-voblasc"
+}
+],
+"BZ": [
+{
+"name": "Belize",
+"slug": "belize"
+},
+{
+"name": "Cayo",
+"slug": "cayo"
+},
+{
+"name": "Corozal",
+"slug": "corozal"
+},
+{
+"name": "Orange Walk",
+"slug": "orange-walk"
+},
+{
+"name": "Stann Creek",
+"slug": "stann-creek"
+},
+{
+"name": "Toledo",
+"slug": "toledo"
+}
+],
+"CA": [
+{
+"name": "Alberta",
+"slug": "alberta"
+},
+{
+"name": "British Columbia",
+"slug": "british-columbia"
+},
+{
+"name": "Manitoba",
+"slug": "manitoba"
+},
+{
+"name": "New Brunswick",
+"slug": "new-brunswick"
+},
+{
+"name": "Newfoundland and Labrador",
+"slug": "newfoundland-and-labrador"
+},
+{
+"name": "Northwest Territories",
+"slug": "northwest-territories"
+},
+{
+"name": "Nova Scotia",
+"slug": "nova-scotia"
+},
+{
+"name": "Nunavut",
+"slug": "nunavut"
+},
+{
+"name": "Ontario",
+"slug": "ontario"
+},
+{
+"name": "Prince Edward Island",
+"slug": "prince-edward-island"
+},
+{
+"name": "Quebec",
+"slug": "quebec"
+},
+{
+"name": "Saskatchewan",
+"slug": "saskatchewan"
+},
+{
+"name": "Yukon",
+"slug": "yukon"
+}
+],
+"CD": [
+{
+"name": "Bas-Uélé",
+"slug": "bas-uele"
+},
+{
+"name": "Haut-Katanga",
+"slug": "haut-katanga"
+},
+{
+"name": "Haut-Lomami",
+"slug": "haut-lomami"
+},
+{
+"name": "Haut-Uélé",
+"slug": "haut-uele"
+},
+{
+"name": "Ituri",
+"slug": "ituri"
+},
+{
+"name": "Kasaï",
+"slug": "kasai"
+},
+{
+"name": "Kasaï Central",
+"slug": "kasai-central"
+},
+{
+"name": "Kasaï Oriental",
+"slug": "kasai-oriental"
+},
+{
+"name": "Kinshasa",
+"slug": "kinshasa"
+},
+{
+"name": "Kongo Central",
+"slug": "kongo-central"
+},
+{
+"name": "Kwango",
+"slug": "kwango"
+},
+{
+"name": "Kwilu",
+"slug": "kwilu"
+},
+{
+"name": "Lomami",
+"slug": "lomami"
+},
+{
+"name": "Lualaba",
+"slug": "lualaba"
+},
+{
+"name": "Mai-Ndombe",
+"slug": "mai-ndombe"
+},
+{
+"name": "Maniema",
+"slug": "maniema"
+},
+{
+"name": "Mongala",
+"slug": "mongala"
+},
+{
+"name": "Nord-Kivu",
+"slug": "nord-kivu"
+},
+{
+"name": "Nord-Ubangi",
+"slug": "nord-ubangi"
+},
+{
+"name": "Sankuru",
+"slug": "sankuru"
+},
+{
+"name": "Sud-Kivu",
+"slug": "sud-kivu"
+},
+{
+"name": "Sud-Ubangi",
+"slug": "sud-ubangi"
+},
+{
+"name": "Tanganyika",
+"slug": "tanganyika"
+},
+{
+"name": "Tshopo",
+"slug": "tshopo"
+},
+{
+"name": "Tshuapa",
+"slug": "tshuapa"
+},
+{
+"name": "Équateur",
+"slug": "equateur"
+}
+],
+"CF": [
+{
+"name": "Bamingui-Bangoran",
+"slug": "bamingui-bangoran"
+},
+{
+"name": "Bangui",
+"slug": "bangui"
+},
+{
+"name": "Basse-Kotto",
+"slug": "basse-kotto"
+},
+{
+"name": "Gribingui",
+"slug": "gribingui"
+},
+{
+"name": "Haut-Mbomou",
+"slug": "haut-mbomou"
+},
+{
+"name": "Haute-Kotto",
+"slug": "haute-kotto"
+},
+{
+"name": "Haute-Sangha / Mambéré-Kadéï",
+"slug": "haute-sangha-mambere-kadei"
+},
+{
+"name": "Kémo-Gribingui",
+"slug": "kemo-gribingui"
+},
+{
+"name": "Lobaye",
+"slug": "lobaye"
+},
+{
+"name": "Mbomou",
+"slug": "mbomou"
+},
+{
+"name": "Nana-Mambéré",
+"slug": "nana-mambere"
+},
+{
+"name": "Ombella-Mpoko",
+"slug": "ombella-mpoko"
+},
+{
+"name": "Ouaka",
+"slug": "ouaka"
+},
+{
+"name": "Ouham",
+"slug": "ouham"
+},
+{
+"name": "Ouham-Pendé",
+"slug": "ouham-pende"
+},
+{
+"name": "Sangha",
+"slug": "sangha"
+},
+{
+"name": "Vakaga",
+"slug": "vakaga"
+}
+],
+"CG": [
+{
+"name": "Bouenza",
+"slug": "bouenza"
+},
+{
+"name": "Brazzaville",
+"slug": "brazzaville"
+},
+{
+"name": "Cuvette",
+"slug": "cuvette"
+},
+{
+"name": "Cuvette-Ouest",
+"slug": "cuvette-ouest"
+},
+{
+"name": "Kouilou",
+"slug": "kouilou"
+},
+{
+"name": "Likouala",
+"slug": "likouala"
+},
+{
+"name": "Lékoumou",
+"slug": "lekoumou"
+},
+{
+"name": "Niari",
+"slug": "niari"
+},
+{
+"name": "Plateaux",
+"slug": "plateaux"
+},
+{
+"name": "Pointe-Noire",
+"slug": "pointe-noire"
+},
+{
+"name": "Pool",
+"slug": "pool"
+},
+{
+"name": "Sangha",
+"slug": "sangha"
+}
+],
+"CH": [
+{
+"name": "Aargau",
+"slug": "aargau"
+},
+{
+"name": "Appenzell Ausserrhoden",
+"slug": "appenzell-ausserrhoden"
+},
+{
+"name": "Appenzell Innerrhoden",
+"slug": "appenzell-innerrhoden"
+},
+{
+"name": "Basel-Landschaft",
+"slug": "basel-landschaft"
+},
+{
+"name": "Basel-Stadt",
+"slug": "basel-stadt"
+},
+{
+"name": "Berne",
+"slug": "berne"
+},
+{
+"name": "Fribourg",
+"slug": "fribourg"
+},
+{
+"name": "Genève",
+"slug": "geneve"
+},
+{
+"name": "Glarus",
+"slug": "glarus"
+},
+{
+"name": "Graubünden",
+"slug": "graubunden"
+},
+{
+"name": "Jura",
+"slug": "jura"
+},
+{
+"name": "Luzern",
+"slug": "luzern"
+},
+{
+"name": "Neuchâtel",
+"slug": "neuchatel"
+},
+{
+"name": "Nidwalden",
+"slug": "nidwalden"
+},
+{
+"name": "Obwalden",
+"slug": "obwalden"
+},
+{
+"name": "Sankt Gallen",
+"slug": "sankt-gallen"
+},
+{
+"name": "Schaffhausen",
+"slug": "schaffhausen"
+},
+{
+"name": "Schwyz",
+"slug": "schwyz"
+},
+{
+"name": "Solothurn",
+"slug": "solothurn"
+},
+{
+"name": "Thurgau",
+"slug": "thurgau"
+},
+{
+"name": "Ticino",
+"slug": "ticino"
+},
+{
+"name": "Uri",
+"slug": "uri"
+},
+{
+"name": "Valais",
+"slug": "valais"
+},
+{
+"name": "Vaud",
+"slug": "vaud"
+},
+{
+"name": "Zug",
+"slug": "zug"
+},
+{
+"name": "Zürich",
+"slug": "zurich"
+}
+],
+"CI": [
+{
+"name": "Abidjan",
+"slug": "abidjan"
+},
+{
+"name": "Bas-Sassandra",
+"slug": "bas-sassandra"
+},
+{
+"name": "Comoé",
+"slug": "comoe"
+},
+{
+"name": "Denguélé",
+"slug": "denguele"
+},
+{
+"name": "Gôh-Djiboua",
+"slug": "goh-djiboua"
+},
+{
+"name": "Lacs",
+"slug": "lacs"
+},
+{
+"name": "Lagunes",
+"slug": "lagunes"
+},
+{
+"name": "Montagnes",
+"slug": "montagnes"
+},
+{
+"name": "Sassandra-Marahoué",
+"slug": "sassandra-marahoue"
+},
+{
+"name": "Savanes",
+"slug": "savanes"
+},
+{
+"name": "Vallée du Bandama",
+"slug": "vallee-du-bandama"
+},
+{
+"name": "Woroba",
+"slug": "woroba"
+},
+{
+"name": "Yamoussoukro",
+"slug": "yamoussoukro"
+},
+{
+"name": "Zanzan",
+"slug": "zanzan"
+}
+],
+"CL": [
+{
+"name": "Aisén del General Carlos Ibañez del Campo",
+"slug": "aisen-del-general-carlos-ibanez-del-campo"
+},
+{
+"name": "Antofagasta",
+"slug": "antofagasta"
+},
+{
+"name": "Arica y Parinacota",
+"slug": "arica-y-parinacota"
+},
+{
+"name": "Atacama",
+"slug": "atacama"
+},
+{
+"name": "Biobío",
+"slug": "biobio"
+},
+{
+"name": "Coquimbo",
+"slug": "coquimbo"
+},
+{
+"name": "La Araucanía",
+"slug": "la-araucania"
+},
+{
+"name": "Libertador General Bernardo O'Higgins",
+"slug": "libertador-general-bernardo-o-higgins"
+},
+{
+"name": "Los Lagos",
+"slug": "los-lagos"
+},
+{
+"name": "Los Ríos",
+"slug": "los-rios"
+},
+{
+"name": "Magallanes",
+"slug": "magallanes"
+},
+{
+"name": "Maule",
+"slug": "maule"
+},
+{
+"name": "Región Metropolitana de Santiago",
+"slug": "region-metropolitana-de-santiago"
+},
+{
+"name": "Tarapacá",
+"slug": "tarapaca"
+},
+{
+"name": "Valparaíso",
+"slug": "valparaiso"
+},
+{
+"name": "Ñuble",
+"slug": "nuble"
+}
+],
+"CM": [
+{
+"name": "Adamaoua",
+"slug": "adamaoua"
+},
+{
+"name": "Centre",
+"slug": "centre"
+},
+{
+"name": "East",
+"slug": "east"
+},
+{
+"name": "Far North",
+"slug": "far-north"
+},
+{
+"name": "Littoral",
+"slug": "littoral"
+},
+{
+"name": "North",
+"slug": "north"
+},
+{
+"name": "North-West",
+"slug": "north-west"
+},
+{
+"name": "South",
+"slug": "south"
+},
+{
+"name": "South-West",
+"slug": "south-west"
+},
+{
+"name": "West",
+"slug": "west"
+}
+],
+"CN": [
+{
+"name": "Anhui",
+"slug": "anhui"
+},
+{
+"name": "Beijing",
+"slug": "beijing"
+},
+{
+"name": "Chongqing",
+"slug": "chongqing"
+},
+{
+"name": "Fujian",
+"slug": "fujian"
+},
+{
+"name": "Gansu",
+"slug": "gansu"
+},
+{
+"name": "Guangdong",
+"slug": "guangdong"
+},
+{
+"name": "Guangxi Zhuangzu Zizhiqu",
+"slug": "guangxi-zhuangzu-zizhiqu"
+},
+{
+"name": "Guizhou",
+"slug": "guizhou"
+},
+{
+"name": "Hainan",
+"slug": "hainan"
+},
+{
+"name": "Hebei",
+"slug": "hebei"
+},
+{
+"name": "Heilongjiang",
+"slug": "heilongjiang"
+},
+{
+"name": "Henan",
+"slug": "henan"
+},
+{
+"name": "Hubei",
+"slug": "hubei"
+},
+{
+"name": "Hunan",
+"slug": "hunan"
+},
+{
+"name": "Jiangsu",
+"slug": "jiangsu"
+},
+{
+"name": "Jiangxi",
+"slug": "jiangxi"
+},
+{
+"name": "Jilin",
+"slug": "jilin"
+},
+{
+"name": "Liaoning",
+"slug": "liaoning"
+},
+{
+"name": "Nei Mongol Zizhiqu",
+"slug": "nei-mongol-zizhiqu"
+},
+{
+"name": "Ningxia Huizu Zizhiqu",
+"slug": "ningxia-huizu-zizhiqu"
+},
+{
+"name": "Qinghai",
+"slug": "qinghai"
+},
+{
+"name": "Shaanxi",
+"slug": "shaanxi"
+},
+{
+"name": "Shandong",
+"slug": "shandong"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai"
+},
+{
+"name": "Shanxi",
+"slug": "shanxi"
+},
+{
+"name": "Sichuan",
+"slug": "sichuan"
+},
+{
+"name": "Taiwan",
+"slug": "taiwan"
+},
+{
+"name": "Tianjin",
+"slug": "tianjin"
+},
+{
+"name": "Xinjiang Uygur Zizhiqu",
+"slug": "xinjiang-uygur-zizhiqu"
+},
+{
+"name": "Xizang Zizhiqu",
+"slug": "xizang-zizhiqu"
+},
+{
+"name": "Yunnan",
+"slug": "yunnan"
+},
+{
+"name": "Zhejiang",
+"slug": "zhejiang"
+}
+],
+"CO": [
+{
+"name": "Amazonas",
+"slug": "amazonas"
+},
+{
+"name": "Antioquia",
+"slug": "antioquia"
+},
+{
+"name": "Arauca",
+"slug": "arauca"
+},
+{
+"name": "Atlántico",
+"slug": "atlantico"
+},
+{
+"name": "Bolívar",
+"slug": "bolivar"
+},
+{
+"name": "Boyacá",
+"slug": "boyaca"
+},
+{
+"name": "Caldas",
+"slug": "caldas"
+},
+{
+"name": "Caquetá",
+"slug": "caqueta"
+},
+{
+"name": "Casanare",
+"slug": "casanare"
+},
+{
+"name": "Cauca",
+"slug": "cauca"
+},
+{
+"name": "Cesar",
+"slug": "cesar"
+},
+{
+"name": "Chocó",
+"slug": "choco"
+},
+{
+"name": "Cundinamarca",
+"slug": "cundinamarca"
+},
+{
+"name": "Córdoba",
+"slug": "cordoba"
+},
+{
+"name": "Distrito Capital de Bogotá",
+"slug": "distrito-capital-de-bogota"
+},
+{
+"name": "Guainía",
+"slug": "guainia"
+},
+{
+"name": "Guaviare",
+"slug": "guaviare"
+},
+{
+"name": "Huila",
+"slug": "huila"
+},
+{
+"name": "La Guajira",
+"slug": "la-guajira"
+},
+{
+"name": "Magdalena",
+"slug": "magdalena"
+},
+{
+"name": "Meta",
+"slug": "meta"
+},
+{
+"name": "Nariño",
+"slug": "narino"
+},
+{
+"name": "Norte de Santander",
+"slug": "norte-de-santander"
+},
+{
+"name": "Putumayo",
+"slug": "putumayo"
+},
+{
+"name": "Quindío",
+"slug": "quindio"
+},
+{
+"name": "Risaralda",
+"slug": "risaralda"
+},
+{
+"name": "San Andrés, Providencia y Santa Catalina",
+"slug": "san-andres-providencia-y-santa-catalina"
+},
+{
+"name": "Santander",
+"slug": "santander"
+},
+{
+"name": "Sucre",
+"slug": "sucre"
+},
+{
+"name": "Tolima",
+"slug": "tolima"
+},
+{
+"name": "Valle del Cauca",
+"slug": "valle-del-cauca"
+},
+{
+"name": "Vaupés",
+"slug": "vaupes"
+},
+{
+"name": "Vichada",
+"slug": "vichada"
+}
+],
+"CR": [
+{
+"name": "Alajuela",
+"slug": "alajuela"
+},
+{
+"name": "Cartago",
+"slug": "cartago"
+},
+{
+"name": "Guanacaste",
+"slug": "guanacaste"
+},
+{
+"name": "Heredia",
+"slug": "heredia"
+},
+{
+"name": "Limón",
+"slug": "limon"
+},
+{
+"name": "Puntarenas",
+"slug": "puntarenas"
+},
+{
+"name": "San José",
+"slug": "san-jose"
+}
+],
+"CU": [
+{
+"name": "Artemisa",
+"slug": "artemisa"
+},
+{
+"name": "Camagüey",
+"slug": "camaguey"
+},
+{
+"name": "Ciego de Ávila",
+"slug": "ciego-de-avila"
+},
+{
+"name": "Cienfuegos",
+"slug": "cienfuegos"
+},
+{
+"name": "Granma",
+"slug": "granma"
+},
+{
+"name": "Guantánamo",
+"slug": "guantanamo"
+},
+{
+"name": "Holguín",
+"slug": "holguin"
+},
+{
+"name": "Isla de la Juventud",
+"slug": "isla-de-la-juventud"
+},
+{
+"name": "La Habana",
+"slug": "la-habana"
+},
+{
+"name": "Las Tunas",
+"slug": "las-tunas"
+},
+{
+"name": "Matanzas",
+"slug": "matanzas"
+},
+{
+"name": "Mayabeque",
+"slug": "mayabeque"
+},
+{
+"name": "Pinar del Río",
+"slug": "pinar-del-rio"
+},
+{
+"name": "Sancti Spíritus",
+"slug": "sancti-spiritus"
+},
+{
+"name": "Santiago de Cuba",
+"slug": "santiago-de-cuba"
+},
+{
+"name": "Villa Clara",
+"slug": "villa-clara"
+}
+],
+"CV": [
+{
+"name": "Ilhas de Barlavento",
+"slug": "ilhas-de-barlavento"
+},
+{
+"name": "Ilhas de Sotavento",
+"slug": "ilhas-de-sotavento"
+}
+],
+"CY": [
+{
+"name": "Ammochostos",
+"slug": "ammochostos"
+},
+{
+"name": "Baf",
+"slug": "baf"
+},
+{
+"name": "Girne",
+"slug": "girne"
+},
+{
+"name": "Larnaka",
+"slug": "larnaka"
+},
+{
+"name": "Lefkosia",
+"slug": "lefkosia"
+},
+{
+"name": "Lemesos",
+"slug": "lemesos"
+}
+],
+"CZ": [
+{
+"name": "Jihomoravský kraj",
+"slug": "jihomoravsky-kraj"
+},
+{
+"name": "Jihočeský kraj",
+"slug": "jihocesky-kraj"
+},
+{
+"name": "Karlovarský kraj",
+"slug": "karlovarsky-kraj"
+},
+{
+"name": "Kraj Vysočina",
+"slug": "kraj-vysocina"
+},
+{
+"name": "Královéhradecký kraj",
+"slug": "kralovehradecky-kraj"
+},
+{
+"name": "Liberecký kraj",
+"slug": "liberecky-kraj"
+},
+{
+"name": "Moravskoslezský kraj",
+"slug": "moravskoslezsky-kraj"
+},
+{
+"name": "Olomoucký kraj",
+"slug": "olomoucky-kraj"
+},
+{
+"name": "Pardubický kraj",
+"slug": "pardubicky-kraj"
+},
+{
+"name": "Plzeňský kraj",
+"slug": "plzensky-kraj"
+},
+{
+"name": "Praha, Hlavní město",
+"slug": "praha-hlavni-mesto"
+},
+{
+"name": "Středočeský kraj",
+"slug": "stredocesky-kraj"
+},
+{
+"name": "Zlínský kraj",
+"slug": "zlinsky-kraj"
+},
+{
+"name": "Ústecký kraj",
+"slug": "ustecky-kraj"
+}
+],
+"DE": [
+{
+"name": "Baden-Württemberg",
+"slug": "baden-wurttemberg"
+},
+{
+"name": "Bayern",
+"slug": "bayern"
+},
+{
+"name": "Berlin",
+"slug": "berlin"
+},
+{
+"name": "Brandenburg",
+"slug": "brandenburg"
+},
+{
+"name": "Bremen",
+"slug": "bremen"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg"
+},
+{
+"name": "Hessen",
+"slug": "hessen"
+},
+{
+"name": "Mecklenburg-Vorpommern",
+"slug": "mecklenburg-vorpommern"
+},
+{
+"name": "Niedersachsen",
+"slug": "niedersachsen"
+},
+{
+"name": "Nordrhein-Westfalen",
+"slug": "nordrhein-westfalen"
+},
+{
+"name": "Rheinland-Pfalz",
+"slug": "rheinland-pfalz"
+},
+{
+"name": "Saarland",
+"slug": "saarland"
+},
+{
+"name": "Sachsen",
+"slug": "sachsen"
+},
+{
+"name": "Sachsen-Anhalt",
+"slug": "sachsen-anhalt"
+},
+{
+"name": "Schleswig-Holstein",
+"slug": "schleswig-holstein"
+},
+{
+"name": "Thüringen",
+"slug": "thuringen"
+}
+],
+"DJ": [
+{
+"name": "Ali Sabieh",
+"slug": "ali-sabieh"
+},
+{
+"name": "Arta",
+"slug": "arta"
+},
+{
+"name": "Dikhil",
+"slug": "dikhil"
+},
+{
+"name": "Djibouti",
+"slug": "djibouti"
+},
+{
+"name": "Obock",
+"slug": "obock"
+},
+{
+"name": "Tadjourah",
+"slug": "tadjourah"
+}
+],
+"DK": [
+{
+"name": "Hovedstaden",
+"slug": "hovedstaden"
+},
+{
+"name": "Midtjylland",
+"slug": "midtjylland"
+},
+{
+"name": "Nordjylland",
+"slug": "nordjylland"
+},
+{
+"name": "Sjælland",
+"slug": "sjaelland"
+},
+{
+"name": "Syddanmark",
+"slug": "syddanmark"
+}
+],
+"DM": [
+{
+"name": "Saint Andrew",
+"slug": "saint-andrew"
+},
+{
+"name": "Saint David",
+"slug": "saint-david"
+},
+{
+"name": "Saint George",
+"slug": "saint-george"
+},
+{
+"name": "Saint John",
+"slug": "saint-john"
+},
+{
+"name": "Saint Joseph",
+"slug": "saint-joseph"
+},
+{
+"name": "Saint Luke",
+"slug": "saint-luke"
+},
+{
+"name": "Saint Mark",
+"slug": "saint-mark"
+},
+{
+"name": "Saint Patrick",
+"slug": "saint-patrick"
+},
+{
+"name": "Saint Paul",
+"slug": "saint-paul"
+},
+{
+"name": "Saint Peter",
+"slug": "saint-peter"
+}
+],
+"DO": [
+{
+"name": "Cibao Nordeste",
+"slug": "cibao-nordeste"
+},
+{
+"name": "Cibao Noroeste",
+"slug": "cibao-noroeste"
+},
+{
+"name": "Cibao Norte",
+"slug": "cibao-norte"
+},
+{
+"name": "Cibao Sur",
+"slug": "cibao-sur"
+},
+{
+"name": "El Valle",
+"slug": "el-valle"
+},
+{
+"name": "Enriquillo",
+"slug": "enriquillo"
+},
+{
+"name": "Higuamo",
+"slug": "higuamo"
+},
+{
+"name": "Ozama",
+"slug": "ozama"
+},
+{
+"name": "Valdesia",
+"slug": "valdesia"
+},
+{
+"name": "Yuma",
+"slug": "yuma"
+}
+],
+"DZ": [
+{
+"name": "Adrar",
+"slug": "adrar"
+},
+{
+"name": "Alger",
+"slug": "alger"
+},
+{
+"name": "Annaba",
+"slug": "annaba"
+},
+{
+"name": "Aïn Defla",
+"slug": "ain-defla"
+},
+{
+"name": "Aïn Témouchent",
+"slug": "ain-temouchent"
+},
+{
+"name": "Batna",
+"slug": "batna"
+},
+{
+"name": "Biskra",
+"slug": "biskra"
+},
+{
+"name": "Blida",
+"slug": "blida"
+},
+{
+"name": "Bordj Badji Mokhtar",
+"slug": "bordj-badji-mokhtar"
+},
+{
+"name": "Bordj Bou Arréridj",
+"slug": "bordj-bou-arreridj"
+},
+{
+"name": "Bouira",
+"slug": "bouira"
+},
+{
+"name": "Boumerdès",
+"slug": "boumerdes"
+},
+{
+"name": "Béchar",
+"slug": "bechar"
+},
+{
+"name": "Béjaïa",
+"slug": "bejaia"
+},
+{
+"name": "Béni Abbès",
+"slug": "beni-abbes"
+},
+{
+"name": "Chlef",
+"slug": "chlef"
+},
+{
+"name": "Constantine",
+"slug": "constantine"
+},
+{
+"name": "Djanet",
+"slug": "djanet"
+},
+{
+"name": "Djelfa",
+"slug": "djelfa"
+},
+{
+"name": "El Bayadh",
+"slug": "el-bayadh"
+},
+{
+"name": "El Meghaier",
+"slug": "el-meghaier"
+},
+{
+"name": "El Meniaa",
+"slug": "el-meniaa"
+},
+{
+"name": "El Oued",
+"slug": "el-oued"
+},
+{
+"name": "El Tarf",
+"slug": "el-tarf"
+},
+{
+"name": "Ghardaïa",
+"slug": "ghardaia"
+},
+{
+"name": "Guelma",
+"slug": "guelma"
+},
+{
+"name": "Illizi",
+"slug": "illizi"
+},
+{
+"name": "In Guezzam",
+"slug": "in-guezzam"
+},
+{
+"name": "In Salah",
+"slug": "in-salah"
+},
+{
+"name": "Jijel",
+"slug": "jijel"
+},
+{
+"name": "Khenchela",
+"slug": "khenchela"
+},
+{
+"name": "Laghouat",
+"slug": "laghouat"
+},
+{
+"name": "M'sila",
+"slug": "m-sila"
+},
+{
+"name": "Mascara",
+"slug": "mascara"
+},
+{
+"name": "Mila",
+"slug": "mila"
+},
+{
+"name": "Mostaganem",
+"slug": "mostaganem"
+},
+{
+"name": "Médéa",
+"slug": "medea"
+},
+{
+"name": "Naama",
+"slug": "naama"
+},
+{
+"name": "Oran",
+"slug": "oran"
+},
+{
+"name": "Ouargla",
+"slug": "ouargla"
+},
+{
+"name": "Ouled Djellal",
+"slug": "ouled-djellal"
+},
+{
+"name": "Oum el Bouaghi",
+"slug": "oum-el-bouaghi"
+},
+{
+"name": "Relizane",
+"slug": "relizane"
+},
+{
+"name": "Saïda",
+"slug": "saida"
+},
+{
+"name": "Sidi Bel Abbès",
+"slug": "sidi-bel-abbes"
+},
+{
+"name": "Skikda",
+"slug": "skikda"
+},
+{
+"name": "Souk Ahras",
+"slug": "souk-ahras"
+},
+{
+"name": "Sétif",
+"slug": "setif"
+},
+{
+"name": "Tamanrasset",
+"slug": "tamanrasset"
+},
+{
+"name": "Tiaret",
+"slug": "tiaret"
+},
+{
+"name": "Timimoun",
+"slug": "timimoun"
+},
+{
+"name": "Tindouf",
+"slug": "tindouf"
+},
+{
+"name": "Tipaza",
+"slug": "tipaza"
+},
+{
+"name": "Tissemsilt",
+"slug": "tissemsilt"
+},
+{
+"name": "Tizi Ouzou",
+"slug": "tizi-ouzou"
+},
+{
+"name": "Tlemcen",
+"slug": "tlemcen"
+},
+{
+"name": "Touggourt",
+"slug": "touggourt"
+},
+{
+"name": "Tébessa",
+"slug": "tebessa"
+}
+],
+"EC": [
+{
+"name": "Azuay",
+"slug": "azuay"
+},
+{
+"name": "Bolívar",
+"slug": "bolivar"
+},
+{
+"name": "Carchi",
+"slug": "carchi"
+},
+{
+"name": "Cañar",
+"slug": "canar"
+},
+{
+"name": "Chimborazo",
+"slug": "chimborazo"
+},
+{
+"name": "Cotopaxi",
+"slug": "cotopaxi"
+},
+{
+"name": "El Oro",
+"slug": "el-oro"
+},
+{
+"name": "Esmeraldas",
+"slug": "esmeraldas"
+},
+{
+"name": "Galápagos",
+"slug": "galapagos"
+},
+{
+"name": "Guayas",
+"slug": "guayas"
+},
+{
+"name": "Imbabura",
+"slug": "imbabura"
+},
+{
+"name": "Loja",
+"slug": "loja"
+},
+{
+"name": "Los Ríos",
+"slug": "los-rios"
+},
+{
+"name": "Manabí",
+"slug": "manabi"
+},
+{
+"name": "Morona Santiago",
+"slug": "morona-santiago"
+},
+{
+"name": "Napo",
+"slug": "napo"
+},
+{
+"name": "Orellana",
+"slug": "orellana"
+},
+{
+"name": "Pastaza",
+"slug": "pastaza"
+},
+{
+"name": "Pichincha",
+"slug": "pichincha"
+},
+{
+"name": "Santa Elena",
+"slug": "santa-elena"
+},
+{
+"name": "Santo Domingo de los Tsáchilas",
+"slug": "santo-domingo-de-los-tsachilas"
+},
+{
+"name": "Sucumbíos",
+"slug": "sucumbios"
+},
+{
+"name": "Tungurahua",
+"slug": "tungurahua"
+},
+{
+"name": "Zamora Chinchipe",
+"slug": "zamora-chinchipe"
+}
+],
+"EE": [
+{
+"name": "Harjumaa",
+"slug": "harjumaa"
+},
+{
+"name": "Hiiumaa",
+"slug": "hiiumaa"
+},
+{
+"name": "Ida-Virumaa",
+"slug": "ida-virumaa"
+},
+{
+"name": "Järvamaa",
+"slug": "jarvamaa"
+},
+{
+"name": "Jõgevamaa",
+"slug": "jogevamaa"
+},
+{
+"name": "Lääne-Virumaa",
+"slug": "laane-virumaa"
+},
+{
+"name": "Läänemaa",
+"slug": "laanemaa"
+},
+{
+"name": "Pärnumaa",
+"slug": "parnumaa"
+},
+{
+"name": "Põlvamaa",
+"slug": "polvamaa"
+},
+{
+"name": "Raplamaa",
+"slug": "raplamaa"
+},
+{
+"name": "Saaremaa",
+"slug": "saaremaa"
+},
+{
+"name": "Tartumaa",
+"slug": "tartumaa"
+},
+{
+"name": "Valgamaa",
+"slug": "valgamaa"
+},
+{
+"name": "Viljandimaa",
+"slug": "viljandimaa"
+},
+{
+"name": "Võrumaa",
+"slug": "vorumaa"
+}
+],
+"EG": [
+{
+"name": "Ad Daqahlīyah",
+"slug": "ad-daqahliyah"
+},
+{
+"name": "Al Baḩr al Aḩmar",
+"slug": "al-bahr-al-ahmar"
+},
+{
+"name": "Al Buḩayrah",
+"slug": "al-buhayrah"
+},
+{
+"name": "Al Fayyūm",
+"slug": "al-fayyum"
+},
+{
+"name": "Al Gharbīyah",
+"slug": "al-gharbiyah"
+},
+{
+"name": "Al Iskandarīyah",
+"slug": "al-iskandariyah"
+},
+{
+"name": "Al Ismā'īlīyah",
+"slug": "al-isma-iliyah"
+},
+{
+"name": "Al Jīzah",
+"slug": "al-jizah"
+},
+{
+"name": "Al Minyā",
+"slug": "al-minya"
+},
+{
+"name": "Al Minūfīyah",
+"slug": "al-minufiyah"
+},
+{
+"name": "Al Qalyūbīyah",
+"slug": "al-qalyubiyah"
+},
+{
+"name": "Al Qāhirah",
+"slug": "al-qahirah"
+},
+{
+"name": "Al Uqşur",
+"slug": "al-uqsur"
+},
+{
+"name": "Al Wādī al Jadīd",
+"slug": "al-wadi-al-jadid"
+},
+{
+"name": "As Suways",
+"slug": "as-suways"
+},
+{
+"name": "Ash Sharqīyah",
+"slug": "ash-sharqiyah"
+},
+{
+"name": "Aswān",
+"slug": "aswan"
+},
+{
+"name": "Asyūţ",
+"slug": "asyut"
+},
+{
+"name": "Banī Suwayf",
+"slug": "bani-suwayf"
+},
+{
+"name": "Būr Sa‘īd",
+"slug": "bur-said"
+},
+{
+"name": "Dumyāţ",
+"slug": "dumyat"
+},
+{
+"name": "Janūb Sīnā'",
+"slug": "janub-sina"
+},
+{
+"name": "Kafr ash Shaykh",
+"slug": "kafr-ash-shaykh"
+},
+{
+"name": "Maţrūḩ",
+"slug": "matruh"
+},
+{
+"name": "Qinā",
+"slug": "qina"
+},
+{
+"name": "Shamāl Sīnā'",
+"slug": "shamal-sina"
+},
+{
+"name": "Sūhāj",
+"slug": "suhaj"
+}
+],
+"ER": [
+{
+"name": "Al Awsaţ",
+"slug": "al-awsat"
+},
+{
+"name": "Al Janūbī",
+"slug": "al-janubi"
+},
+{
+"name": "Ansabā",
+"slug": "ansaba"
+},
+{
+"name": "Debubawi K’eyyĭḥ Baḥri",
+"slug": "debubawi-keyyih-bahri"
+},
+{
+"name": "Gash-Barka",
+"slug": "gash-barka"
+},
+{
+"name": "Semienawi K’eyyĭḥ Baḥri",
+"slug": "semienawi-keyyih-bahri"
+}
+],
+"ES": [
+{
+"name": "Andalucía",
+"slug": "andalucia"
+},
+{
+"name": "Aragón",
+"slug": "aragon"
+},
+{
+"name": "Canarias",
+"slug": "canarias"
+},
+{
+"name": "Cantabria",
+"slug": "cantabria"
+},
+{
+"name": "Castilla y León",
+"slug": "castilla-y-leon"
+},
+{
+"name": "Castilla-La Mancha",
+"slug": "castilla-la-mancha"
+},
+{
+"name": "Catalunya",
+"slug": "catalunya"
+},
+{
+"name": "Ceuta",
+"slug": "ceuta"
+},
+{
+"name": "Comunidad de Madrid",
+"slug": "comunidad-de-madrid"
+},
+{
+"name": "Comunidad Valenciana",
+"slug": "comunidad-valenciana"
+},
+{
+"name": "Euskal Herria",
+"slug": "euskal-herria"
+},
+{
+"name": "Extremadura",
+"slug": "extremadura"
+},
+{
+"name": "Galicia",
+"slug": "galicia"
+},
+{
+"name": "Illes Balears",
+"slug": "illes-balears"
+},
+{
+"name": "La Rioja",
+"slug": "la-rioja"
+},
+{
+"name": "Melilla",
+"slug": "melilla"
+},
+{
+"name": "Nafarroako Foru Komunitatea*",
+"slug": "nafarroako-foru-komunitatea"
+},
+{
+"name": "Principado de Asturias",
+"slug": "principado-de-asturias"
+},
+{
+"name": "Región de Murcia",
+"slug": "region-de-murcia"
+}
+],
+"ET": [
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa"
+},
+{
+"name": "Afar",
+"slug": "afar"
+},
+{
+"name": "Amara",
+"slug": "amara"
+},
+{
+"name": "Benshangul-Gumaz",
+"slug": "benshangul-gumaz"
+},
+{
+"name": "Dire Dawa",
+"slug": "dire-dawa"
+},
+{
+"name": "Gambela Peoples",
+"slug": "gambela-peoples"
+},
+{
+"name": "Harari People",
+"slug": "harari-people"
+},
+{
+"name": "Oromia",
+"slug": "oromia"
+},
+{
+"name": "Sidama",
+"slug": "sidama"
+},
+{
+"name": "Somali",
+"slug": "somali"
+},
+{
+"name": "Southern Nations, Nationalities and Peoples",
+"slug": "southern-nations-nationalities-and-peoples"
+},
+{
+"name": "Southwest Ethiopia Peoples",
+"slug": "southwest-ethiopia-peoples"
+},
+{
+"name": "Tigrai",
+"slug": "tigrai"
+}
+],
+"FI": [
+{
+"name": "Etelä-Karjala",
+"slug": "etela-karjala"
+},
+{
+"name": "Etelä-Pohjanmaa",
+"slug": "etela-pohjanmaa"
+},
+{
+"name": "Etelä-Savo",
+"slug": "etela-savo"
+},
+{
+"name": "Kainuu",
+"slug": "kainuu"
+},
+{
+"name": "Kanta-Häme",
+"slug": "kanta-hame"
+},
+{
+"name": "Keski-Pohjanmaa",
+"slug": "keski-pohjanmaa"
+},
+{
+"name": "Keski-Suomi",
+"slug": "keski-suomi"
+},
+{
+"name": "Kymenlaakso",
+"slug": "kymenlaakso"
+},
+{
+"name": "Landskapet Åland",
+"slug": "landskapet-aland"
+},
+{
+"name": "Lappi",
+"slug": "lappi"
+},
+{
+"name": "Pirkanmaa",
+"slug": "pirkanmaa"
+},
+{
+"name": "Pohjanmaa",
+"slug": "pohjanmaa"
+},
+{
+"name": "Pohjois-Karjala",
+"slug": "pohjois-karjala"
+},
+{
+"name": "Pohjois-Pohjanmaa",
+"slug": "pohjois-pohjanmaa"
+},
+{
+"name": "Pohjois-Savo",
+"slug": "pohjois-savo"
+},
+{
+"name": "Päijät-Häme",
+"slug": "paijat-hame"
+},
+{
+"name": "Satakunta",
+"slug": "satakunta"
+},
+{
+"name": "Uusimaa",
+"slug": "uusimaa"
+},
+{
+"name": "Varsinais-Suomi",
+"slug": "varsinais-suomi"
+}
+],
+"FJ": [
+{
+"name": "Central",
+"slug": "central"
+},
+{
+"name": "Eastern",
+"slug": "eastern"
+},
+{
+"name": "Northern",
+"slug": "northern"
+},
+{
+"name": "Rotuma",
+"slug": "rotuma"
+},
+{
+"name": "Western",
+"slug": "western"
+}
+],
+"FM": [
+{
+"name": "Chuuk",
+"slug": "chuuk"
+},
+{
+"name": "Kosrae",
+"slug": "kosrae"
+},
+{
+"name": "Pohnpei",
+"slug": "pohnpei"
+},
+{
+"name": "Yap",
+"slug": "yap"
+}
+],
+"FR": [
+{
+"name": "Auvergne-Rhône-Alpes",
+"slug": "auvergne-rhone-alpes"
+},
+{
+"name": "Bourgogne-Franche-Comté",
+"slug": "bourgogne-franche-comte"
+},
+{
+"name": "Bretagne",
+"slug": "bretagne"
+},
+{
+"name": "Centre-Val de Loire",
+"slug": "centre-val-de-loire"
+},
+{
+"name": "Corse",
+"slug": "corse"
+},
+{
+"name": "Grand-Est",
+"slug": "grand-est"
+},
+{
+"name": "Hauts-de-France",
+"slug": "hauts-de-france"
+},
+{
+"name": "Normandie",
+"slug": "normandie"
+},
+{
+"name": "Nouvelle-Aquitaine",
+"slug": "nouvelle-aquitaine"
+},
+{
+"name": "Occitanie",
+"slug": "occitanie"
+},
+{
+"name": "Pays-de-la-Loire",
+"slug": "pays-de-la-loire"
+},
+{
+"name": "Provence-Alpes-Côte-d’Azur",
+"slug": "provence-alpes-cote-dazur"
+},
+{
+"name": "Île-de-France",
+"slug": "ile-de-france"
+}
+],
+"GA": [
+{
+"name": "Estuaire",
+"slug": "estuaire"
+},
+{
+"name": "Haut-Ogooué",
+"slug": "haut-ogooue"
+},
+{
+"name": "Moyen-Ogooué",
+"slug": "moyen-ogooue"
+},
+{
+"name": "Ngounié",
+"slug": "ngounie"
+},
+{
+"name": "Nyanga",
+"slug": "nyanga"
+},
+{
+"name": "Ogooué-Ivindo",
+"slug": "ogooue-ivindo"
+},
+{
+"name": "Ogooué-Lolo",
+"slug": "ogooue-lolo"
+},
+{
+"name": "Ogooué-Maritime",
+"slug": "ogooue-maritime"
+},
+{
+"name": "Woleu-Ntem",
+"slug": "woleu-ntem"
+}
+],
+"GB": [
+{
+"name": "England",
+"slug": "england"
+},
+{
+"name": "Northern Ireland",
+"slug": "northern-ireland"
+},
+{
+"name": "Scotland",
+"slug": "scotland"
+},
+{
+"name": "Wales",
+"slug": "wales"
+}
+],
+"GD": [
+{
+"name": "Saint Andrew",
+"slug": "saint-andrew"
+},
+{
+"name": "Saint David",
+"slug": "saint-david"
+},
+{
+"name": "Saint George",
+"slug": "saint-george"
+},
+{
+"name": "Saint John",
+"slug": "saint-john"
+},
+{
+"name": "Saint Mark",
+"slug": "saint-mark"
+},
+{
+"name": "Saint Patrick",
+"slug": "saint-patrick"
+},
+{
+"name": "Southern Grenadine Islands",
+"slug": "southern-grenadine-islands"
+}
+],
+"GE": [
+{
+"name": "Abkhazia",
+"slug": "abkhazia"
+},
+{
+"name": "Ajaria",
+"slug": "ajaria"
+},
+{
+"name": "Guria",
+"slug": "guria"
+},
+{
+"name": "Imereti",
+"slug": "imereti"
+},
+{
+"name": "K'akheti",
+"slug": "k-akheti"
+},
+{
+"name": "Kvemo Kartli",
+"slug": "kvemo-kartli"
+},
+{
+"name": "Mtskheta-Mtianeti",
+"slug": "mtskheta-mtianeti"
+},
+{
+"name": "Rach'a-Lechkhumi-Kvemo Svaneti",
+"slug": "rach-a-lechkhumi-kvemo-svaneti"
+},
+{
+"name": "Samegrelo-Zemo Svaneti",
+"slug": "samegrelo-zemo-svaneti"
+},
+{
+"name": "Samtskhe-Javakheti",
+"slug": "samtskhe-javakheti"
+},
+{
+"name": "Shida Kartli",
+"slug": "shida-kartli"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi"
+}
+],
+"GH": [
+{
+"name": "Ahafo",
+"slug": "ahafo"
+},
+{
+"name": "Ashanti",
+"slug": "ashanti"
+},
+{
+"name": "Bono",
+"slug": "bono"
+},
+{
+"name": "Bono East",
+"slug": "bono-east"
+},
+{
+"name": "Central",
+"slug": "central"
+},
+{
+"name": "Eastern",
+"slug": "eastern"
+},
+{
+"name": "Greater Accra",
+"slug": "greater-accra"
+},
+{
+"name": "North East",
+"slug": "north-east"
+},
+{
+"name": "Northern",
+"slug": "northern"
+},
+{
+"name": "Oti",
+"slug": "oti"
+},
+{
+"name": "Savannah",
+"slug": "savannah"
+},
+{
+"name": "Upper East",
+"slug": "upper-east"
+},
+{
+"name": "Upper West",
+"slug": "upper-west"
+},
+{
+"name": "Volta",
+"slug": "volta"
+},
+{
+"name": "Western",
+"slug": "western"
+},
+{
+"name": "Western North",
+"slug": "western-north"
+}
+],
+"GL": [
+{
+"name": "Avannaata Kommunia",
+"slug": "avannaata-kommunia"
+},
+{
+"name": "Kommune Kujalleq",
+"slug": "kommune-kujalleq"
+},
+{
+"name": "Kommune Qeqertalik",
+"slug": "kommune-qeqertalik"
+},
+{
+"name": "Kommuneqarfik Sermersooq",
+"slug": "kommuneqarfik-sermersooq"
+},
+{
+"name": "Qeqqata Kommunia",
+"slug": "qeqqata-kommunia"
+}
+],
+"GM": [
+{
+"name": "Banjul",
+"slug": "banjul"
+},
+{
+"name": "Central River",
+"slug": "central-river"
+},
+{
+"name": "Lower River",
+"slug": "lower-river"
+},
+{
+"name": "North Bank",
+"slug": "north-bank"
+},
+{
+"name": "Upper River",
+"slug": "upper-river"
+},
+{
+"name": "Western",
+"slug": "western"
+}
+],
+"GN": [
+{
+"name": "Boké",
+"slug": "boke"
+},
+{
+"name": "Conakry",
+"slug": "conakry"
+},
+{
+"name": "Faranah",
+"slug": "faranah"
+},
+{
+"name": "Kankan",
+"slug": "kankan"
+},
+{
+"name": "Kindia",
+"slug": "kindia"
+},
+{
+"name": "Labé",
+"slug": "labe"
+},
+{
+"name": "Mamou",
+"slug": "mamou"
+},
+{
+"name": "Nzérékoré",
+"slug": "nzerekore"
+}
+],
+"GQ": [
+{
+"name": "Région Continentale",
+"slug": "region-continentale"
+},
+{
+"name": "Région Insulaire",
+"slug": "region-insulaire"
+}
+],
+"GR": [
+{
+"name": "Anatolikí Makedonía kai Thráki",
+"slug": "anatoliki-makedonia-kai-thraki"
+},
+{
+"name": "Attikí",
+"slug": "attiki"
+},
+{
+"name": "Dytikí Elláda",
+"slug": "dytiki-ellada"
+},
+{
+"name": "Dytikí Makedonía",
+"slug": "dytiki-makedonia"
+},
+{
+"name": "Ionía Nísia",
+"slug": "ionia-nisia"
+},
+{
+"name": "Kentrikí Makedonía",
+"slug": "kentriki-makedonia"
+},
+{
+"name": "Kríti",
+"slug": "kriti"
+},
+{
+"name": "Nótio Aigaío",
+"slug": "notio-aigaio"
+},
+{
+"name": "Pelopónnisos",
+"slug": "peloponnisos"
+},
+{
+"name": "Stereá Elláda",
+"slug": "sterea-ellada"
+},
+{
+"name": "Thessalía",
+"slug": "thessalia"
+},
+{
+"name": "Vóreio Aigaío",
+"slug": "voreio-aigaio"
+},
+{
+"name": "Ágion Óros",
+"slug": "agion-oros"
+},
+{
+"name": "Ípeiros",
+"slug": "ipeiros"
+}
+],
+"GT": [
+{
+"name": "Alta Verapaz",
+"slug": "alta-verapaz"
+},
+{
+"name": "Baja Verapaz",
+"slug": "baja-verapaz"
+},
+{
+"name": "Chimaltenango",
+"slug": "chimaltenango"
+},
+{
+"name": "Chiquimula",
+"slug": "chiquimula"
+},
+{
+"name": "El Progreso",
+"slug": "el-progreso"
+},
+{
+"name": "Escuintla",
+"slug": "escuintla"
+},
+{
+"name": "Guatemala",
+"slug": "guatemala"
+},
+{
+"name": "Huehuetenango",
+"slug": "huehuetenango"
+},
+{
+"name": "Izabal",
+"slug": "izabal"
+},
+{
+"name": "Jalapa",
+"slug": "jalapa"
+},
+{
+"name": "Jutiapa",
+"slug": "jutiapa"
+},
+{
+"name": "Petén",
+"slug": "peten"
+},
+{
+"name": "Quetzaltenango",
+"slug": "quetzaltenango"
+},
+{
+"name": "Quiché",
+"slug": "quiche"
+},
+{
+"name": "Retalhuleu",
+"slug": "retalhuleu"
+},
+{
+"name": "Sacatepéquez",
+"slug": "sacatepequez"
+},
+{
+"name": "San Marcos",
+"slug": "san-marcos"
+},
+{
+"name": "Santa Rosa",
+"slug": "santa-rosa"
+},
+{
+"name": "Sololá",
+"slug": "solola"
+},
+{
+"name": "Suchitepéquez",
+"slug": "suchitepequez"
+},
+{
+"name": "Totonicapán",
+"slug": "totonicapan"
+},
+{
+"name": "Zacapa",
+"slug": "zacapa"
+}
+],
+"GW": [
+{
+"name": "Bissau",
+"slug": "bissau"
+},
+{
+"name": "Leste",
+"slug": "leste"
+},
+{
+"name": "Norte",
+"slug": "norte"
+},
+{
+"name": "Sul",
+"slug": "sul"
+}
+],
+"GY": [
+{
+"name": "Barima-Waini",
+"slug": "barima-waini"
+},
+{
+"name": "Cuyuni-Mazaruni",
+"slug": "cuyuni-mazaruni"
+},
+{
+"name": "Demerara-Mahaica",
+"slug": "demerara-mahaica"
+},
+{
+"name": "East Berbice-Corentyne",
+"slug": "east-berbice-corentyne"
+},
+{
+"name": "Essequibo Islands-West Demerara",
+"slug": "essequibo-islands-west-demerara"
+},
+{
+"name": "Mahaica-Berbice",
+"slug": "mahaica-berbice"
+},
+{
+"name": "Pomeroon-Supenaam",
+"slug": "pomeroon-supenaam"
+},
+{
+"name": "Potaro-Siparuni",
+"slug": "potaro-siparuni"
+},
+{
+"name": "Upper Demerara-Berbice",
+"slug": "upper-demerara-berbice"
+},
+{
+"name": "Upper Takutu-Upper Essequibo",
+"slug": "upper-takutu-upper-essequibo"
+}
+],
+"HN": [
+{
+"name": "Atlántida",
+"slug": "atlantida"
+},
+{
+"name": "Choluteca",
+"slug": "choluteca"
+},
+{
+"name": "Colón",
+"slug": "colon"
+},
+{
+"name": "Comayagua",
+"slug": "comayagua"
+},
+{
+"name": "Copán",
+"slug": "copan"
+},
+{
+"name": "Cortés",
+"slug": "cortes"
+},
+{
+"name": "El Paraíso",
+"slug": "el-paraiso"
+},
+{
+"name": "Francisco Morazán",
+"slug": "francisco-morazan"
+},
+{
+"name": "Gracias a Dios",
+"slug": "gracias-a-dios"
+},
+{
+"name": "Intibucá",
+"slug": "intibuca"
+},
+{
+"name": "Islas de la Bahía",
+"slug": "islas-de-la-bahia"
+},
+{
+"name": "La Paz",
+"slug": "la-paz"
+},
+{
+"name": "Lempira",
+"slug": "lempira"
+},
+{
+"name": "Ocotepeque",
+"slug": "ocotepeque"
+},
+{
+"name": "Olancho",
+"slug": "olancho"
+},
+{
+"name": "Santa Bárbara",
+"slug": "santa-barbara"
+},
+{
+"name": "Valle",
+"slug": "valle"
+},
+{
+"name": "Yoro",
+"slug": "yoro"
+}
+],
+"HR": [
+{
+"name": "Bjelovarsko-bilogorska županija",
+"slug": "bjelovarsko-bilogorska-zupanija"
+},
+{
+"name": "Brodsko-posavska županija",
+"slug": "brodsko-posavska-zupanija"
+},
+{
+"name": "Dubrovačko-neretvanska županija",
+"slug": "dubrovacko-neretvanska-zupanija"
+},
+{
+"name": "Grad Zagreb",
+"slug": "grad-zagreb"
+},
+{
+"name": "Istarska županija",
+"slug": "istarska-zupanija"
+},
+{
+"name": "Karlovačka županija",
+"slug": "karlovacka-zupanija"
+},
+{
+"name": "Koprivničko-križevačka županija",
+"slug": "koprivnicko-krizevacka-zupanija"
+},
+{
+"name": "Krapinsko-zagorska županija",
+"slug": "krapinsko-zagorska-zupanija"
+},
+{
+"name": "Ličko-senjska županija",
+"slug": "licko-senjska-zupanija"
+},
+{
+"name": "Međimurska županija",
+"slug": "medimurska-zupanija"
+},
+{
+"name": "Osječko-baranjska županija",
+"slug": "osjecko-baranjska-zupanija"
+},
+{
+"name": "Požeško-slavonska županija",
+"slug": "pozesko-slavonska-zupanija"
+},
+{
+"name": "Primorsko-goranska županija",
+"slug": "primorsko-goranska-zupanija"
+},
+{
+"name": "Sisačko-moslavačka županija",
+"slug": "sisacko-moslavacka-zupanija"
+},
+{
+"name": "Splitsko-dalmatinska županija",
+"slug": "splitsko-dalmatinska-zupanija"
+},
+{
+"name": "Varaždinska županija",
+"slug": "varazdinska-zupanija"
+},
+{
+"name": "Virovitičko-podravska županija",
+"slug": "viroviticko-podravska-zupanija"
+},
+{
+"name": "Vukovarsko-srijemska županija",
+"slug": "vukovarsko-srijemska-zupanija"
+},
+{
+"name": "Zadarska županija",
+"slug": "zadarska-zupanija"
+},
+{
+"name": "Zagrebačka županija",
+"slug": "zagrebacka-zupanija"
+},
+{
+"name": "Šibensko-kninska županija",
+"slug": "sibensko-kninska-zupanija"
+}
+],
+"HT": [
+{
+"name": "Artibonite",
+"slug": "artibonite"
+},
+{
+"name": "Centre",
+"slug": "centre"
+},
+{
+"name": "Grande’Anse",
+"slug": "grandeanse"
+},
+{
+"name": "Nippes",
+"slug": "nippes"
+},
+{
+"name": "Nord",
+"slug": "nord"
+},
+{
+"name": "Nord-Est",
+"slug": "nord-est"
+},
+{
+"name": "Nord-Ouest",
+"slug": "nord-ouest"
+},
+{
+"name": "Ouest",
+"slug": "ouest"
+},
+{
+"name": "Sud",
+"slug": "sud"
+},
+{
+"name": "Sud-Est",
+"slug": "sud-est"
+}
+],
+"HU": [
+{
+"name": "Baranya",
+"slug": "baranya"
+},
+{
+"name": "Borsod-Abaúj-Zemplén",
+"slug": "borsod-abauj-zemplen"
+},
+{
+"name": "Budapest",
+"slug": "budapest"
+},
+{
+"name": "Bács-Kiskun",
+"slug": "bacs-kiskun"
+},
+{
+"name": "Békés",
+"slug": "bekes"
+},
+{
+"name": "Békéscsaba",
+"slug": "bekescsaba"
+},
+{
+"name": "Csongrád-Csanád",
+"slug": "csongrad-csanad"
+},
+{
+"name": "Debrecen",
+"slug": "debrecen"
+},
+{
+"name": "Dunaújváros",
+"slug": "dunaujvaros"
+},
+{
+"name": "Eger",
+"slug": "eger"
+},
+{
+"name": "Fejér",
+"slug": "fejer"
+},
+{
+"name": "Győr",
+"slug": "gyor"
+},
+{
+"name": "Győr-Moson-Sopron",
+"slug": "gyor-moson-sopron"
+},
+{
+"name": "Hajdú-Bihar",
+"slug": "hajdu-bihar"
+},
+{
+"name": "Heves",
+"slug": "heves"
+},
+{
+"name": "Hódmezővásárhely",
+"slug": "hodmezovasarhely"
+},
+{
+"name": "Jász-Nagykun-Szolnok",
+"slug": "jasz-nagykun-szolnok"
+},
+{
+"name": "Kaposvár",
+"slug": "kaposvar"
+},
+{
+"name": "Kecskemét",
+"slug": "kecskemet"
+},
+{
+"name": "Komárom-Esztergom",
+"slug": "komarom-esztergom"
+},
+{
+"name": "Miskolc",
+"slug": "miskolc"
+},
+{
+"name": "Nagykanizsa",
+"slug": "nagykanizsa"
+},
+{
+"name": "Nyíregyháza",
+"slug": "nyiregyhaza"
+},
+{
+"name": "Nógrád",
+"slug": "nograd"
+},
+{
+"name": "Pest",
+"slug": "pest"
+},
+{
+"name": "Pécs",
+"slug": "pecs"
+},
+{
+"name": "Salgótarján",
+"slug": "salgotarjan"
+},
+{
+"name": "Somogy",
+"slug": "somogy"
+},
+{
+"name": "Sopron",
+"slug": "sopron"
+},
+{
+"name": "Szabolcs-Szatmár-Bereg",
+"slug": "szabolcs-szatmar-bereg"
+},
+{
+"name": "Szeged",
+"slug": "szeged"
+},
+{
+"name": "Szekszárd",
+"slug": "szekszard"
+},
+{
+"name": "Szolnok",
+"slug": "szolnok"
+},
+{
+"name": "Szombathely",
+"slug": "szombathely"
+},
+{
+"name": "Székesfehérvár",
+"slug": "szekesfehervar"
+},
+{
+"name": "Tatabánya",
+"slug": "tatabanya"
+},
+{
+"name": "Tolna",
+"slug": "tolna"
+},
+{
+"name": "Vas",
+"slug": "vas"
+},
+{
+"name": "Veszprém (county)",
+"slug": "veszprem-ve"
+},
+{
+"name": "Veszprém (city with county rights)",
+"slug": "veszprem-vm"
+},
+{
+"name": "Zala",
+"slug": "zala"
+},
+{
+"name": "Zalaegerszeg",
+"slug": "zalaegerszeg"
+},
+{
+"name": "Érd",
+"slug": "erd"
+}
+],
+"ID": [
+{
+"name": "Jawa",
+"slug": "jawa"
+},
+{
+"name": "Kalimantan",
+"slug": "kalimantan"
+},
+{
+"name": "Maluku",
+"slug": "maluku"
+},
+{
+"name": "Nusa Tenggara",
+"slug": "nusa-tenggara"
+},
+{
+"name": "Papua",
+"slug": "papua"
+},
+{
+"name": "Sulawesi",
+"slug": "sulawesi"
+},
+{
+"name": "Sumatera",
+"slug": "sumatera"
+}
+],
+"IE": [
+{
+"name": "Connaught",
+"slug": "connaught"
+},
+{
+"name": "Leinster",
+"slug": "leinster"
+},
+{
+"name": "Munster",
+"slug": "munster"
+},
+{
+"name": "Ulster",
+"slug": "ulster"
+}
+],
+"IL": [
+{
+"name": "Al Awsaţ",
+"slug": "al-awsat"
+},
+{
+"name": "Al Janūbī",
+"slug": "al-janubi"
+},
+{
+"name": "Al Quds",
+"slug": "al-quds"
+},
+{
+"name": "Ash Shamālī",
+"slug": "ash-shamali"
+},
+{
+"name": "H̱efa",
+"slug": "hefa"
+},
+{
+"name": "Tall Abīb",
+"slug": "tall-abib"
+}
+],
+"IQ": [
+{
+"name": "Al Anbār",
+"slug": "al-anbar"
+},
+{
+"name": "Al Başrah",
+"slug": "al-basrah"
+},
+{
+"name": "Al Muthanná",
+"slug": "al-muthanna"
+},
+{
+"name": "Al Qādisīyah",
+"slug": "al-qadisiyah"
+},
+{
+"name": "An Najaf",
+"slug": "an-najaf"
+},
+{
+"name": "Baghdād",
+"slug": "baghdad"
+},
+{
+"name": "Bābil",
+"slug": "babil"
+},
+{
+"name": "Dhī Qār",
+"slug": "dhi-qar"
+},
+{
+"name": "Diyālá",
+"slug": "diyala"
+},
+{
+"name": "Herêm-î Kurdistan",
+"slug": "herem-i-kurdistan"
+},
+{
+"name": "Karbalā’",
+"slug": "karbala"
+},
+{
+"name": "Kirkūk",
+"slug": "kirkuk"
+},
+{
+"name": "Maysān",
+"slug": "maysan"
+},
+{
+"name": "Nīnawá",
+"slug": "ninawa"
+},
+{
+"name": "Wāsiţ",
+"slug": "wasit"
+},
+{
+"name": "Şalāḩ ad Dīn",
+"slug": "salah-ad-din"
+}
+],
+"IR": [
+{
+"name": "Alborz",
+"slug": "alborz"
+},
+{
+"name": "Ardabīl",
+"slug": "ardabil"
+},
+{
+"name": "Būshehr",
+"slug": "bushehr"
+},
+{
+"name": "Chahār Maḩāl va Bakhtīārī",
+"slug": "chahar-mahal-va-bakhtiari"
+},
+{
+"name": "Eşfahān",
+"slug": "esfahan"
+},
+{
+"name": "Fārs",
+"slug": "fars"
+},
+{
+"name": "Golestān",
+"slug": "golestan"
+},
+{
+"name": "Gīlān",
+"slug": "gilan"
+},
+{
+"name": "Hamadān",
+"slug": "hamadan"
+},
+{
+"name": "Hormozgān",
+"slug": "hormozgan"
+},
+{
+"name": "Kermān",
+"slug": "kerman"
+},
+{
+"name": "Kermānshāh",
+"slug": "kermanshah"
+},
+{
+"name": "Khorāsān-e Jonūbī",
+"slug": "khorasan-e-jonubi"
+},
+{
+"name": "Khorāsān-e Raẕavī",
+"slug": "khorasan-e-razavi"
+},
+{
+"name": "Khorāsān-e Shomālī",
+"slug": "khorasan-e-shomali"
+},
+{
+"name": "Khūzestān",
+"slug": "khuzestan"
+},
+{
+"name": "Kohgīlūyeh va Bowyer Aḩmad",
+"slug": "kohgiluyeh-va-bowyer-ahmad"
+},
+{
+"name": "Kordestān",
+"slug": "kordestan"
+},
+{
+"name": "Lorestān",
+"slug": "lorestan"
+},
+{
+"name": "Markazī",
+"slug": "markazi"
+},
+{
+"name": "Māzandarān",
+"slug": "mazandaran"
+},
+{
+"name": "Qazvīn",
+"slug": "qazvin"
+},
+{
+"name": "Qom",
+"slug": "qom"
+},
+{
+"name": "Semnān",
+"slug": "semnan"
+},
+{
+"name": "Sīstān va Balūchestān",
+"slug": "sistan-va-baluchestan"
+},
+{
+"name": "Tehrān",
+"slug": "tehran"
+},
+{
+"name": "Yazd",
+"slug": "yazd"
+},
+{
+"name": "Zanjān",
+"slug": "zanjan"
+},
+{
+"name": "Āz̄ārbāyjān-e Ghārbī",
+"slug": "azarbayjan-e-gharbi"
+},
+{
+"name": "Āz̄ārbāyjān-e Shārqī",
+"slug": "azarbayjan-e-sharqi"
+},
+{
+"name": "Īlām",
+"slug": "ilam"
+}
+],
+"IS": [
+{
+"name": "Austurland",
+"slug": "austurland"
+},
+{
+"name": "Höfuðborgarsvæði",
+"slug": "hofudborgarsvaedi"
+},
+{
+"name": "Norðurland eystra",
+"slug": "nordurland-eystra"
+},
+{
+"name": "Norðurland vestra",
+"slug": "nordurland-vestra"
+},
+{
+"name": "Suðurland",
+"slug": "sudurland"
+},
+{
+"name": "Suðurnes",
+"slug": "sudurnes"
+},
+{
+"name": "Vestfirðir",
+"slug": "vestfirdir"
+},
+{
+"name": "Vesturland",
+"slug": "vesturland"
+}
+],
+"IT": [
+{
+"name": "Abruzzo",
+"slug": "abruzzo"
+},
+{
+"name": "Basilicata",
+"slug": "basilicata"
+},
+{
+"name": "Calabria",
+"slug": "calabria"
+},
+{
+"name": "Campania",
+"slug": "campania"
+},
+{
+"name": "Emilia-Romagna",
+"slug": "emilia-romagna"
+},
+{
+"name": "Friuli Venezia Giulia",
+"slug": "friuli-venezia-giulia"
+},
+{
+"name": "Lazio",
+"slug": "lazio"
+},
+{
+"name": "Liguria",
+"slug": "liguria"
+},
+{
+"name": "Lombardia",
+"slug": "lombardia"
+},
+{
+"name": "Marche",
+"slug": "marche"
+},
+{
+"name": "Molise",
+"slug": "molise"
+},
+{
+"name": "Piemonte",
+"slug": "piemonte"
+},
+{
+"name": "Puglia",
+"slug": "puglia"
+},
+{
+"name": "Sardegna",
+"slug": "sardegna"
+},
+{
+"name": "Sicilia",
+"slug": "sicilia"
+},
+{
+"name": "Toscana",
+"slug": "toscana"
+},
+{
+"name": "Trentino-Alto Adige",
+"slug": "trentino-alto-adige"
+},
+{
+"name": "Umbria",
+"slug": "umbria"
+},
+{
+"name": "Val d'Aoste",
+"slug": "val-d-aoste"
+},
+{
+"name": "Veneto",
+"slug": "veneto"
+}
+],
+"JM": [
+{
+"name": "Clarendon",
+"slug": "clarendon"
+},
+{
+"name": "Hanover",
+"slug": "hanover"
+},
+{
+"name": "Kingston",
+"slug": "kingston"
+},
+{
+"name": "Manchester",
+"slug": "manchester"
+},
+{
+"name": "Portland",
+"slug": "portland"
+},
+{
+"name": "Saint Andrew",
+"slug": "saint-andrew"
+},
+{
+"name": "Saint Ann",
+"slug": "saint-ann"
+},
+{
+"name": "Saint Catherine",
+"slug": "saint-catherine"
+},
+{
+"name": "Saint Elizabeth",
+"slug": "saint-elizabeth"
+},
+{
+"name": "Saint James",
+"slug": "saint-james"
+},
+{
+"name": "Saint Mary",
+"slug": "saint-mary"
+},
+{
+"name": "Saint Thomas",
+"slug": "saint-thomas"
+},
+{
+"name": "Trelawny",
+"slug": "trelawny"
+},
+{
+"name": "Westmoreland",
+"slug": "westmoreland"
+}
+],
+"JO": [
+{
+"name": "Al Balqā’",
+"slug": "al-balqa"
+},
+{
+"name": "Al Karak",
+"slug": "al-karak"
+},
+{
+"name": "Al Mafraq",
+"slug": "al-mafraq"
+},
+{
+"name": "Al ‘Aqabah",
+"slug": "al-aqabah"
+},
+{
+"name": "Al ‘A̅şimah",
+"slug": "al-asimah"
+},
+{
+"name": "Az Zarqā’",
+"slug": "az-zarqa"
+},
+{
+"name": "Aţ Ţafīlah",
+"slug": "at-tafilah"
+},
+{
+"name": "Irbid",
+"slug": "irbid"
+},
+{
+"name": "Jarash",
+"slug": "jarash"
+},
+{
+"name": "Ma‘ān",
+"slug": "maan"
+},
+{
+"name": "Mādabā",
+"slug": "madaba"
+},
+{
+"name": "‘Ajlūn",
+"slug": "ajlun"
+}
+],
+"JP": [
+{
+"name": "Aichi",
+"slug": "aichi"
+},
+{
+"name": "Akita",
+"slug": "akita"
+},
+{
+"name": "Aomori",
+"slug": "aomori"
+},
+{
+"name": "Chiba",
+"slug": "chiba"
+},
+{
+"name": "Ehime",
+"slug": "ehime"
+},
+{
+"name": "Fukui",
+"slug": "fukui"
+},
+{
+"name": "Fukuoka",
+"slug": "fukuoka"
+},
+{
+"name": "Fukushima",
+"slug": "fukushima"
+},
+{
+"name": "Gifu",
+"slug": "gifu"
+},
+{
+"name": "Gunma",
+"slug": "gunma"
+},
+{
+"name": "Hiroshima",
+"slug": "hiroshima"
+},
+{
+"name": "Hokkaido",
+"slug": "hokkaido"
+},
+{
+"name": "Hyogo",
+"slug": "hyogo"
+},
+{
+"name": "Ibaraki",
+"slug": "ibaraki"
+},
+{
+"name": "Ishikawa",
+"slug": "ishikawa"
+},
+{
+"name": "Iwate",
+"slug": "iwate"
+},
+{
+"name": "Kagawa",
+"slug": "kagawa"
+},
+{
+"name": "Kagoshima",
+"slug": "kagoshima"
+},
+{
+"name": "Kanagawa",
+"slug": "kanagawa"
+},
+{
+"name": "Kochi",
+"slug": "kochi"
+},
+{
+"name": "Kumamoto",
+"slug": "kumamoto"
+},
+{
+"name": "Kyoto",
+"slug": "kyoto"
+},
+{
+"name": "Mie",
+"slug": "mie"
+},
+{
+"name": "Miyagi",
+"slug": "miyagi"
+},
+{
+"name": "Miyazaki",
+"slug": "miyazaki"
+},
+{
+"name": "Nagano",
+"slug": "nagano"
+},
+{
+"name": "Nagasaki",
+"slug": "nagasaki"
+},
+{
+"name": "Nara",
+"slug": "nara"
+},
+{
+"name": "Niigata",
+"slug": "niigata"
+},
+{
+"name": "Oita",
+"slug": "oita"
+},
+{
+"name": "Okayama",
+"slug": "okayama"
+},
+{
+"name": "Okinawa",
+"slug": "okinawa"
+},
+{
+"name": "Osaka",
+"slug": "osaka"
+},
+{
+"name": "Saga",
+"slug": "saga"
+},
+{
+"name": "Saitama",
+"slug": "saitama"
+},
+{
+"name": "Shiga",
+"slug": "shiga"
+},
+{
+"name": "Shimane",
+"slug": "shimane"
+},
+{
+"name": "Shizuoka",
+"slug": "shizuoka"
+},
+{
+"name": "Tochigi",
+"slug": "tochigi"
+},
+{
+"name": "Tokushima",
+"slug": "tokushima"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo"
+},
+{
+"name": "Tottori",
+"slug": "tottori"
+},
+{
+"name": "Toyama",
+"slug": "toyama"
+},
+{
+"name": "Wakayama",
+"slug": "wakayama"
+},
+{
+"name": "Yamagata",
+"slug": "yamagata"
+},
+{
+"name": "Yamaguchi",
+"slug": "yamaguchi"
+},
+{
+"name": "Yamanashi",
+"slug": "yamanashi"
+}
+],
+"KE": [
+{
+"name": "Baringo",
+"slug": "baringo"
+},
+{
+"name": "Bomet",
+"slug": "bomet"
+},
+{
+"name": "Bungoma",
+"slug": "bungoma"
+},
+{
+"name": "Busia",
+"slug": "busia"
+},
+{
+"name": "Elgeyo/Marakwet",
+"slug": "elgeyo-marakwet"
+},
+{
+"name": "Embu",
+"slug": "embu"
+},
+{
+"name": "Garissa",
+"slug": "garissa"
+},
+{
+"name": "Homa Bay",
+"slug": "homa-bay"
+},
+{
+"name": "Isiolo",
+"slug": "isiolo"
+},
+{
+"name": "Kajiado",
+"slug": "kajiado"
+},
+{
+"name": "Kakamega",
+"slug": "kakamega"
+},
+{
+"name": "Kericho",
+"slug": "kericho"
+},
+{
+"name": "Kiambu",
+"slug": "kiambu"
+},
+{
+"name": "Kilifi",
+"slug": "kilifi"
+},
+{
+"name": "Kirinyaga",
+"slug": "kirinyaga"
+},
+{
+"name": "Kisii",
+"slug": "kisii"
+},
+{
+"name": "Kisumu",
+"slug": "kisumu"
+},
+{
+"name": "Kitui",
+"slug": "kitui"
+},
+{
+"name": "Kwale",
+"slug": "kwale"
+},
+{
+"name": "Laikipia",
+"slug": "laikipia"
+},
+{
+"name": "Lamu",
+"slug": "lamu"
+},
+{
+"name": "Machakos",
+"slug": "machakos"
+},
+{
+"name": "Makueni",
+"slug": "makueni"
+},
+{
+"name": "Mandera",
+"slug": "mandera"
+},
+{
+"name": "Marsabit",
+"slug": "marsabit"
+},
+{
+"name": "Meru",
+"slug": "meru"
+},
+{
+"name": "Migori",
+"slug": "migori"
+},
+{
+"name": "Mombasa",
+"slug": "mombasa"
+},
+{
+"name": "Murang'a",
+"slug": "murang-a"
+},
+{
+"name": "Nairobi City",
+"slug": "nairobi-city"
+},
+{
+"name": "Nakuru",
+"slug": "nakuru"
+},
+{
+"name": "Nandi",
+"slug": "nandi"
+},
+{
+"name": "Narok",
+"slug": "narok"
+},
+{
+"name": "Nyamira",
+"slug": "nyamira"
+},
+{
+"name": "Nyandarua",
+"slug": "nyandarua"
+},
+{
+"name": "Nyeri",
+"slug": "nyeri"
+},
+{
+"name": "Samburu",
+"slug": "samburu"
+},
+{
+"name": "Siaya",
+"slug": "siaya"
+},
+{
+"name": "Taita/Taveta",
+"slug": "taita-taveta"
+},
+{
+"name": "Tana River",
+"slug": "tana-river"
+},
+{
+"name": "Tharaka-Nithi",
+"slug": "tharaka-nithi"
+},
+{
+"name": "Trans Nzoia",
+"slug": "trans-nzoia"
+},
+{
+"name": "Turkana",
+"slug": "turkana"
+},
+{
+"name": "Uasin Gishu",
+"slug": "uasin-gishu"
+},
+{
+"name": "Vihiga",
+"slug": "vihiga"
+},
+{
+"name": "Wajir",
+"slug": "wajir"
+},
+{
+"name": "West Pokot",
+"slug": "west-pokot"
+}
+],
+"KG": [
+{
+"name": "Batken",
+"slug": "batken"
+},
+{
+"name": "Bishkek Shaary",
+"slug": "bishkek-shaary"
+},
+{
+"name": "Chuyskaya oblast'",
+"slug": "chuyskaya-oblast"
+},
+{
+"name": "Dzhalal-Abadskaya oblast'",
+"slug": "dzhalal-abadskaya-oblast"
+},
+{
+"name": "Gorod Osh",
+"slug": "gorod-osh"
+},
+{
+"name": "Issyk-Kul'skaja oblast'",
+"slug": "issyk-kul-skaja-oblast"
+},
+{
+"name": "Naryn",
+"slug": "naryn"
+},
+{
+"name": "Osh",
+"slug": "osh"
+},
+{
+"name": "Talas",
+"slug": "talas"
+}
+],
+"KH": [
+{
+"name": "Baat Dambang",
+"slug": "baat-dambang"
+},
+{
+"name": "Banteay Mean Choăy",
+"slug": "banteay-mean-choay"
+},
+{
+"name": "Kaeb",
+"slug": "kaeb"
+},
+{
+"name": "Kampong Chaam",
+"slug": "kampong-chaam"
+},
+{
+"name": "Kampong Chhnang",
+"slug": "kampong-chhnang"
+},
+{
+"name": "Kampong Spueu",
+"slug": "kampong-spueu"
+},
+{
+"name": "Kampong Thum",
+"slug": "kampong-thum"
+},
+{
+"name": "Kampot",
+"slug": "kampot"
+},
+{
+"name": "Kandaal",
+"slug": "kandaal"
+},
+{
+"name": "Kaoh Kong",
+"slug": "kaoh-kong"
+},
+{
+"name": "Kracheh",
+"slug": "kracheh"
+},
+{
+"name": "Mondol Kiri",
+"slug": "mondol-kiri"
+},
+{
+"name": "Otdar Mean Chey",
+"slug": "otdar-mean-chey"
+},
+{
+"name": "Pailin",
+"slug": "pailin"
+},
+{
+"name": "Phnom Penh",
+"slug": "phnom-penh"
+},
+{
+"name": "Pousaat",
+"slug": "pousaat"
+},
+{
+"name": "Preah Sihanouk",
+"slug": "preah-sihanouk"
+},
+{
+"name": "Preah Vihear",
+"slug": "preah-vihear"
+},
+{
+"name": "Prey Veaeng",
+"slug": "prey-veaeng"
+},
+{
+"name": "Rotanak Kiri",
+"slug": "rotanak-kiri"
+},
+{
+"name": "Siem Reab",
+"slug": "siem-reab"
+},
+{
+"name": "Stoĕng Trêng",
+"slug": "stoeng-treng"
+},
+{
+"name": "Svaay Rieng",
+"slug": "svaay-rieng"
+},
+{
+"name": "Taakaev",
+"slug": "taakaev"
+},
+{
+"name": "Tbong Khmum",
+"slug": "tbong-khmum"
+}
+],
+"KI": [
+{
+"name": "Gilbert Islands",
+"slug": "gilbert-islands"
+},
+{
+"name": "Line Islands",
+"slug": "line-islands"
+},
+{
+"name": "Phoenix Islands",
+"slug": "phoenix-islands"
+}
+],
+"KM": [
+{
+"name": "Anjouan",
+"slug": "anjouan"
+},
+{
+"name": "Grande Comore",
+"slug": "grande-comore"
+},
+{
+"name": "Mohéli",
+"slug": "moheli"
+}
+],
+"KN": [
+{
+"name": "Nevis",
+"slug": "nevis"
+},
+{
+"name": "Saint Kitts",
+"slug": "saint-kitts"
+}
+],
+"KP": [
+{
+"name": "Chagang-do",
+"slug": "chagang-do"
+},
+{
+"name": "Hamgyǒng-bukto",
+"slug": "hamgyong-bukto"
+},
+{
+"name": "Hamgyǒng-namdo",
+"slug": "hamgyong-namdo"
+},
+{
+"name": "Hwanghae-bukto",
+"slug": "hwanghae-bukto"
+},
+{
+"name": "Hwanghae-namdo",
+"slug": "hwanghae-namdo"
+},
+{
+"name": "Kaeseong",
+"slug": "kaeseong"
+},
+{
+"name": "Kangweonto",
+"slug": "kangweonto"
+},
+{
+"name": "Nampho",
+"slug": "nampho"
+},
+{
+"name": "P'yǒngan-bukto",
+"slug": "p-yongan-bukto"
+},
+{
+"name": "P'yǒngan-namdo",
+"slug": "p-yongan-namdo"
+},
+{
+"name": "P'yǒngyang",
+"slug": "p-yongyang"
+},
+{
+"name": "Raseon",
+"slug": "raseon"
+},
+{
+"name": "Ryanggang-do",
+"slug": "ryanggang-do"
+}
+],
+"KR": [
+{
+"name": "Busan-gwangyeoksi",
+"slug": "busan-gwangyeoksi"
+},
+{
+"name": "Chungcheongbuk-do",
+"slug": "chungcheongbuk-do"
+},
+{
+"name": "Chungcheongnam-do",
+"slug": "chungcheongnam-do"
+},
+{
+"name": "Daegu-gwangyeoksi",
+"slug": "daegu-gwangyeoksi"
+},
+{
+"name": "Daejeon-gwangyeoksi",
+"slug": "daejeon-gwangyeoksi"
+},
+{
+"name": "Gangwon-teukbyeoljachido",
+"slug": "gangwon-teukbyeoljachido"
+},
+{
+"name": "Gwangju-gwangyeoksi",
+"slug": "gwangju-gwangyeoksi"
+},
+{
+"name": "Gyeonggi-do",
+"slug": "gyeonggi-do"
+},
+{
+"name": "Gyeongsangbuk-do",
+"slug": "gyeongsangbuk-do"
+},
+{
+"name": "Gyeongsangnam-do",
+"slug": "gyeongsangnam-do"
+},
+{
+"name": "Incheon-gwangyeoksi",
+"slug": "incheon-gwangyeoksi"
+},
+{
+"name": "Jeju-teukbyeoljachido",
+"slug": "jeju-teukbyeoljachido"
+},
+{
+"name": "Jeollabuk-do",
+"slug": "jeollabuk-do"
+},
+{
+"name": "Jeollanam-do",
+"slug": "jeollanam-do"
+},
+{
+"name": "Sejong",
+"slug": "sejong"
+},
+{
+"name": "Seoul-teukbyeolsi",
+"slug": "seoul-teukbyeolsi"
+},
+{
+"name": "Ulsan-gwangyeoksi",
+"slug": "ulsan-gwangyeoksi"
+}
+],
+"KW": [
+{
+"name": "Al Aḩmadī",
+"slug": "al-ahmadi"
+},
+{
+"name": "Al Farwānīyah",
+"slug": "al-farwaniyah"
+},
+{
+"name": "Al Jahrā’",
+"slug": "al-jahra"
+},
+{
+"name": "Al ‘Āşimah",
+"slug": "al-asimah"
+},
+{
+"name": "Mubārak al Kabīr",
+"slug": "mubarak-al-kabir"
+},
+{
+"name": "Ḩawallī",
+"slug": "hawalli"
+}
+],
+"KZ": [
+{
+"name": "Abajskaja oblast’",
+"slug": "abajskaja-oblast"
+},
+{
+"name": "Akmolinskaja oblast'",
+"slug": "akmolinskaja-oblast"
+},
+{
+"name": "Aktjubinskaja oblast'",
+"slug": "aktjubinskaja-oblast"
+},
+{
+"name": "Almatinskaja oblast'",
+"slug": "almatinskaja-oblast"
+},
+{
+"name": "Almaty",
+"slug": "almaty"
+},
+{
+"name": "Astana",
+"slug": "astana"
+},
+{
+"name": "Atyrauskaja oblast'",
+"slug": "atyrauskaja-oblast"
+},
+{
+"name": "Batys Qazaqstan oblysy",
+"slug": "batys-qazaqstan-oblysy"
+},
+{
+"name": "Karagandinskaja oblast'",
+"slug": "karagandinskaja-oblast"
+},
+{
+"name": "Kostanajskaja oblast'",
+"slug": "kostanajskaja-oblast"
+},
+{
+"name": "Kyzylordinskaja oblast'",
+"slug": "kyzylordinskaja-oblast"
+},
+{
+"name": "Mangghystaū oblysy",
+"slug": "mangghystau-oblysy"
+},
+{
+"name": "Pavlodar oblysy",
+"slug": "pavlodar-oblysy"
+},
+{
+"name": "Severo-Kazahstanskaja oblast'",
+"slug": "severo-kazahstanskaja-oblast"
+},
+{
+"name": "Shyghys Qazaqstan oblysy",
+"slug": "shyghys-qazaqstan-oblysy"
+},
+{
+"name": "Shymkent",
+"slug": "shymkent"
+},
+{
+"name": "Turkestankaya oblast'",
+"slug": "turkestankaya-oblast"
+},
+{
+"name": "Ulytauskaja oblast’",
+"slug": "ulytauskaja-oblast"
+},
+{
+"name": "Zhambyl oblysy",
+"slug": "zhambyl-oblysy"
+},
+{
+"name": "Zhetisū oblysy",
+"slug": "zhetisu-oblysy"
+}
+],
+"LA": [
+{
+"name": "Attapu",
+"slug": "attapu"
+},
+{
+"name": "Bokèo",
+"slug": "bokeo"
+},
+{
+"name": "Bolikhamxai",
+"slug": "bolikhamxai"
+},
+{
+"name": "Champasak",
+"slug": "champasak"
+},
+{
+"name": "Houaphan",
+"slug": "houaphan"
+},
+{
+"name": "Khammouan",
+"slug": "khammouan"
+},
+{
+"name": "Louang Namtha",
+"slug": "louang-namtha"
+},
+{
+"name": "Louangphabang",
+"slug": "louangphabang"
+},
+{
+"name": "Oudômxai",
+"slug": "oudomxai"
+},
+{
+"name": "Phôngsali",
+"slug": "phongsali"
+},
+{
+"name": "Salavan",
+"slug": "salavan"
+},
+{
+"name": "Savannakhét",
+"slug": "savannakhet"
+},
+{
+"name": "Viangchan (province)",
+"slug": "viangchan-vi"
+},
+{
+"name": "Viangchan (prefecture)",
+"slug": "viangchan-vt"
+},
+{
+"name": "Xaignabouli",
+"slug": "xaignabouli"
+},
+{
+"name": "Xaisômboun",
+"slug": "xaisomboun"
+},
+{
+"name": "Xiangkhouang",
+"slug": "xiangkhouang"
+},
+{
+"name": "Xékong",
+"slug": "xekong"
+}
+],
+"LB": [
+{
+"name": "Aakkâr",
+"slug": "aakkar"
+},
+{
+"name": "Al Biqā‘",
+"slug": "al-biqa"
+},
+{
+"name": "Al Janūb",
+"slug": "al-janub"
+},
+{
+"name": "An Nabaţīyah",
+"slug": "an-nabatiyah"
+},
+{
+"name": "Ash Shimāl",
+"slug": "ash-shimal"
+},
+{
+"name": "Baalbek-Hermel",
+"slug": "baalbek-hermel"
+},
+{
+"name": "Bayrūt",
+"slug": "bayrut"
+},
+{
+"name": "Jabal Lubnān",
+"slug": "jabal-lubnan"
+}
+],
+"LC": [
+{
+"name": "Anse la Raye",
+"slug": "anse-la-raye"
+},
+{
+"name": "Canaries",
+"slug": "canaries"
+},
+{
+"name": "Castries",
+"slug": "castries"
+},
+{
+"name": "Choiseul",
+"slug": "choiseul"
+},
+{
+"name": "Dennery",
+"slug": "dennery"
+},
+{
+"name": "Gros Islet",
+"slug": "gros-islet"
+},
+{
+"name": "Laborie",
+"slug": "laborie"
+},
+{
+"name": "Micoud",
+"slug": "micoud"
+},
+{
+"name": "Soufrière",
+"slug": "soufriere"
+},
+{
+"name": "Vieux Fort",
+"slug": "vieux-fort"
+}
+],
+"LI": [
+{
+"name": "Balzers",
+"slug": "balzers"
+},
+{
+"name": "Eschen",
+"slug": "eschen"
+},
+{
+"name": "Gamprin",
+"slug": "gamprin"
+},
+{
+"name": "Mauren",
+"slug": "mauren"
+},
+{
+"name": "Planken",
+"slug": "planken"
+},
+{
+"name": "Ruggell",
+"slug": "ruggell"
+},
+{
+"name": "Schaan",
+"slug": "schaan"
+},
+{
+"name": "Schellenberg",
+"slug": "schellenberg"
+},
+{
+"name": "Triesen",
+"slug": "triesen"
+},
+{
+"name": "Triesenberg",
+"slug": "triesenberg"
+},
+{
+"name": "Vaduz",
+"slug": "vaduz"
+}
+],
+"LK": [
+{
+"name": "Central Province",
+"slug": "central-province"
+},
+{
+"name": "Eastern Province",
+"slug": "eastern-province"
+},
+{
+"name": "North Central Province",
+"slug": "north-central-province"
+},
+{
+"name": "North Western Province",
+"slug": "north-western-province"
+},
+{
+"name": "Northern Province",
+"slug": "northern-province"
+},
+{
+"name": "Sabaragamuwa Province",
+"slug": "sabaragamuwa-province"
+},
+{
+"name": "Southern Province",
+"slug": "southern-province"
+},
+{
+"name": "Uva Province",
+"slug": "uva-province"
+},
+{
+"name": "Western Province",
+"slug": "western-province"
+}
+],
+"LR": [
+{
+"name": "Bomi",
+"slug": "bomi"
+},
+{
+"name": "Bong",
+"slug": "bong"
+},
+{
+"name": "Gbarpolu",
+"slug": "gbarpolu"
+},
+{
+"name": "Grand Bassa",
+"slug": "grand-bassa"
+},
+{
+"name": "Grand Cape Mount",
+"slug": "grand-cape-mount"
+},
+{
+"name": "Grand Gedeh",
+"slug": "grand-gedeh"
+},
+{
+"name": "Grand Kru",
+"slug": "grand-kru"
+},
+{
+"name": "Lofa",
+"slug": "lofa"
+},
+{
+"name": "Margibi",
+"slug": "margibi"
+},
+{
+"name": "Maryland",
+"slug": "maryland"
+},
+{
+"name": "Montserrado",
+"slug": "montserrado"
+},
+{
+"name": "Nimba",
+"slug": "nimba"
+},
+{
+"name": "River Cess",
+"slug": "river-cess"
+},
+{
+"name": "River Gee",
+"slug": "river-gee"
+},
+{
+"name": "Sinoe",
+"slug": "sinoe"
+}
+],
+"LS": [
+{
+"name": "Berea",
+"slug": "berea"
+},
+{
+"name": "Botha-Bothe",
+"slug": "botha-bothe"
+},
+{
+"name": "Leribe",
+"slug": "leribe"
+},
+{
+"name": "Mafeteng",
+"slug": "mafeteng"
+},
+{
+"name": "Maseru",
+"slug": "maseru"
+},
+{
+"name": "Mohale's Hoek",
+"slug": "mohale-s-hoek"
+},
+{
+"name": "Mokhotlong",
+"slug": "mokhotlong"
+},
+{
+"name": "Qacha's Nek",
+"slug": "qacha-s-nek"
+},
+{
+"name": "Quthing",
+"slug": "quthing"
+},
+{
+"name": "Thaba-Tseka",
+"slug": "thaba-tseka"
+}
+],
+"LT": [
+{
+"name": "Alytaus apskritis",
+"slug": "alytaus-apskritis"
+},
+{
+"name": "Kauno apskritis",
+"slug": "kauno-apskritis"
+},
+{
+"name": "Klaipėdos apskritis",
+"slug": "klaipedos-apskritis"
+},
+{
+"name": "Marijampolės apskritis",
+"slug": "marijampoles-apskritis"
+},
+{
+"name": "Panevėžio apskritis",
+"slug": "panevezio-apskritis"
+},
+{
+"name": "Tauragės apskritis",
+"slug": "taurages-apskritis"
+},
+{
+"name": "Telšių apskritis",
+"slug": "telsiu-apskritis"
+},
+{
+"name": "Utenos apskritis",
+"slug": "utenos-apskritis"
+},
+{
+"name": "Vilniaus apskritis",
+"slug": "vilniaus-apskritis"
+},
+{
+"name": "Šiaulių apskritis",
+"slug": "siauliu-apskritis"
+}
+],
+"LU": [
+{
+"name": "Capellen",
+"slug": "capellen"
+},
+{
+"name": "Clervaux",
+"slug": "clervaux"
+},
+{
+"name": "Diekirch",
+"slug": "diekirch"
+},
+{
+"name": "Echternach",
+"slug": "echternach"
+},
+{
+"name": "Esch-sur-Alzette",
+"slug": "esch-sur-alzette"
+},
+{
+"name": "Grevenmacher",
+"slug": "grevenmacher"
+},
+{
+"name": "Luxembourg",
+"slug": "luxembourg"
+},
+{
+"name": "Mersch",
+"slug": "mersch"
+},
+{
+"name": "Redange",
+"slug": "redange"
+},
+{
+"name": "Remich",
+"slug": "remich"
+},
+{
+"name": "Vianden",
+"slug": "vianden"
+},
+{
+"name": "Wiltz",
+"slug": "wiltz"
+}
+],
+"LV": [
+{
+"name": "Aizkraukles novads",
+"slug": "aizkraukles-novads"
+},
+{
+"name": "Alūksnes novads",
+"slug": "aluksnes-novads"
+},
+{
+"name": "Augšdaugavas novads",
+"slug": "augsdaugavas-novads"
+},
+{
+"name": "Balvu novads",
+"slug": "balvu-novads"
+},
+{
+"name": "Bauskas novads",
+"slug": "bauskas-novads"
+},
+{
+"name": "Cēsu novads",
+"slug": "cesu-novads"
+},
+{
+"name": "Daugavpils",
+"slug": "daugavpils"
+},
+{
+"name": "Dienvidkurzemes Novads",
+"slug": "dienvidkurzemes-novads"
+},
+{
+"name": "Dobeles novads",
+"slug": "dobeles-novads"
+},
+{
+"name": "Gulbenes novads",
+"slug": "gulbenes-novads"
+},
+{
+"name": "Jelgava",
+"slug": "jelgava"
+},
+{
+"name": "Jelgavas novads",
+"slug": "jelgavas-novads"
+},
+{
+"name": "Jēkabpils novads",
+"slug": "jekabpils-novads"
+},
+{
+"name": "Jūrmala",
+"slug": "jurmala"
+},
+{
+"name": "Krāslavas novads",
+"slug": "kraslavas-novads"
+},
+{
+"name": "Kuldīgas novads",
+"slug": "kuldigas-novads"
+},
+{
+"name": "Liepāja",
+"slug": "liepaja"
+},
+{
+"name": "Limbažu novads",
+"slug": "limbazu-novads"
+},
+{
+"name": "Ludzas novads",
+"slug": "ludzas-novads"
+},
+{
+"name": "Līvānu novads",
+"slug": "livanu-novads"
+},
+{
+"name": "Madonas novads",
+"slug": "madonas-novads"
+},
+{
+"name": "Mārupes novads",
+"slug": "marupes-novads"
+},
+{
+"name": "Ogres novads",
+"slug": "ogres-novads"
+},
+{
+"name": "Olaines novads",
+"slug": "olaines-novads"
+},
+{
+"name": "Preiļu novads",
+"slug": "preilu-novads"
+},
+{
+"name": "Ropažu novads",
+"slug": "ropazu-novads"
+},
+{
+"name": "Rēzekne",
+"slug": "rezekne"
+},
+{
+"name": "Rēzeknes novads",
+"slug": "rezeknes-novads"
+},
+{
+"name": "Rīga",
+"slug": "riga"
+},
+{
+"name": "Salaspils novads",
+"slug": "salaspils-novads"
+},
+{
+"name": "Saldus novads",
+"slug": "saldus-novads"
+},
+{
+"name": "Saulkrastu novads",
+"slug": "saulkrastu-novads"
+},
+{
+"name": "Siguldas novads",
+"slug": "siguldas-novads"
+},
+{
+"name": "Smiltenes novads",
+"slug": "smiltenes-novads"
+},
+{
+"name": "Talsu novads",
+"slug": "talsu-novads"
+},
+{
+"name": "Tukuma novads",
+"slug": "tukuma-novads"
+},
+{
+"name": "Valkas novads",
+"slug": "valkas-novads"
+},
+{
+"name": "Valmieras Novads",
+"slug": "valmieras-novads"
+},
+{
+"name": "Varakļānu novads",
+"slug": "varaklanu-novads"
+},
+{
+"name": "Ventspils",
+"slug": "ventspils"
+},
+{
+"name": "Ventspils novads",
+"slug": "ventspils-novads"
+},
+{
+"name": "Ādažu novads",
+"slug": "adazu-novads"
+},
+{
+"name": "Ķekavas novads",
+"slug": "kekavas-novads"
+}
+],
+"LY": [
+{
+"name": "Al Buţnān",
+"slug": "al-butnan"
+},
+{
+"name": "Al Jabal al Akhḑar",
+"slug": "al-jabal-al-akhdar"
+},
+{
+"name": "Al Jabal al Gharbī",
+"slug": "al-jabal-al-gharbi"
+},
+{
+"name": "Al Jafārah",
+"slug": "al-jafarah"
+},
+{
+"name": "Al Jufrah",
+"slug": "al-jufrah"
+},
+{
+"name": "Al Kufrah",
+"slug": "al-kufrah"
+},
+{
+"name": "Al Marj",
+"slug": "al-marj"
+},
+{
+"name": "Al Marqab",
+"slug": "al-marqab"
+},
+{
+"name": "Al Wāḩāt",
+"slug": "al-wahat"
+},
+{
+"name": "An Nuqāţ al Khams",
+"slug": "an-nuqat-al-khams"
+},
+{
+"name": "Az Zāwiyah",
+"slug": "az-zawiyah"
+},
+{
+"name": "Banghāzī",
+"slug": "banghazi"
+},
+{
+"name": "Darnah",
+"slug": "darnah"
+},
+{
+"name": "Ghāt",
+"slug": "ghat"
+},
+{
+"name": "Mişrātah",
+"slug": "misratah"
+},
+{
+"name": "Murzuq",
+"slug": "murzuq"
+},
+{
+"name": "Nālūt",
+"slug": "nalut"
+},
+{
+"name": "Sabhā",
+"slug": "sabha"
+},
+{
+"name": "Surt",
+"slug": "surt"
+},
+{
+"name": "Wādī al Ḩayāt",
+"slug": "wadi-al-hayat"
+},
+{
+"name": "Wādī ash Shāţi’",
+"slug": "wadi-ash-shati"
+},
+{
+"name": "Ţarābulus",
+"slug": "tarabulus"
+}
+],
+"MA": [
+{
+"name": "Béni Mellal-Khénifra",
+"slug": "beni-mellal-khenifra"
+},
+{
+"name": "Casablanca-Settat",
+"slug": "casablanca-settat"
+},
+{
+"name": "Dakhla-Oued Ed-Dahab",
+"slug": "dakhla-oued-ed-dahab"
+},
+{
+"name": "Drâa-Tafilalet",
+"slug": "draa-tafilalet"
+},
+{
+"name": "Fès-Meknès",
+"slug": "fes-meknes"
+},
+{
+"name": "Guelmim-Oued Noun",
+"slug": "guelmim-oued-noun"
+},
+{
+"name": "L'Oriental",
+"slug": "l-oriental"
+},
+{
+"name": "Laâyoune-Sakia El Hamra",
+"slug": "laayoune-sakia-el-hamra"
+},
+{
+"name": "Marrakech-Safi",
+"slug": "marrakech-safi"
+},
+{
+"name": "Rabat-Salé-Kénitra",
+"slug": "rabat-sale-kenitra"
+},
+{
+"name": "Souss-Massa",
+"slug": "souss-massa"
+},
+{
+"name": "Tanger-Tétouan-Al Hoceïma",
+"slug": "tanger-tetouan-al-hoceima"
+}
+],
+"MC": [
+{
+"name": "Fontvieille",
+"slug": "fontvieille"
+},
+{
+"name": "Jardin Exotique",
+"slug": "jardin-exotique"
+},
+{
+"name": "La Colle",
+"slug": "la-colle"
+},
+{
+"name": "La Condamine",
+"slug": "la-condamine"
+},
+{
+"name": "La Gare",
+"slug": "la-gare"
+},
+{
+"name": "La Source",
+"slug": "la-source"
+},
+{
+"name": "Larvotto",
+"slug": "larvotto"
+},
+{
+"name": "Malbousquet",
+"slug": "malbousquet"
+},
+{
+"name": "Monaco-Ville",
+"slug": "monaco-ville"
+},
+{
+"name": "Moneghetti",
+"slug": "moneghetti"
+},
+{
+"name": "Monte-Carlo",
+"slug": "monte-carlo"
+},
+{
+"name": "Moulins",
+"slug": "moulins"
+},
+{
+"name": "Port-Hercule",
+"slug": "port-hercule"
+},
+{
+"name": "Saint-Roman",
+"slug": "saint-roman"
+},
+{
+"name": "Sainte-Dévote",
+"slug": "sainte-devote"
+},
+{
+"name": "Spélugues",
+"slug": "spelugues"
+},
+{
+"name": "Vallon de la Rousse",
+"slug": "vallon-de-la-rousse"
+}
+],
+"MD": [
+{
+"name": "Anenii Noi",
+"slug": "anenii-noi"
+},
+{
+"name": "Basarabeasca",
+"slug": "basarabeasca"
+},
+{
+"name": "Bender",
+"slug": "bender"
+},
+{
+"name": "Briceni",
+"slug": "briceni"
+},
+{
+"name": "Bălți",
+"slug": "balti"
+},
+{
+"name": "Cahul",
+"slug": "cahul"
+},
+{
+"name": "Cantemir",
+"slug": "cantemir"
+},
+{
+"name": "Chișinău",
+"slug": "chisinau"
+},
+{
+"name": "Cimișlia",
+"slug": "cimislia"
+},
+{
+"name": "Criuleni",
+"slug": "criuleni"
+},
+{
+"name": "Călărași",
+"slug": "calarasi"
+},
+{
+"name": "Căușeni",
+"slug": "causeni"
+},
+{
+"name": "Dondușeni",
+"slug": "donduseni"
+},
+{
+"name": "Drochia",
+"slug": "drochia"
+},
+{
+"name": "Dubăsari",
+"slug": "dubasari"
+},
+{
+"name": "Edineț",
+"slug": "edinet"
+},
+{
+"name": "Florești",
+"slug": "floresti"
+},
+{
+"name": "Fălești",
+"slug": "falesti"
+},
+{
+"name": "Glodeni",
+"slug": "glodeni"
+},
+{
+"name": "Găgăuzia, Unitatea teritorială autonomă (UTAG)",
+"slug": "gagauzia-unitatea-teritoriala-autonoma-utag"
+},
+{
+"name": "Hîncești",
+"slug": "hincesti"
+},
+{
+"name": "Ialoveni",
+"slug": "ialoveni"
+},
+{
+"name": "Leova",
+"slug": "leova"
+},
+{
+"name": "Nisporeni",
+"slug": "nisporeni"
+},
+{
+"name": "Ocnița",
+"slug": "ocnita"
+},
+{
+"name": "Orhei",
+"slug": "orhei"
+},
+{
+"name": "Rezina",
+"slug": "rezina"
+},
+{
+"name": "Rîșcani",
+"slug": "riscani"
+},
+{
+"name": "Soroca",
+"slug": "soroca"
+},
+{
+"name": "Strășeni",
+"slug": "straseni"
+},
+{
+"name": "Stînga Nistrului, unitatea teritorială din",
+"slug": "stinga-nistrului-unitatea-teritoriala-din"
+},
+{
+"name": "Sîngerei",
+"slug": "singerei"
+},
+{
+"name": "Taraclia",
+"slug": "taraclia"
+},
+{
+"name": "Telenești",
+"slug": "telenesti"
+},
+{
+"name": "Ungheni",
+"slug": "ungheni"
+},
+{
+"name": "Șoldănești",
+"slug": "soldanesti"
+},
+{
+"name": "Ștefan Vodă",
+"slug": "stefan-voda"
+}
+],
+"ME": [
+{
+"name": "Andrijevica",
+"slug": "andrijevica"
+},
+{
+"name": "Bar",
+"slug": "bar"
+},
+{
+"name": "Berane",
+"slug": "berane"
+},
+{
+"name": "Bijelo Polje",
+"slug": "bijelo-polje"
+},
+{
+"name": "Budva",
+"slug": "budva"
+},
+{
+"name": "Cetinje",
+"slug": "cetinje"
+},
+{
+"name": "Danilovgrad",
+"slug": "danilovgrad"
+},
+{
+"name": "Gusinje",
+"slug": "gusinje"
+},
+{
+"name": "Herceg-Novi",
+"slug": "herceg-novi"
+},
+{
+"name": "Kolašin",
+"slug": "kolasin"
+},
+{
+"name": "Kotor",
+"slug": "kotor"
+},
+{
+"name": "Mojkovac",
+"slug": "mojkovac"
+},
+{
+"name": "Nikšić",
+"slug": "niksic"
+},
+{
+"name": "Petnjica",
+"slug": "petnjica"
+},
+{
+"name": "Plav",
+"slug": "plav"
+},
+{
+"name": "Pljevlja",
+"slug": "pljevlja"
+},
+{
+"name": "Plužine",
+"slug": "pluzine"
+},
+{
+"name": "Podgorica",
+"slug": "podgorica"
+},
+{
+"name": "Rožaje",
+"slug": "rozaje"
+},
+{
+"name": "Tivat",
+"slug": "tivat"
+},
+{
+"name": "Tuzi",
+"slug": "tuzi"
+},
+{
+"name": "Ulcinj",
+"slug": "ulcinj"
+},
+{
+"name": "Zeta",
+"slug": "zeta"
+},
+{
+"name": "Šavnik",
+"slug": "savnik"
+},
+{
+"name": "Žabljak",
+"slug": "zabljak"
+}
+],
+"MG": [
+{
+"name": "Antananarivo",
+"slug": "antananarivo"
+},
+{
+"name": "Antsiranana",
+"slug": "antsiranana"
+},
+{
+"name": "Fianarantsoa",
+"slug": "fianarantsoa"
+},
+{
+"name": "Mahajanga",
+"slug": "mahajanga"
+},
+{
+"name": "Toamasina",
+"slug": "toamasina"
+},
+{
+"name": "Toliara",
+"slug": "toliara"
+}
+],
+"MH": [
+{
+"name": "Ralik chain",
+"slug": "ralik-chain"
+},
+{
+"name": "Ratak chain",
+"slug": "ratak-chain"
+}
+],
+"MK": [
+{
+"name": "Aerodrom †",
+"slug": "aerodrom"
+},
+{
+"name": "Aračinovo",
+"slug": "aracinovo"
+},
+{
+"name": "Berovo",
+"slug": "berovo"
+},
+{
+"name": "Bitola",
+"slug": "bitola"
+},
+{
+"name": "Bogdanci",
+"slug": "bogdanci"
+},
+{
+"name": "Bogovinje",
+"slug": "bogovinje"
+},
+{
+"name": "Bosilovo",
+"slug": "bosilovo"
+},
+{
+"name": "Brvenica",
+"slug": "brvenica"
+},
+{
+"name": "Butel †",
+"slug": "butel"
+},
+{
+"name": "Centar Župa",
+"slug": "centar-zupa"
+},
+{
+"name": "Centar †",
+"slug": "centar"
+},
+{
+"name": "Debar",
+"slug": "debar"
+},
+{
+"name": "Debrca",
+"slug": "debrca"
+},
+{
+"name": "Delčevo",
+"slug": "delcevo"
+},
+{
+"name": "Demir Hisar",
+"slug": "demir-hisar"
+},
+{
+"name": "Demir Kapija",
+"slug": "demir-kapija"
+},
+{
+"name": "Dojran",
+"slug": "dojran"
+},
+{
+"name": "Dolneni",
+"slug": "dolneni"
+},
+{
+"name": "Gazi Baba †",
+"slug": "gazi-baba"
+},
+{
+"name": "Gevgelija",
+"slug": "gevgelija"
+},
+{
+"name": "Gjorče Petrov †",
+"slug": "gjorce-petrov"
+},
+{
+"name": "Gostivar",
+"slug": "gostivar"
+},
+{
+"name": "Gradsko",
+"slug": "gradsko"
+},
+{
+"name": "Ilinden",
+"slug": "ilinden"
+},
+{
+"name": "Jegunovce",
+"slug": "jegunovce"
+},
+{
+"name": "Karbinci",
+"slug": "karbinci"
+},
+{
+"name": "Karpoš †",
+"slug": "karpos"
+},
+{
+"name": "Kavadarci",
+"slug": "kavadarci"
+},
+{
+"name": "Kisela Voda †",
+"slug": "kisela-voda"
+},
+{
+"name": "Kičevo",
+"slug": "kicevo"
+},
+{
+"name": "Konče",
+"slug": "konce"
+},
+{
+"name": "Kočani",
+"slug": "kocani"
+},
+{
+"name": "Kratovo",
+"slug": "kratovo"
+},
+{
+"name": "Kriva Palanka",
+"slug": "kriva-palanka"
+},
+{
+"name": "Krivogaštani",
+"slug": "krivogastani"
+},
+{
+"name": "Kruševo",
+"slug": "krusevo"
+},
+{
+"name": "Kumanovo",
+"slug": "kumanovo"
+},
+{
+"name": "Lipkovo",
+"slug": "lipkovo"
+},
+{
+"name": "Lozovo",
+"slug": "lozovo"
+},
+{
+"name": "Makedonska Kamenica",
+"slug": "makedonska-kamenica"
+},
+{
+"name": "Makedonski Brod",
+"slug": "makedonski-brod"
+},
+{
+"name": "Mavrovo i Rostuše",
+"slug": "mavrovo-i-rostuse"
+},
+{
+"name": "Mogila",
+"slug": "mogila"
+},
+{
+"name": "Negotino",
+"slug": "negotino"
+},
+{
+"name": "Novaci",
+"slug": "novaci"
+},
+{
+"name": "Novo Selo",
+"slug": "novo-selo"
+},
+{
+"name": "Ohrid",
+"slug": "ohrid"
+},
+{
+"name": "Pehčevo",
+"slug": "pehcevo"
+},
+{
+"name": "Petrovec",
+"slug": "petrovec"
+},
+{
+"name": "Plasnica",
+"slug": "plasnica"
+},
+{
+"name": "Prilep",
+"slug": "prilep"
+},
+{
+"name": "Probištip",
+"slug": "probistip"
+},
+{
+"name": "Radoviš",
+"slug": "radovis"
+},
+{
+"name": "Rankovce",
+"slug": "rankovce"
+},
+{
+"name": "Resen",
+"slug": "resen"
+},
+{
+"name": "Rosoman",
+"slug": "rosoman"
+},
+{
+"name": "Saraj †",
+"slug": "saraj"
+},
+{
+"name": "Sopište",
+"slug": "sopiste"
+},
+{
+"name": "Staro Nagoričane",
+"slug": "staro-nagoricane"
+},
+{
+"name": "Struga",
+"slug": "struga"
+},
+{
+"name": "Strumica",
+"slug": "strumica"
+},
+{
+"name": "Studeničani",
+"slug": "studenicani"
+},
+{
+"name": "Sveti Nikole",
+"slug": "sveti-nikole"
+},
+{
+"name": "Tearce",
+"slug": "tearce"
+},
+{
+"name": "Tetovo",
+"slug": "tetovo"
+},
+{
+"name": "Valandovo",
+"slug": "valandovo"
+},
+{
+"name": "Vasilevo",
+"slug": "vasilevo"
+},
+{
+"name": "Veles",
+"slug": "veles"
+},
+{
+"name": "Vevčani",
+"slug": "vevcani"
+},
+{
+"name": "Vinica",
+"slug": "vinica"
+},
+{
+"name": "Vrapčište",
+"slug": "vrapciste"
+},
+{
+"name": "Zelenikovo",
+"slug": "zelenikovo"
+},
+{
+"name": "Zrnovci",
+"slug": "zrnovci"
+},
+{
+"name": "Čair †",
+"slug": "cair"
+},
+{
+"name": "Čaška",
+"slug": "caska"
+},
+{
+"name": "Češinovo-Obleševo",
+"slug": "cesinovo-oblesevo"
+},
+{
+"name": "Čučer-Sandevo",
+"slug": "cucer-sandevo"
+},
+{
+"name": "Štip",
+"slug": "stip"
+},
+{
+"name": "Šuto Orizari †",
+"slug": "suto-orizari"
+},
+{
+"name": "Želino",
+"slug": "zelino"
+}
+],
+"ML": [
+{
+"name": "Bamako",
+"slug": "bamako"
+},
+{
+"name": "Gao",
+"slug": "gao"
+},
+{
+"name": "Kayes",
+"slug": "kayes"
+},
+{
+"name": "Kidal",
+"slug": "kidal"
+},
+{
+"name": "Koulikoro",
+"slug": "koulikoro"
+},
+{
+"name": "Mopti",
+"slug": "mopti"
+},
+{
+"name": "Ménaka",
+"slug": "menaka"
+},
+{
+"name": "Sikasso",
+"slug": "sikasso"
+},
+{
+"name": "Ségou",
+"slug": "segou"
+},
+{
+"name": "Taoudénit",
+"slug": "taoudenit"
+},
+{
+"name": "Tombouctou",
+"slug": "tombouctou"
+}
+],
+"MM": [
+{
+"name": "Ayeyarwady",
+"slug": "ayeyarwady"
+},
+{
+"name": "Bago",
+"slug": "bago"
+},
+{
+"name": "Chin",
+"slug": "chin"
+},
+{
+"name": "Kachin",
+"slug": "kachin"
+},
+{
+"name": "Kayah",
+"slug": "kayah"
+},
+{
+"name": "Kayin",
+"slug": "kayin"
+},
+{
+"name": "Magway",
+"slug": "magway"
+},
+{
+"name": "Mandalay",
+"slug": "mandalay"
+},
+{
+"name": "Mon",
+"slug": "mon"
+},
+{
+"name": "Nay Pyi Taw",
+"slug": "nay-pyi-taw"
+},
+{
+"name": "Rakhine",
+"slug": "rakhine"
+},
+{
+"name": "Sagaing",
+"slug": "sagaing"
+},
+{
+"name": "Shan",
+"slug": "shan"
+},
+{
+"name": "Tanintharyi",
+"slug": "tanintharyi"
+},
+{
+"name": "Yangon",
+"slug": "yangon"
+}
+],
+"MN": [
+{
+"name": "Arhangay",
+"slug": "arhangay"
+},
+{
+"name": "Bayan-Ölgiy",
+"slug": "bayan-olgiy"
+},
+{
+"name": "Bayanhongor",
+"slug": "bayanhongor"
+},
+{
+"name": "Bulgan",
+"slug": "bulgan"
+},
+{
+"name": "Darhan uul",
+"slug": "darhan-uul"
+},
+{
+"name": "Dornod",
+"slug": "dornod"
+},
+{
+"name": "Dornogovĭ",
+"slug": "dornogovi"
+},
+{
+"name": "Dundgovĭ",
+"slug": "dundgovi"
+},
+{
+"name": "Dzavhan",
+"slug": "dzavhan"
+},
+{
+"name": "Govĭ-Altay",
+"slug": "govi-altay"
+},
+{
+"name": "Govĭ-Sümber",
+"slug": "govi-sumber"
+},
+{
+"name": "Hentiy",
+"slug": "hentiy"
+},
+{
+"name": "Hovd",
+"slug": "hovd"
+},
+{
+"name": "Hövsgöl",
+"slug": "hovsgol"
+},
+{
+"name": "Orhon",
+"slug": "orhon"
+},
+{
+"name": "Selenge",
+"slug": "selenge"
+},
+{
+"name": "Sühbaatar",
+"slug": "suhbaatar"
+},
+{
+"name": "Töv",
+"slug": "tov"
+},
+{
+"name": "Ulaanbaatar",
+"slug": "ulaanbaatar"
+},
+{
+"name": "Uvs",
+"slug": "uvs"
+},
+{
+"name": "Ömnögovĭ",
+"slug": "omnogovi"
+},
+{
+"name": "Övörhangay",
+"slug": "ovorhangay"
+}
+],
+"MR": [
+{
+"name": "Adrar",
+"slug": "adrar"
+},
+{
+"name": "Assaba",
+"slug": "assaba"
+},
+{
+"name": "Brakna",
+"slug": "brakna"
+},
+{
+"name": "Dakhlet Nouâdhibou",
+"slug": "dakhlet-nouadhibou"
+},
+{
+"name": "Gorgol",
+"slug": "gorgol"
+},
+{
+"name": "Guidimaka",
+"slug": "guidimaka"
+},
+{
+"name": "Hodh ech Chargui",
+"slug": "hodh-ech-chargui"
+},
+{
+"name": "Hodh el Gharbi",
+"slug": "hodh-el-gharbi"
+},
+{
+"name": "Inchiri",
+"slug": "inchiri"
+},
+{
+"name": "Nouakchott Nord",
+"slug": "nouakchott-nord"
+},
+{
+"name": "Nouakchott Ouest",
+"slug": "nouakchott-ouest"
+},
+{
+"name": "Nouakchott Sud",
+"slug": "nouakchott-sud"
+},
+{
+"name": "Tagant",
+"slug": "tagant"
+},
+{
+"name": "Tiris Zemmour",
+"slug": "tiris-zemmour"
+},
+{
+"name": "Trarza",
+"slug": "trarza"
+}
+],
+"MT": [
+{
+"name": "Attard",
+"slug": "attard"
+},
+{
+"name": "Balzan",
+"slug": "balzan"
+},
+{
+"name": "Birgu",
+"slug": "birgu"
+},
+{
+"name": "Birkirkara",
+"slug": "birkirkara"
+},
+{
+"name": "Birżebbuġa",
+"slug": "birzebbuga"
+},
+{
+"name": "Bormla",
+"slug": "bormla"
+},
+{
+"name": "Dingli",
+"slug": "dingli"
+},
+{
+"name": "Fgura",
+"slug": "fgura"
+},
+{
+"name": "Floriana",
+"slug": "floriana"
+},
+{
+"name": "Fontana",
+"slug": "fontana"
+},
+{
+"name": "Gudja",
+"slug": "gudja"
+},
+{
+"name": "Għajnsielem",
+"slug": "ghajnsielem"
+},
+{
+"name": "Għarb",
+"slug": "gharb"
+},
+{
+"name": "Għargħur",
+"slug": "gharghur"
+},
+{
+"name": "Għasri",
+"slug": "ghasri"
+},
+{
+"name": "Għaxaq",
+"slug": "ghaxaq"
+},
+{
+"name": "Gżira",
+"slug": "gzira"
+},
+{
+"name": "Iklin",
+"slug": "iklin"
+},
+{
+"name": "Isla",
+"slug": "isla"
+},
+{
+"name": "Kalkara",
+"slug": "kalkara"
+},
+{
+"name": "Kerċem",
+"slug": "kercem"
+},
+{
+"name": "Kirkop",
+"slug": "kirkop"
+},
+{
+"name": "Lija",
+"slug": "lija"
+},
+{
+"name": "Luqa",
+"slug": "luqa"
+},
+{
+"name": "Marsa",
+"slug": "marsa"
+},
+{
+"name": "Marsaskala",
+"slug": "marsaskala"
+},
+{
+"name": "Marsaxlokk",
+"slug": "marsaxlokk"
+},
+{
+"name": "Mdina",
+"slug": "mdina"
+},
+{
+"name": "Mellieħa",
+"slug": "mellieha"
+},
+{
+"name": "Mosta",
+"slug": "mosta"
+},
+{
+"name": "Mqabba",
+"slug": "mqabba"
+},
+{
+"name": "Msida",
+"slug": "msida"
+},
+{
+"name": "Mtarfa",
+"slug": "mtarfa"
+},
+{
+"name": "Munxar",
+"slug": "munxar"
+},
+{
+"name": "Mġarr",
+"slug": "mgarr"
+},
+{
+"name": "Nadur",
+"slug": "nadur"
+},
+{
+"name": "Naxxar",
+"slug": "naxxar"
+},
+{
+"name": "Paola",
+"slug": "paola"
+},
+{
+"name": "Pembroke",
+"slug": "pembroke"
+},
+{
+"name": "Pietà",
+"slug": "pieta"
+},
+{
+"name": "Qala",
+"slug": "qala"
+},
+{
+"name": "Qormi",
+"slug": "qormi"
+},
+{
+"name": "Qrendi",
+"slug": "qrendi"
+},
+{
+"name": "Rabat Gozo",
+"slug": "rabat-gozo"
+},
+{
+"name": "Rabat Malta",
+"slug": "rabat-malta"
+},
+{
+"name": "Safi",
+"slug": "safi"
+},
+{
+"name": "Saint John",
+"slug": "saint-john"
+},
+{
+"name": "Saint Julian's",
+"slug": "saint-julian-s"
+},
+{
+"name": "Saint Lawrence",
+"slug": "saint-lawrence"
+},
+{
+"name": "Saint Lucia's",
+"slug": "saint-lucia-s"
+},
+{
+"name": "Saint Paul's Bay",
+"slug": "saint-paul-s-bay"
+},
+{
+"name": "Sannat",
+"slug": "sannat"
+},
+{
+"name": "Santa Venera",
+"slug": "santa-venera"
+},
+{
+"name": "Siġġiewi",
+"slug": "siggiewi"
+},
+{
+"name": "Sliema",
+"slug": "sliema"
+},
+{
+"name": "Swieqi",
+"slug": "swieqi"
+},
+{
+"name": "Ta' Xbiex",
+"slug": "ta-xbiex"
+},
+{
+"name": "Tarxien",
+"slug": "tarxien"
+},
+{
+"name": "Valletta",
+"slug": "valletta"
+},
+{
+"name": "Xagħra",
+"slug": "xaghra"
+},
+{
+"name": "Xewkija",
+"slug": "xewkija"
+},
+{
+"name": "Xgħajra",
+"slug": "xghajra"
+},
+{
+"name": "Ħamrun",
+"slug": "hamrun"
+},
+{
+"name": "Żabbar",
+"slug": "zabbar"
+},
+{
+"name": "Żebbuġ Gozo",
+"slug": "zebbug-gozo"
+},
+{
+"name": "Żebbuġ Malta",
+"slug": "zebbug-malta"
+},
+{
+"name": "Żejtun",
+"slug": "zejtun"
+},
+{
+"name": "Żurrieq",
+"slug": "zurrieq"
+}
+],
+"MU": [
+{
+"name": "Agalega Islands",
+"slug": "agalega-islands"
+},
+{
+"name": "Black River",
+"slug": "black-river"
+},
+{
+"name": "Cargados Carajos Shoals",
+"slug": "cargados-carajos-shoals"
+},
+{
+"name": "Flacq",
+"slug": "flacq"
+},
+{
+"name": "Grand Port",
+"slug": "grand-port"
+},
+{
+"name": "Moka",
+"slug": "moka"
+},
+{
+"name": "Pamplemousses",
+"slug": "pamplemousses"
+},
+{
+"name": "Plaines Wilhems",
+"slug": "plaines-wilhems"
+},
+{
+"name": "Port Louis",
+"slug": "port-louis"
+},
+{
+"name": "Rivière du Rempart",
+"slug": "riviere-du-rempart"
+},
+{
+"name": "Rodrigues Island",
+"slug": "rodrigues-island"
+},
+{
+"name": "Savanne",
+"slug": "savanne"
+}
+],
+"MV": [
+{
+"name": "Addu City",
+"slug": "addu-city"
+},
+{
+"name": "Faadhippolhu",
+"slug": "faadhippolhu"
+},
+{
+"name": "Felidhu Atoll",
+"slug": "felidhu-atoll"
+},
+{
+"name": "Fuvammulah",
+"slug": "fuvammulah"
+},
+{
+"name": "Hahdhunmathi",
+"slug": "hahdhunmathi"
+},
+{
+"name": "Kolhumadulu",
+"slug": "kolhumadulu"
+},
+{
+"name": "Male",
+"slug": "male"
+},
+{
+"name": "Male Atoll",
+"slug": "male-atoll"
+},
+{
+"name": "Mulaku Atoll",
+"slug": "mulaku-atoll"
+},
+{
+"name": "North Ari Atoll",
+"slug": "north-ari-atoll"
+},
+{
+"name": "North Huvadhu Atoll",
+"slug": "north-huvadhu-atoll"
+},
+{
+"name": "North Maalhosmadulu",
+"slug": "north-maalhosmadulu"
+},
+{
+"name": "North Miladhunmadulu",
+"slug": "north-miladhunmadulu"
+},
+{
+"name": "North Nilandhe Atoll",
+"slug": "north-nilandhe-atoll"
+},
+{
+"name": "North Thiladhunmathi",
+"slug": "north-thiladhunmathi"
+},
+{
+"name": "South Ari Atoll",
+"slug": "south-ari-atoll"
+},
+{
+"name": "South Huvadhu Atoll",
+"slug": "south-huvadhu-atoll"
+},
+{
+"name": "South Maalhosmadulu",
+"slug": "south-maalhosmadulu"
+},
+{
+"name": "South Miladhunmadulu",
+"slug": "south-miladhunmadulu"
+},
+{
+"name": "South Nilandhe Atoll",
+"slug": "south-nilandhe-atoll"
+},
+{
+"name": "South Thiladhunmathi",
+"slug": "south-thiladhunmathi"
+}
+],
+"MW": [
+{
+"name": "Central Region",
+"slug": "central-region"
+},
+{
+"name": "Northern Region",
+"slug": "northern-region"
+},
+{
+"name": "Southern Region",
+"slug": "southern-region"
+}
+],
+"MX": [
+{
+"name": "Aguascalientes",
+"slug": "aguascalientes"
+},
+{
+"name": "Baja California",
+"slug": "baja-california"
+},
+{
+"name": "Baja California Sur",
+"slug": "baja-california-sur"
+},
+{
+"name": "Campeche",
+"slug": "campeche"
+},
+{
+"name": "Chiapas",
+"slug": "chiapas"
+},
+{
+"name": "Chihuahua",
+"slug": "chihuahua"
+},
+{
+"name": "Ciudad de México",
+"slug": "ciudad-de-mexico"
+},
+{
+"name": "Coahuila de Zaragoza",
+"slug": "coahuila-de-zaragoza"
+},
+{
+"name": "Colima",
+"slug": "colima"
+},
+{
+"name": "Durango",
+"slug": "durango"
+},
+{
+"name": "Guanajuato",
+"slug": "guanajuato"
+},
+{
+"name": "Guerrero",
+"slug": "guerrero"
+},
+{
+"name": "Hidalgo",
+"slug": "hidalgo"
+},
+{
+"name": "Jalisco",
+"slug": "jalisco"
+},
+{
+"name": "Michoacán de Ocampo",
+"slug": "michoacan-de-ocampo"
+},
+{
+"name": "Morelos",
+"slug": "morelos"
+},
+{
+"name": "México",
+"slug": "mexico"
+},
+{
+"name": "Nayarit",
+"slug": "nayarit"
+},
+{
+"name": "Nuevo León",
+"slug": "nuevo-leon"
+},
+{
+"name": "Oaxaca",
+"slug": "oaxaca"
+},
+{
+"name": "Puebla",
+"slug": "puebla"
+},
+{
+"name": "Querétaro",
+"slug": "queretaro"
+},
+{
+"name": "Quintana Roo",
+"slug": "quintana-roo"
+},
+{
+"name": "San Luis Potosí",
+"slug": "san-luis-potosi"
+},
+{
+"name": "Sinaloa",
+"slug": "sinaloa"
+},
+{
+"name": "Sonora",
+"slug": "sonora"
+},
+{
+"name": "Tabasco",
+"slug": "tabasco"
+},
+{
+"name": "Tamaulipas",
+"slug": "tamaulipas"
+},
+{
+"name": "Tlaxcala",
+"slug": "tlaxcala"
+},
+{
+"name": "Veracruz de Ignacio de la Llave",
+"slug": "veracruz-de-ignacio-de-la-llave"
+},
+{
+"name": "Yucatán",
+"slug": "yucatan"
+},
+{
+"name": "Zacatecas",
+"slug": "zacatecas"
+}
+],
+"MY": [
+{
+"name": "Johor",
+"slug": "johor"
+},
+{
+"name": "Kedah",
+"slug": "kedah"
+},
+{
+"name": "Kelantan",
+"slug": "kelantan"
+},
+{
+"name": "Melaka",
+"slug": "melaka"
+},
+{
+"name": "Negeri Sembilan",
+"slug": "negeri-sembilan"
+},
+{
+"name": "Pahang",
+"slug": "pahang"
+},
+{
+"name": "Perak",
+"slug": "perak"
+},
+{
+"name": "Perlis",
+"slug": "perlis"
+},
+{
+"name": "Pulau Pinang",
+"slug": "pulau-pinang"
+},
+{
+"name": "Sabah",
+"slug": "sabah"
+},
+{
+"name": "Sarawak",
+"slug": "sarawak"
+},
+{
+"name": "Selangor",
+"slug": "selangor"
+},
+{
+"name": "Terengganu",
+"slug": "terengganu"
+},
+{
+"name": "Wilayah Persekutuan Kuala Lumpur",
+"slug": "wilayah-persekutuan-kuala-lumpur"
+},
+{
+"name": "Wilayah Persekutuan Labuan",
+"slug": "wilayah-persekutuan-labuan"
+},
+{
+"name": "Wilayah Persekutuan Putrajaya",
+"slug": "wilayah-persekutuan-putrajaya"
+}
+],
+"MZ": [
+{
+"name": "Cabo Delgado",
+"slug": "cabo-delgado"
+},
+{
+"name": "Gaza",
+"slug": "gaza"
+},
+{
+"name": "Inhambane",
+"slug": "inhambane"
+},
+{
+"name": "Manica",
+"slug": "manica"
+},
+{
+"name": "Maputo (province)",
+"slug": "maputo-l"
+},
+{
+"name": "Maputo (city)",
+"slug": "maputo-mpm"
+},
+{
+"name": "Nampula",
+"slug": "nampula"
+},
+{
+"name": "Niassa",
+"slug": "niassa"
+},
+{
+"name": "Sofala",
+"slug": "sofala"
+},
+{
+"name": "Tete",
+"slug": "tete"
+},
+{
+"name": "Zambézia",
+"slug": "zambezia"
+}
+],
+"NA": [
+{
+"name": "//Karas",
+"slug": "karas"
+},
+{
+"name": "Erongo",
+"slug": "erongo"
+},
+{
+"name": "Hardap",
+"slug": "hardap"
+},
+{
+"name": "Kavango East",
+"slug": "kavango-east"
+},
+{
+"name": "Kavango West",
+"slug": "kavango-west"
+},
+{
+"name": "Khomas",
+"slug": "khomas"
+},
+{
+"name": "Kunene",
+"slug": "kunene"
+},
+{
+"name": "Ohangwena",
+"slug": "ohangwena"
+},
+{
+"name": "Omaheke",
+"slug": "omaheke"
+},
+{
+"name": "Omusati",
+"slug": "omusati"
+},
+{
+"name": "Oshana",
+"slug": "oshana"
+},
+{
+"name": "Oshikoto",
+"slug": "oshikoto"
+},
+{
+"name": "Otjozondjupa",
+"slug": "otjozondjupa"
+},
+{
+"name": "Zambezi",
+"slug": "zambezi"
+}
+],
+"NE": [
+{
+"name": "Agadez",
+"slug": "agadez"
+},
+{
+"name": "Diffa",
+"slug": "diffa"
+},
+{
+"name": "Dosso",
+"slug": "dosso"
+},
+{
+"name": "Maradi",
+"slug": "maradi"
+},
+{
+"name": "Niamey",
+"slug": "niamey"
+},
+{
+"name": "Tahoua",
+"slug": "tahoua"
+},
+{
+"name": "Tillabéri",
+"slug": "tillaberi"
+},
+{
+"name": "Zinder",
+"slug": "zinder"
+}
+],
+"NG": [
+{
+"name": "Abia",
+"slug": "abia"
+},
+{
+"name": "Abuja Federal Capital Territory",
+"slug": "abuja-federal-capital-territory"
+},
+{
+"name": "Adamawa",
+"slug": "adamawa"
+},
+{
+"name": "Akwa Ibom",
+"slug": "akwa-ibom"
+},
+{
+"name": "Anambra",
+"slug": "anambra"
+},
+{
+"name": "Bauchi",
+"slug": "bauchi"
+},
+{
+"name": "Bayelsa",
+"slug": "bayelsa"
+},
+{
+"name": "Benue",
+"slug": "benue"
+},
+{
+"name": "Borno",
+"slug": "borno"
+},
+{
+"name": "Cross River",
+"slug": "cross-river"
+},
+{
+"name": "Delta",
+"slug": "delta"
+},
+{
+"name": "Ebonyi",
+"slug": "ebonyi"
+},
+{
+"name": "Edo",
+"slug": "edo"
+},
+{
+"name": "Ekiti",
+"slug": "ekiti"
+},
+{
+"name": "Enugu",
+"slug": "enugu"
+},
+{
+"name": "Gombe",
+"slug": "gombe"
+},
+{
+"name": "Imo",
+"slug": "imo"
+},
+{
+"name": "Jigawa",
+"slug": "jigawa"
+},
+{
+"name": "Kaduna",
+"slug": "kaduna"
+},
+{
+"name": "Kano",
+"slug": "kano"
+},
+{
+"name": "Katsina",
+"slug": "katsina"
+},
+{
+"name": "Kebbi",
+"slug": "kebbi"
+},
+{
+"name": "Kogi",
+"slug": "kogi"
+},
+{
+"name": "Kwara",
+"slug": "kwara"
+},
+{
+"name": "Lagos",
+"slug": "lagos"
+},
+{
+"name": "Nasarawa",
+"slug": "nasarawa"
+},
+{
+"name": "Niger",
+"slug": "niger"
+},
+{
+"name": "Ogun",
+"slug": "ogun"
+},
+{
+"name": "Ondo",
+"slug": "ondo"
+},
+{
+"name": "Osun",
+"slug": "osun"
+},
+{
+"name": "Oyo",
+"slug": "oyo"
+},
+{
+"name": "Plateau",
+"slug": "plateau"
+},
+{
+"name": "Rivers",
+"slug": "rivers"
+},
+{
+"name": "Sokoto",
+"slug": "sokoto"
+},
+{
+"name": "Taraba",
+"slug": "taraba"
+},
+{
+"name": "Yobe",
+"slug": "yobe"
+},
+{
+"name": "Zamfara",
+"slug": "zamfara"
+}
+],
+"NI": [
+{
+"name": "Boaco",
+"slug": "boaco"
+},
+{
+"name": "Carazo",
+"slug": "carazo"
+},
+{
+"name": "Chinandega",
+"slug": "chinandega"
+},
+{
+"name": "Chontales",
+"slug": "chontales"
+},
+{
+"name": "Costa Caribe Norte",
+"slug": "costa-caribe-norte"
+},
+{
+"name": "Costa Caribe Sur",
+"slug": "costa-caribe-sur"
+},
+{
+"name": "Estelí",
+"slug": "esteli"
+},
+{
+"name": "Granada",
+"slug": "granada"
+},
+{
+"name": "Jinotega",
+"slug": "jinotega"
+},
+{
+"name": "León",
+"slug": "leon"
+},
+{
+"name": "Madriz",
+"slug": "madriz"
+},
+{
+"name": "Managua",
+"slug": "managua"
+},
+{
+"name": "Masaya",
+"slug": "masaya"
+},
+{
+"name": "Matagalpa",
+"slug": "matagalpa"
+},
+{
+"name": "Nueva Segovia",
+"slug": "nueva-segovia"
+},
+{
+"name": "Rivas",
+"slug": "rivas"
+},
+{
+"name": "Río San Juan",
+"slug": "rio-san-juan"
+}
+],
+"NL": [
+{
+"name": "Bonaire",
+"slug": "bonaire"
+},
+{
+"name": "Drenthe",
+"slug": "drenthe"
+},
+{
+"name": "Flevoland",
+"slug": "flevoland"
+},
+{
+"name": "Fryslân",
+"slug": "fryslan"
+},
+{
+"name": "Gelderland",
+"slug": "gelderland"
+},
+{
+"name": "Groningen",
+"slug": "groningen"
+},
+{
+"name": "Limburg",
+"slug": "limburg"
+},
+{
+"name": "Noord-Brabant",
+"slug": "noord-brabant"
+},
+{
+"name": "Noord-Holland",
+"slug": "noord-holland"
+},
+{
+"name": "Overijssel",
+"slug": "overijssel"
+},
+{
+"name": "Saba",
+"slug": "saba"
+},
+{
+"name": "Sint Eustatius",
+"slug": "sint-eustatius"
+},
+{
+"name": "Utrecht",
+"slug": "utrecht"
+},
+{
+"name": "Zeeland",
+"slug": "zeeland"
+},
+{
+"name": "Zuid-Holland",
+"slug": "zuid-holland"
+}
+],
+"NO": [
+{
+"name": "Agder",
+"slug": "agder"
+},
+{
+"name": "Innlandet",
+"slug": "innlandet"
+},
+{
+"name": "Jan Mayen (Arctic Region)",
+"slug": "jan-mayen-arctic-region"
+},
+{
+"name": "Møre og Romsdal",
+"slug": "more-og-romsdal"
+},
+{
+"name": "Nordland",
+"slug": "nordland"
+},
+{
+"name": "Oslo",
+"slug": "oslo"
+},
+{
+"name": "Rogaland",
+"slug": "rogaland"
+},
+{
+"name": "Romssa ja Finnmárkku",
+"slug": "romssa-ja-finnmarkku"
+},
+{
+"name": "Svalbard (Arctic Region)",
+"slug": "svalbard-arctic-region"
+},
+{
+"name": "Trööndelage",
+"slug": "troondelage"
+},
+{
+"name": "Vestfold og Telemark",
+"slug": "vestfold-og-telemark"
+},
+{
+"name": "Vestland",
+"slug": "vestland"
+},
+{
+"name": "Viken",
+"slug": "viken"
+}
+],
+"NP": [
+{
+"name": "Bagmati",
+"slug": "bagmati"
+},
+{
+"name": "Gandaki",
+"slug": "gandaki"
+},
+{
+"name": "Karnali",
+"slug": "karnali"
+},
+{
+"name": "Koshi",
+"slug": "koshi"
+},
+{
+"name": "Lumbini",
+"slug": "lumbini"
+},
+{
+"name": "Madhesh",
+"slug": "madhesh"
+},
+{
+"name": "Sudurpashchim",
+"slug": "sudurpashchim"
+}
+],
+"NR": [
+{
+"name": "Aiwo",
+"slug": "aiwo"
+},
+{
+"name": "Anabar",
+"slug": "anabar"
+},
+{
+"name": "Anetan",
+"slug": "anetan"
+},
+{
+"name": "Anibare",
+"slug": "anibare"
+},
+{
+"name": "Baitsi",
+"slug": "baitsi"
+},
+{
+"name": "Boe",
+"slug": "boe"
+},
+{
+"name": "Buada",
+"slug": "buada"
+},
+{
+"name": "Denigomodu",
+"slug": "denigomodu"
+},
+{
+"name": "Ewa",
+"slug": "ewa"
+},
+{
+"name": "Ijuw",
+"slug": "ijuw"
+},
+{
+"name": "Meneng",
+"slug": "meneng"
+},
+{
+"name": "Nibok",
+"slug": "nibok"
+},
+{
+"name": "Uaboe",
+"slug": "uaboe"
+},
+{
+"name": "Yaren",
+"slug": "yaren"
+}
+],
+"NZ": [
+{
+"name": "Auckland",
+"slug": "auckland"
+},
+{
+"name": "Bay of Plenty",
+"slug": "bay-of-plenty"
+},
+{
+"name": "Canterbury",
+"slug": "canterbury"
+},
+{
+"name": "Chatham Islands Territory",
+"slug": "chatham-islands-territory"
+},
+{
+"name": "Gisborne",
+"slug": "gisborne"
+},
+{
+"name": "Greater Wellington",
+"slug": "greater-wellington"
+},
+{
+"name": "Hawke's Bay",
+"slug": "hawke-s-bay"
+},
+{
+"name": "Manawatū-Whanganui",
+"slug": "manawatu-whanganui"
+},
+{
+"name": "Marlborough",
+"slug": "marlborough"
+},
+{
+"name": "Nelson",
+"slug": "nelson"
+},
+{
+"name": "Northland",
+"slug": "northland"
+},
+{
+"name": "Otago",
+"slug": "otago"
+},
+{
+"name": "Southland",
+"slug": "southland"
+},
+{
+"name": "Taranaki",
+"slug": "taranaki"
+},
+{
+"name": "Tasman",
+"slug": "tasman"
+},
+{
+"name": "Waikato",
+"slug": "waikato"
+},
+{
+"name": "West Coast",
+"slug": "west-coast"
+}
+],
+"OM": [
+{
+"name": "Ad Dākhilīyah",
+"slug": "ad-dakhiliyah"
+},
+{
+"name": "Al Buraymī",
+"slug": "al-buraymi"
+},
+{
+"name": "Al Wusţá",
+"slug": "al-wusta"
+},
+{
+"name": "Az̧ Z̧āhirah",
+"slug": "az-zahirah"
+},
+{
+"name": "Janūb al Bāţinah",
+"slug": "janub-al-batinah"
+},
+{
+"name": "Janūb ash Sharqīyah",
+"slug": "janub-ash-sharqiyah"
+},
+{
+"name": "Masqaţ",
+"slug": "masqat"
+},
+{
+"name": "Musandam",
+"slug": "musandam"
+},
+{
+"name": "Shamāl al Bāţinah",
+"slug": "shamal-al-batinah"
+},
+{
+"name": "Shamāl ash Sharqīyah",
+"slug": "shamal-ash-sharqiyah"
+},
+{
+"name": "Z̧ufār",
+"slug": "zufar"
+}
+],
+"PA": [
+{
+"name": "Bocas del Toro",
+"slug": "bocas-del-toro"
+},
+{
+"name": "Chiriquí",
+"slug": "chiriqui"
+},
+{
+"name": "Coclé",
+"slug": "cocle"
+},
+{
+"name": "Colón",
+"slug": "colon"
+},
+{
+"name": "Darién",
+"slug": "darien"
+},
+{
+"name": "Emberá",
+"slug": "embera"
+},
+{
+"name": "Guna Yala",
+"slug": "guna-yala"
+},
+{
+"name": "Herrera",
+"slug": "herrera"
+},
+{
+"name": "Los Santos",
+"slug": "los-santos"
+},
+{
+"name": "Naso Tjër Di",
+"slug": "naso-tjer-di"
+},
+{
+"name": "Ngäbe-Buglé",
+"slug": "ngabe-bugle"
+},
+{
+"name": "Panamá",
+"slug": "panama"
+},
+{
+"name": "Panamá Oeste",
+"slug": "panama-oeste"
+},
+{
+"name": "Veraguas",
+"slug": "veraguas"
+}
+],
+"PE": [
+{
+"name": "Amarumayu",
+"slug": "amarumayu"
+},
+{
+"name": "Ancash",
+"slug": "ancash"
+},
+{
+"name": "Apurimaq",
+"slug": "apurimaq"
+},
+{
+"name": "Arequipa",
+"slug": "arequipa"
+},
+{
+"name": "Ayacucho",
+"slug": "ayacucho"
+},
+{
+"name": "Cajamarca",
+"slug": "cajamarca"
+},
+{
+"name": "Cusco",
+"slug": "cusco"
+},
+{
+"name": "El Callao",
+"slug": "el-callao"
+},
+{
+"name": "Huancavelica",
+"slug": "huancavelica"
+},
+{
+"name": "Hunin",
+"slug": "hunin"
+},
+{
+"name": "Huánuco",
+"slug": "huanuco"
+},
+{
+"name": "Ica",
+"slug": "ica"
+},
+{
+"name": "La Libertad",
+"slug": "la-libertad"
+},
+{
+"name": "Lambayeque",
+"slug": "lambayeque"
+},
+{
+"name": "Lima",
+"slug": "lima"
+},
+{
+"name": "Lima hatun llaqta",
+"slug": "lima-hatun-llaqta"
+},
+{
+"name": "Loreto",
+"slug": "loreto"
+},
+{
+"name": "Madre de Dios",
+"slug": "madre-de-dios"
+},
+{
+"name": "Moquegua",
+"slug": "moquegua"
+},
+{
+"name": "Pasco",
+"slug": "pasco"
+},
+{
+"name": "Piura",
+"slug": "piura"
+},
+{
+"name": "Puno",
+"slug": "puno"
+},
+{
+"name": "San Martin",
+"slug": "san-martin"
+},
+{
+"name": "Tacna",
+"slug": "tacna"
+},
+{
+"name": "Tumbes",
+"slug": "tumbes"
+},
+{
+"name": "Ucayali",
+"slug": "ucayali"
+}
+],
+"PG": [
+{
+"name": "Bougainville",
+"slug": "bougainville"
+},
+{
+"name": "Central",
+"slug": "central"
+},
+{
+"name": "Chimbu",
+"slug": "chimbu"
+},
+{
+"name": "East New Britain",
+"slug": "east-new-britain"
+},
+{
+"name": "East Sepik",
+"slug": "east-sepik"
+},
+{
+"name": "Eastern Highlands",
+"slug": "eastern-highlands"
+},
+{
+"name": "Enga",
+"slug": "enga"
+},
+{
+"name": "Gulf",
+"slug": "gulf"
+},
+{
+"name": "Hela",
+"slug": "hela"
+},
+{
+"name": "Jiwaka",
+"slug": "jiwaka"
+},
+{
+"name": "Madang",
+"slug": "madang"
+},
+{
+"name": "Manus",
+"slug": "manus"
+},
+{
+"name": "Milne Bay",
+"slug": "milne-bay"
+},
+{
+"name": "Morobe",
+"slug": "morobe"
+},
+{
+"name": "National Capital District (Port Moresby)",
+"slug": "national-capital-district-port-moresby"
+},
+{
+"name": "New Ireland",
+"slug": "new-ireland"
+},
+{
+"name": "Northern",
+"slug": "northern"
+},
+{
+"name": "Southern Highlands",
+"slug": "southern-highlands"
+},
+{
+"name": "West New Britain",
+"slug": "west-new-britain"
+},
+{
+"name": "West Sepik",
+"slug": "west-sepik"
+},
+{
+"name": "Western",
+"slug": "western"
+},
+{
+"name": "Western Highlands",
+"slug": "western-highlands"
+}
+],
+"PH": [
+{
+"name": "Autonomous Region in Muslim Mindanao (ARMM)",
+"slug": "autonomous-region-in-muslim-mindanao-armm"
+},
+{
+"name": "Bicol (Region V)",
+"slug": "bicol-region-v"
+},
+{
+"name": "Cagayan Valley (Region II)",
+"slug": "cagayan-valley-region-ii"
+},
+{
+"name": "Calabarzon (Region IV-A)",
+"slug": "calabarzon-region-iv-a"
+},
+{
+"name": "Caraga (Region XIII)",
+"slug": "caraga-region-xiii"
+},
+{
+"name": "Central Luzon (Region III)",
+"slug": "central-luzon-region-iii"
+},
+{
+"name": "Central Visayas (Region VII)",
+"slug": "central-visayas-region-vii"
+},
+{
+"name": "Cordillera Administrative Region (CAR)",
+"slug": "cordillera-administrative-region-car"
+},
+{
+"name": "Davao (Region XI)",
+"slug": "davao-region-xi"
+},
+{
+"name": "Eastern Visayas (Region VIII)",
+"slug": "eastern-visayas-region-viii"
+},
+{
+"name": "Ilocos (Region I)",
+"slug": "ilocos-region-i"
+},
+{
+"name": "Mimaropa (Region IV-B)",
+"slug": "mimaropa-region-iv-b"
+},
+{
+"name": "National Capital Region",
+"slug": "national-capital-region"
+},
+{
+"name": "Northern Mindanao (Region X)",
+"slug": "northern-mindanao-region-x"
+},
+{
+"name": "Soccsksargen (Region XII)",
+"slug": "soccsksargen-region-xii"
+},
+{
+"name": "Western Visayas (Region VI)",
+"slug": "western-visayas-region-vi"
+},
+{
+"name": "Zamboanga Peninsula (Region IX)",
+"slug": "zamboanga-peninsula-region-ix"
+}
+],
+"PK": [
+{
+"name": "Azad Jammu and Kashmir",
+"slug": "azad-jammu-and-kashmir"
+},
+{
+"name": "Balochistan",
+"slug": "balochistan"
+},
+{
+"name": "Gilgit-Baltistan",
+"slug": "gilgit-baltistan"
+},
+{
+"name": "Islamabad",
+"slug": "islamabad"
+},
+{
+"name": "Khyber Pakhtunkhwa",
+"slug": "khyber-pakhtunkhwa"
+},
+{
+"name": "Punjab",
+"slug": "punjab"
+},
+{
+"name": "Sindh",
+"slug": "sindh"
+}
+],
+"PL": [
+{
+"name": "Dolnośląskie",
+"slug": "dolnoslaskie"
+},
+{
+"name": "Kujawsko-Pomorskie",
+"slug": "kujawsko-pomorskie"
+},
+{
+"name": "Lubelskie",
+"slug": "lubelskie"
+},
+{
+"name": "Lubuskie",
+"slug": "lubuskie"
+},
+{
+"name": "Mazowieckie",
+"slug": "mazowieckie"
+},
+{
+"name": "Małopolskie",
+"slug": "malopolskie"
+},
+{
+"name": "Opolskie",
+"slug": "opolskie"
+},
+{
+"name": "Podkarpackie",
+"slug": "podkarpackie"
+},
+{
+"name": "Podlaskie",
+"slug": "podlaskie"
+},
+{
+"name": "Pomorskie",
+"slug": "pomorskie"
+},
+{
+"name": "Warmińsko-Mazurskie",
+"slug": "warminsko-mazurskie"
+},
+{
+"name": "Wielkopolskie",
+"slug": "wielkopolskie"
+},
+{
+"name": "Zachodniopomorskie",
+"slug": "zachodniopomorskie"
+},
+{
+"name": "Łódzkie",
+"slug": "lodzkie"
+},
+{
+"name": "Śląskie",
+"slug": "slaskie"
+},
+{
+"name": "Świętokrzyskie",
+"slug": "swietokrzyskie"
+}
+],
+"PS": [
+{
+"name": "Bethlehem",
+"slug": "bethlehem"
+},
+{
+"name": "Deir El Balah",
+"slug": "deir-el-balah"
+},
+{
+"name": "Gaza",
+"slug": "gaza"
+},
+{
+"name": "Hebron",
+"slug": "hebron"
+},
+{
+"name": "Jenin",
+"slug": "jenin"
+},
+{
+"name": "Jericho and Al Aghwar",
+"slug": "jericho-and-al-aghwar"
+},
+{
+"name": "Jerusalem",
+"slug": "jerusalem"
+},
+{
+"name": "Khan Yunis",
+"slug": "khan-yunis"
+},
+{
+"name": "Nablus",
+"slug": "nablus"
+},
+{
+"name": "North Gaza",
+"slug": "north-gaza"
+},
+{
+"name": "Qalqilya",
+"slug": "qalqilya"
+},
+{
+"name": "Rafah",
+"slug": "rafah"
+},
+{
+"name": "Ramallah",
+"slug": "ramallah"
+},
+{
+"name": "Salfit",
+"slug": "salfit"
+},
+{
+"name": "Tubas",
+"slug": "tubas"
+},
+{
+"name": "Tulkarm",
+"slug": "tulkarm"
+}
+],
+"PT": [
+{
+"name": "Aveiro",
+"slug": "aveiro"
+},
+{
+"name": "Beja",
+"slug": "beja"
+},
+{
+"name": "Braga",
+"slug": "braga"
+},
+{
+"name": "Bragança",
+"slug": "braganca"
+},
+{
+"name": "Castelo Branco",
+"slug": "castelo-branco"
+},
+{
+"name": "Coimbra",
+"slug": "coimbra"
+},
+{
+"name": "Faro",
+"slug": "faro"
+},
+{
+"name": "Guarda",
+"slug": "guarda"
+},
+{
+"name": "Leiria",
+"slug": "leiria"
+},
+{
+"name": "Lisboa",
+"slug": "lisboa"
+},
+{
+"name": "Portalegre",
+"slug": "portalegre"
+},
+{
+"name": "Porto",
+"slug": "porto"
+},
+{
+"name": "Região Autónoma da Madeira",
+"slug": "regiao-autonoma-da-madeira"
+},
+{
+"name": "Região Autónoma dos Açores",
+"slug": "regiao-autonoma-dos-acores"
+},
+{
+"name": "Santarém",
+"slug": "santarem"
+},
+{
+"name": "Setúbal",
+"slug": "setubal"
+},
+{
+"name": "Viana do Castelo",
+"slug": "viana-do-castelo"
+},
+{
+"name": "Vila Real",
+"slug": "vila-real"
+},
+{
+"name": "Viseu",
+"slug": "viseu"
+},
+{
+"name": "Évora",
+"slug": "evora"
+}
+],
+"PW": [
+{
+"name": "Aimeliik",
+"slug": "aimeliik"
+},
+{
+"name": "Airai",
+"slug": "airai"
+},
+{
+"name": "Angaur",
+"slug": "angaur"
+},
+{
+"name": "Hatohobei",
+"slug": "hatohobei"
+},
+{
+"name": "Kayangel",
+"slug": "kayangel"
+},
+{
+"name": "Koror",
+"slug": "koror"
+},
+{
+"name": "Melekeok",
+"slug": "melekeok"
+},
+{
+"name": "Ngaraard",
+"slug": "ngaraard"
+},
+{
+"name": "Ngarchelong",
+"slug": "ngarchelong"
+},
+{
+"name": "Ngardmau",
+"slug": "ngardmau"
+},
+{
+"name": "Ngatpang",
+"slug": "ngatpang"
+},
+{
+"name": "Ngchesar",
+"slug": "ngchesar"
+},
+{
+"name": "Ngeremlengui",
+"slug": "ngeremlengui"
+},
+{
+"name": "Ngiwal",
+"slug": "ngiwal"
+},
+{
+"name": "Peleliu",
+"slug": "peleliu"
+},
+{
+"name": "Sonsorol",
+"slug": "sonsorol"
+}
+],
+"PY": [
+{
+"name": "Alto Paraguay",
+"slug": "alto-paraguay"
+},
+{
+"name": "Alto Paraná",
+"slug": "alto-parana"
+},
+{
+"name": "Amambay",
+"slug": "amambay"
+},
+{
+"name": "Asunción",
+"slug": "asuncion"
+},
+{
+"name": "Boquerón",
+"slug": "boqueron"
+},
+{
+"name": "Caaguazú",
+"slug": "caaguazu"
+},
+{
+"name": "Caazapá",
+"slug": "caazapa"
+},
+{
+"name": "Canindeyú",
+"slug": "canindeyu"
+},
+{
+"name": "Central",
+"slug": "central"
+},
+{
+"name": "Concepción",
+"slug": "concepcion"
+},
+{
+"name": "Cordillera",
+"slug": "cordillera"
+},
+{
+"name": "Guairá",
+"slug": "guaira"
+},
+{
+"name": "Itapúa",
+"slug": "itapua"
+},
+{
+"name": "Misiones",
+"slug": "misiones"
+},
+{
+"name": "Paraguarí",
+"slug": "paraguari"
+},
+{
+"name": "Presidente Hayes",
+"slug": "presidente-hayes"
+},
+{
+"name": "San Pedro",
+"slug": "san-pedro"
+},
+{
+"name": "Ñeembucú",
+"slug": "neembucu"
+}
+],
+"QA": [
+{
+"name": "Ad Dawḩah",
+"slug": "ad-dawhah"
+},
+{
+"name": "Al Khawr wa adh Dhakhīrah",
+"slug": "al-khawr-wa-adh-dhakhirah"
+},
+{
+"name": "Al Wakrah",
+"slug": "al-wakrah"
+},
+{
+"name": "Ar Rayyān",
+"slug": "ar-rayyan"
+},
+{
+"name": "Ash Shamāl",
+"slug": "ash-shamal"
+},
+{
+"name": "Ash Shīḩānīyah",
+"slug": "ash-shihaniyah"
+},
+{
+"name": "Az̧ Z̧a‘āyin",
+"slug": "az-zaayin"
+},
+{
+"name": "Umm Şalāl",
+"slug": "umm-salal"
+}
+],
+"RO": [
+{
+"name": "Alba",
+"slug": "alba"
+},
+{
+"name": "Arad",
+"slug": "arad"
+},
+{
+"name": "Argeș",
+"slug": "arges"
+},
+{
+"name": "Bacău",
+"slug": "bacau"
+},
+{
+"name": "Bihor",
+"slug": "bihor"
+},
+{
+"name": "Bistrița-Năsăud",
+"slug": "bistrita-nasaud"
+},
+{
+"name": "Botoșani",
+"slug": "botosani"
+},
+{
+"name": "Brașov",
+"slug": "brasov"
+},
+{
+"name": "Brăila",
+"slug": "braila"
+},
+{
+"name": "București",
+"slug": "bucuresti"
+},
+{
+"name": "Buzău",
+"slug": "buzau"
+},
+{
+"name": "Caraș-Severin",
+"slug": "caras-severin"
+},
+{
+"name": "Cluj",
+"slug": "cluj"
+},
+{
+"name": "Constanța",
+"slug": "constanta"
+},
+{
+"name": "Covasna",
+"slug": "covasna"
+},
+{
+"name": "Călărași",
+"slug": "calarasi"
+},
+{
+"name": "Dolj",
+"slug": "dolj"
+},
+{
+"name": "Dâmbovița",
+"slug": "dambovita"
+},
+{
+"name": "Galați",
+"slug": "galati"
+},
+{
+"name": "Giurgiu",
+"slug": "giurgiu"
+},
+{
+"name": "Gorj",
+"slug": "gorj"
+},
+{
+"name": "Harghita",
+"slug": "harghita"
+},
+{
+"name": "Hunedoara",
+"slug": "hunedoara"
+},
+{
+"name": "Ialomița",
+"slug": "ialomita"
+},
+{
+"name": "Iași",
+"slug": "iasi"
+},
+{
+"name": "Ilfov",
+"slug": "ilfov"
+},
+{
+"name": "Maramureș",
+"slug": "maramures"
+},
+{
+"name": "Mehedinți",
+"slug": "mehedinti"
+},
+{
+"name": "Mureș",
+"slug": "mures"
+},
+{
+"name": "Neamț",
+"slug": "neamt"
+},
+{
+"name": "Olt",
+"slug": "olt"
+},
+{
+"name": "Prahova",
+"slug": "prahova"
+},
+{
+"name": "Satu Mare",
+"slug": "satu-mare"
+},
+{
+"name": "Sibiu",
+"slug": "sibiu"
+},
+{
+"name": "Suceava",
+"slug": "suceava"
+},
+{
+"name": "Sălaj",
+"slug": "salaj"
+},
+{
+"name": "Teleorman",
+"slug": "teleorman"
+},
+{
+"name": "Timiș",
+"slug": "timis"
+},
+{
+"name": "Tulcea",
+"slug": "tulcea"
+},
+{
+"name": "Vaslui",
+"slug": "vaslui"
+},
+{
+"name": "Vrancea",
+"slug": "vrancea"
+},
+{
+"name": "Vâlcea",
+"slug": "valcea"
+}
+],
+"RS": [
+{
+"name": "Beograd",
+"slug": "beograd"
+},
+{
+"name": "Borski okrug",
+"slug": "borski-okrug"
+},
+{
+"name": "Braničevski okrug",
+"slug": "branicevski-okrug"
+},
+{
+"name": "Jablanički okrug",
+"slug": "jablanicki-okrug"
+},
+{
+"name": "Kolubarski okrug",
+"slug": "kolubarski-okrug"
+},
+{
+"name": "Kosovo-Metohija",
+"slug": "kosovo-metohija"
+},
+{
+"name": "Mačvanski okrug",
+"slug": "macvanski-okrug"
+},
+{
+"name": "Moravički okrug",
+"slug": "moravicki-okrug"
+},
+{
+"name": "Nišavski okrug",
+"slug": "nisavski-okrug"
+},
+{
+"name": "Pirotski okrug",
+"slug": "pirotski-okrug"
+},
+{
+"name": "Podunavski okrug",
+"slug": "podunavski-okrug"
+},
+{
+"name": "Pomoravski okrug",
+"slug": "pomoravski-okrug"
+},
+{
+"name": "Pčinjski okrug",
+"slug": "pcinjski-okrug"
+},
+{
+"name": "Rasinski okrug",
+"slug": "rasinski-okrug"
+},
+{
+"name": "Raški okrug",
+"slug": "raski-okrug"
+},
+{
+"name": "Toplički okrug",
+"slug": "toplicki-okrug"
+},
+{
+"name": "Vojvodina",
+"slug": "vojvodina"
+},
+{
+"name": "Zaječarski okrug",
+"slug": "zajecarski-okrug"
+},
+{
+"name": "Zlatiborski okrug",
+"slug": "zlatiborski-okrug"
+},
+{
+"name": "Šumadijski okrug",
+"slug": "sumadijski-okrug"
+}
+],
+"RU": [
+{
+"name": "Adygeja, Respublika",
+"slug": "adygeja-respublika"
+},
+{
+"name": "Altaj, Respublika",
+"slug": "altaj-respublika"
+},
+{
+"name": "Altajskij kraj",
+"slug": "altajskij-kraj"
+},
+{
+"name": "Amurskaja oblast'",
+"slug": "amurskaja-oblast"
+},
+{
+"name": "Arhangel'skaja oblast'",
+"slug": "arhangel-skaja-oblast"
+},
+{
+"name": "Astrahanskaja oblast'",
+"slug": "astrahanskaja-oblast"
+},
+{
+"name": "Bashkortostan, Respublika",
+"slug": "bashkortostan-respublika"
+},
+{
+"name": "Belgorodskaja oblast'",
+"slug": "belgorodskaja-oblast"
+},
+{
+"name": "Brjanskaja oblast'",
+"slug": "brjanskaja-oblast"
+},
+{
+"name": "Burjatija, Respublika",
+"slug": "burjatija-respublika"
+},
+{
+"name": "Chechenskaya Respublika",
+"slug": "chechenskaya-respublika"
+},
+{
+"name": "Chelyabinskaya oblast'",
+"slug": "chelyabinskaya-oblast"
+},
+{
+"name": "Chukotskiy avtonomnyy okrug",
+"slug": "chukotskiy-avtonomnyy-okrug"
+},
+{
+"name": "Chuvashskaya Respublika",
+"slug": "chuvashskaya-respublika"
+},
+{
+"name": "Dagestan, Respublika",
+"slug": "dagestan-respublika"
+},
+{
+"name": "Evrejskaja avtonomnaja oblast'",
+"slug": "evrejskaja-avtonomnaja-oblast"
+},
+{
+"name": "Habarovskij kraj",
+"slug": "habarovskij-kraj"
+},
+{
+"name": "Hakasija, Respublika",
+"slug": "hakasija-respublika"
+},
+{
+"name": "Hanty-Mansijskij avtonomnyj okrug",
+"slug": "hanty-mansijskij-avtonomnyj-okrug"
+},
+{
+"name": "Ingushetiya, Respublika",
+"slug": "ingushetiya-respublika"
+},
+{
+"name": "Irkutskaja oblast'",
+"slug": "irkutskaja-oblast"
+},
+{
+"name": "Ivanovskaja oblast'",
+"slug": "ivanovskaja-oblast"
+},
+{
+"name": "Jamalo-Neneckij avtonomnyj okrug",
+"slug": "jamalo-neneckij-avtonomnyj-okrug"
+},
+{
+"name": "Jaroslavskaja oblast'",
+"slug": "jaroslavskaja-oblast"
+},
+{
+"name": "Kabardino-Balkarskaja Respublika",
+"slug": "kabardino-balkarskaja-respublika"
+},
+{
+"name": "Kaliningradskaja oblast'",
+"slug": "kaliningradskaja-oblast"
+},
+{
+"name": "Kalmykija, Respublika",
+"slug": "kalmykija-respublika"
+},
+{
+"name": "Kaluzhskaya oblast'",
+"slug": "kaluzhskaya-oblast"
+},
+{
+"name": "Kamchatskiy kray",
+"slug": "kamchatskiy-kray"
+},
+{
+"name": "Karachayevo-Cherkesskaya Respublika",
+"slug": "karachayevo-cherkesskaya-respublika"
+},
+{
+"name": "Karelija, Respublika",
+"slug": "karelija-respublika"
+},
+{
+"name": "Kemerovskaja oblast'",
+"slug": "kemerovskaja-oblast"
+},
+{
+"name": "Kirovskaja oblast'",
+"slug": "kirovskaja-oblast"
+},
+{
+"name": "Komi, Respublika",
+"slug": "komi-respublika"
+},
+{
+"name": "Kostromskaja oblast'",
+"slug": "kostromskaja-oblast"
+},
+{
+"name": "Krasnodarskij kraj",
+"slug": "krasnodarskij-kraj"
+},
+{
+"name": "Krasnojarskij kraj",
+"slug": "krasnojarskij-kraj"
+},
+{
+"name": "Kurganskaja oblast'",
+"slug": "kurganskaja-oblast"
+},
+{
+"name": "Kurskaja oblast'",
+"slug": "kurskaja-oblast"
+},
+{
+"name": "Leningradskaja oblast'",
+"slug": "leningradskaja-oblast"
+},
+{
+"name": "Lipeckaja oblast'",
+"slug": "lipeckaja-oblast"
+},
+{
+"name": "Magadanskaja oblast'",
+"slug": "magadanskaja-oblast"
+},
+{
+"name": "Marij Èl, Respublika",
+"slug": "marij-el-respublika"
+},
+{
+"name": "Mordovija, Respublika",
+"slug": "mordovija-respublika"
+},
+{
+"name": "Moskovskaja oblast'",
+"slug": "moskovskaja-oblast"
+},
+{
+"name": "Moskva",
+"slug": "moskva"
+},
+{
+"name": "Murmanskaja oblast'",
+"slug": "murmanskaja-oblast"
+},
+{
+"name": "Neneckij avtonomnyj okrug",
+"slug": "neneckij-avtonomnyj-okrug"
+},
+{
+"name": "Nizhegorodskaya oblast'",
+"slug": "nizhegorodskaya-oblast"
+},
+{
+"name": "Novgorodskaja oblast'",
+"slug": "novgorodskaja-oblast"
+},
+{
+"name": "Novosibirskaja oblast'",
+"slug": "novosibirskaja-oblast"
+},
+{
+"name": "Omskaja oblast'",
+"slug": "omskaja-oblast"
+},
+{
+"name": "Orenburgskaja oblast'",
+"slug": "orenburgskaja-oblast"
+},
+{
+"name": "Orlovskaja oblast'",
+"slug": "orlovskaja-oblast"
+},
+{
+"name": "Penzenskaja oblast'",
+"slug": "penzenskaja-oblast"
+},
+{
+"name": "Permskij kraj",
+"slug": "permskij-kraj"
+},
+{
+"name": "Primorskij kraj",
+"slug": "primorskij-kraj"
+},
+{
+"name": "Pskovskaja oblast'",
+"slug": "pskovskaja-oblast"
+},
+{
+"name": "Rjazanskaja oblast'",
+"slug": "rjazanskaja-oblast"
+},
+{
+"name": "Rostovskaja oblast'",
+"slug": "rostovskaja-oblast"
+},
+{
+"name": "Saha, Respublika",
+"slug": "saha-respublika"
+},
+{
+"name": "Sahalinskaja oblast'",
+"slug": "sahalinskaja-oblast"
+},
+{
+"name": "Samarskaja oblast'",
+"slug": "samarskaja-oblast"
+},
+{
+"name": "Sankt-Peterburg",
+"slug": "sankt-peterburg"
+},
+{
+"name": "Saratovskaja oblast'",
+"slug": "saratovskaja-oblast"
+},
+{
+"name": "Severnaja Osetija, Respublika",
+"slug": "severnaja-osetija-respublika"
+},
+{
+"name": "Smolenskaja oblast'",
+"slug": "smolenskaja-oblast"
+},
+{
+"name": "Stavropol'skij kraj",
+"slug": "stavropol-skij-kraj"
+},
+{
+"name": "Sverdlovskaja oblast'",
+"slug": "sverdlovskaja-oblast"
+},
+{
+"name": "Tambovskaja oblast'",
+"slug": "tambovskaja-oblast"
+},
+{
+"name": "Tatarstan, Respublika",
+"slug": "tatarstan-respublika"
+},
+{
+"name": "Tjumenskaja oblast'",
+"slug": "tjumenskaja-oblast"
+},
+{
+"name": "Tomskaja oblast'",
+"slug": "tomskaja-oblast"
+},
+{
+"name": "Tul'skaja oblast'",
+"slug": "tul-skaja-oblast"
+},
+{
+"name": "Tverskaja oblast'",
+"slug": "tverskaja-oblast"
+},
+{
+"name": "Tyva, Respublika",
+"slug": "tyva-respublika"
+},
+{
+"name": "Udmurtskaja Respublika",
+"slug": "udmurtskaja-respublika"
+},
+{
+"name": "Ul'janovskaja oblast'",
+"slug": "ul-janovskaja-oblast"
+},
+{
+"name": "Vladimirskaja oblast'",
+"slug": "vladimirskaja-oblast"
+},
+{
+"name": "Volgogradskaja oblast'",
+"slug": "volgogradskaja-oblast"
+},
+{
+"name": "Vologodskaja oblast'",
+"slug": "vologodskaja-oblast"
+},
+{
+"name": "Voronezhskaya oblast'",
+"slug": "voronezhskaya-oblast"
+},
+{
+"name": "Zabajkal'skij kraj",
+"slug": "zabajkal-skij-kraj"
+}
+],
+"RW": [
+{
+"name": "City of Kigali",
+"slug": "city-of-kigali"
+},
+{
+"name": "Eastern",
+"slug": "eastern"
+},
+{
+"name": "Northern",
+"slug": "northern"
+},
+{
+"name": "Southern",
+"slug": "southern"
+},
+{
+"name": "Western",
+"slug": "western"
+}
+],
+"SA": [
+{
+"name": "'Asīr",
+"slug": "asir"
+},
+{
+"name": "Al Bāḩah",
+"slug": "al-bahah"
+},
+{
+"name": "Al Jawf",
+"slug": "al-jawf"
+},
+{
+"name": "Al Madīnah al Munawwarah",
+"slug": "al-madinah-al-munawwarah"
+},
+{
+"name": "Al Qaşīm",
+"slug": "al-qasim"
+},
+{
+"name": "Al Ḩudūd ash Shamālīyah",
+"slug": "al-hudud-ash-shamaliyah"
+},
+{
+"name": "Ar Riyāḑ",
+"slug": "ar-riyad"
+},
+{
+"name": "Ash Sharqīyah",
+"slug": "ash-sharqiyah"
+},
+{
+"name": "Jāzān",
+"slug": "jazan"
+},
+{
+"name": "Makkah al Mukarramah",
+"slug": "makkah-al-mukarramah"
+},
+{
+"name": "Najrān",
+"slug": "najran"
+},
+{
+"name": "Tabūk",
+"slug": "tabuk"
+},
+{
+"name": "Ḩā'il",
+"slug": "ha-il"
+}
+],
+"SB": [
+{
+"name": "Capital Territory (Honiara)",
+"slug": "capital-territory-honiara"
+},
+{
+"name": "Central",
+"slug": "central"
+},
+{
+"name": "Choiseul",
+"slug": "choiseul"
+},
+{
+"name": "Guadalcanal",
+"slug": "guadalcanal"
+},
+{
+"name": "Isabel",
+"slug": "isabel"
+},
+{
+"name": "Makira-Ulawa",
+"slug": "makira-ulawa"
+},
+{
+"name": "Malaita",
+"slug": "malaita"
+},
+{
+"name": "Rennell and Bellona",
+"slug": "rennell-and-bellona"
+},
+{
+"name": "Temotu",
+"slug": "temotu"
+},
+{
+"name": "Western",
+"slug": "western"
+}
+],
+"SC": [
+{
+"name": "Anse aux Pins",
+"slug": "anse-aux-pins"
+},
+{
+"name": "Anse Boileau",
+"slug": "anse-boileau"
+},
+{
+"name": "Anse Etoile",
+"slug": "anse-etoile"
+},
+{
+"name": "Anse Royale",
+"slug": "anse-royale"
+},
+{
+"name": "Au Cap",
+"slug": "au-cap"
+},
+{
+"name": "Baie Lazare",
+"slug": "baie-lazare"
+},
+{
+"name": "Baie Sainte Anne",
+"slug": "baie-sainte-anne"
+},
+{
+"name": "Beau Vallon",
+"slug": "beau-vallon"
+},
+{
+"name": "Bel Air",
+"slug": "bel-air"
+},
+{
+"name": "Bel Ombre",
+"slug": "bel-ombre"
+},
+{
+"name": "Cascade",
+"slug": "cascade"
+},
+{
+"name": "English River",
+"slug": "english-river"
+},
+{
+"name": "Glacis",
+"slug": "glacis"
+},
+{
+"name": "Grand Anse Mahe",
+"slug": "grand-anse-mahe"
+},
+{
+"name": "Grand Anse Praslin",
+"slug": "grand-anse-praslin"
+},
+{
+"name": "Ile Perseverance I",
+"slug": "ile-perseverance-i"
+},
+{
+"name": "Ile Perseverance II",
+"slug": "ile-perseverance-ii"
+},
+{
+"name": "La Digue",
+"slug": "la-digue"
+},
+{
+"name": "Les Mamelles",
+"slug": "les-mamelles"
+},
+{
+"name": "Mont Buxton",
+"slug": "mont-buxton"
+},
+{
+"name": "Mont Fleuri",
+"slug": "mont-fleuri"
+},
+{
+"name": "Plaisance",
+"slug": "plaisance"
+},
+{
+"name": "Pointe Larue",
+"slug": "pointe-larue"
+},
+{
+"name": "Port Glaud",
+"slug": "port-glaud"
+},
+{
+"name": "Roche Caiman",
+"slug": "roche-caiman"
+},
+{
+"name": "Saint Louis",
+"slug": "saint-louis"
+},
+{
+"name": "Takamaka",
+"slug": "takamaka"
+}
+],
+"SD": [
+{
+"name": "Blue Nile",
+"slug": "blue-nile"
+},
+{
+"name": "Central Darfur",
+"slug": "central-darfur"
+},
+{
+"name": "East Darfur",
+"slug": "east-darfur"
+},
+{
+"name": "Gedaref",
+"slug": "gedaref"
+},
+{
+"name": "Gezira",
+"slug": "gezira"
+},
+{
+"name": "Kassala",
+"slug": "kassala"
+},
+{
+"name": "Khartoum",
+"slug": "khartoum"
+},
+{
+"name": "North Darfur",
+"slug": "north-darfur"
+},
+{
+"name": "North Kordofan",
+"slug": "north-kordofan"
+},
+{
+"name": "Northern",
+"slug": "northern"
+},
+{
+"name": "Red Sea",
+"slug": "red-sea"
+},
+{
+"name": "River Nile",
+"slug": "river-nile"
+},
+{
+"name": "Sennar",
+"slug": "sennar"
+},
+{
+"name": "South Darfur",
+"slug": "south-darfur"
+},
+{
+"name": "South Kordofan",
+"slug": "south-kordofan"
+},
+{
+"name": "West Darfur",
+"slug": "west-darfur"
+},
+{
+"name": "West Kordofan",
+"slug": "west-kordofan"
+},
+{
+"name": "White Nile",
+"slug": "white-nile"
+}
+],
+"SE": [
+{
+"name": "Blekinge län",
+"slug": "blekinge-lan"
+},
+{
+"name": "Dalarnas län",
+"slug": "dalarnas-lan"
+},
+{
+"name": "Gotlands län",
+"slug": "gotlands-lan"
+},
+{
+"name": "Gävleborgs län",
+"slug": "gavleborgs-lan"
+},
+{
+"name": "Hallands län",
+"slug": "hallands-lan"
+},
+{
+"name": "Jämtlands län",
+"slug": "jamtlands-lan"
+},
+{
+"name": "Jönköpings län",
+"slug": "jonkopings-lan"
+},
+{
+"name": "Kalmar län",
+"slug": "kalmar-lan"
+},
+{
+"name": "Kronobergs län",
+"slug": "kronobergs-lan"
+},
+{
+"name": "Norrbottens län",
+"slug": "norrbottens-lan"
+},
+{
+"name": "Skåne län",
+"slug": "skane-lan"
+},
+{
+"name": "Stockholms län",
+"slug": "stockholms-lan"
+},
+{
+"name": "Södermanlands län",
+"slug": "sodermanlands-lan"
+},
+{
+"name": "Uppsala län",
+"slug": "uppsala-lan"
+},
+{
+"name": "Värmlands län",
+"slug": "varmlands-lan"
+},
+{
+"name": "Västerbottens län",
+"slug": "vasterbottens-lan"
+},
+{
+"name": "Västernorrlands län",
+"slug": "vasternorrlands-lan"
+},
+{
+"name": "Västmanlands län",
+"slug": "vastmanlands-lan"
+},
+{
+"name": "Västra Götalands län",
+"slug": "vastra-gotalands-lan"
+},
+{
+"name": "Örebro län",
+"slug": "orebro-lan"
+},
+{
+"name": "Östergötlands län",
+"slug": "ostergotlands-lan"
+}
+],
+"SG": [
+{
+"name": "Central Singapore",
+"slug": "central-singapore"
+},
+{
+"name": "North East",
+"slug": "north-east"
+},
+{
+"name": "North West",
+"slug": "north-west"
+},
+{
+"name": "South East",
+"slug": "south-east"
+},
+{
+"name": "South West",
+"slug": "south-west"
+}
+],
+"SH": [
+{
+"name": "Ascension",
+"slug": "ascension"
+},
+{
+"name": "Saint Helena",
+"slug": "saint-helena"
+},
+{
+"name": "Tristan da Cunha",
+"slug": "tristan-da-cunha"
+}
+],
+"SI": [
+{
+"name": "Ajdovščina",
+"slug": "ajdovscina"
+},
+{
+"name": "Ankaran",
+"slug": "ankaran"
+},
+{
+"name": "Apače",
+"slug": "apace"
+},
+{
+"name": "Beltinci",
+"slug": "beltinci"
+},
+{
+"name": "Benedikt",
+"slug": "benedikt"
+},
+{
+"name": "Bistrica ob Sotli",
+"slug": "bistrica-ob-sotli"
+},
+{
+"name": "Bled",
+"slug": "bled"
+},
+{
+"name": "Bloke",
+"slug": "bloke"
+},
+{
+"name": "Bohinj",
+"slug": "bohinj"
+},
+{
+"name": "Borovnica",
+"slug": "borovnica"
+},
+{
+"name": "Bovec",
+"slug": "bovec"
+},
+{
+"name": "Braslovče",
+"slug": "braslovce"
+},
+{
+"name": "Brda",
+"slug": "brda"
+},
+{
+"name": "Brezovica",
+"slug": "brezovica"
+},
+{
+"name": "Brežice",
+"slug": "brezice"
+},
+{
+"name": "Cankova",
+"slug": "cankova"
+},
+{
+"name": "Celje",
+"slug": "celje"
+},
+{
+"name": "Cerklje na Gorenjskem",
+"slug": "cerklje-na-gorenjskem"
+},
+{
+"name": "Cerknica",
+"slug": "cerknica"
+},
+{
+"name": "Cerkno",
+"slug": "cerkno"
+},
+{
+"name": "Cerkvenjak",
+"slug": "cerkvenjak"
+},
+{
+"name": "Cirkulane",
+"slug": "cirkulane"
+},
+{
+"name": "Destrnik",
+"slug": "destrnik"
+},
+{
+"name": "Divača",
+"slug": "divaca"
+},
+{
+"name": "Dobje",
+"slug": "dobje"
+},
+{
+"name": "Dobrepolje",
+"slug": "dobrepolje"
+},
+{
+"name": "Dobrna",
+"slug": "dobrna"
+},
+{
+"name": "Dobrova-Polhov Gradec",
+"slug": "dobrova-polhov-gradec"
+},
+{
+"name": "Dobrovnik",
+"slug": "dobrovnik"
+},
+{
+"name": "Dol pri Ljubljani",
+"slug": "dol-pri-ljubljani"
+},
+{
+"name": "Dolenjske Toplice",
+"slug": "dolenjske-toplice"
+},
+{
+"name": "Domžale",
+"slug": "domzale"
+},
+{
+"name": "Dornava",
+"slug": "dornava"
+},
+{
+"name": "Dravograd",
+"slug": "dravograd"
+},
+{
+"name": "Duplek",
+"slug": "duplek"
+},
+{
+"name": "Gorenja vas-Poljane",
+"slug": "gorenja-vas-poljane"
+},
+{
+"name": "Gorišnica",
+"slug": "gorisnica"
+},
+{
+"name": "Gorje",
+"slug": "gorje"
+},
+{
+"name": "Gornja Radgona",
+"slug": "gornja-radgona"
+},
+{
+"name": "Gornji Grad",
+"slug": "gornji-grad"
+},
+{
+"name": "Gornji Petrovci",
+"slug": "gornji-petrovci"
+},
+{
+"name": "Grad",
+"slug": "grad"
+},
+{
+"name": "Grosuplje",
+"slug": "grosuplje"
+},
+{
+"name": "Hajdina",
+"slug": "hajdina"
+},
+{
+"name": "Hodoš",
+"slug": "hodos"
+},
+{
+"name": "Horjul",
+"slug": "horjul"
+},
+{
+"name": "Hoče-Slivnica",
+"slug": "hoce-slivnica"
+},
+{
+"name": "Hrastnik",
+"slug": "hrastnik"
+},
+{
+"name": "Hrpelje-Kozina",
+"slug": "hrpelje-kozina"
+},
+{
+"name": "Idrija",
+"slug": "idrija"
+},
+{
+"name": "Ig",
+"slug": "ig"
+},
+{
+"name": "Ilirska Bistrica",
+"slug": "ilirska-bistrica"
+},
+{
+"name": "Ivančna Gorica",
+"slug": "ivancna-gorica"
+},
+{
+"name": "Izola",
+"slug": "izola"
+},
+{
+"name": "Jesenice",
+"slug": "jesenice"
+},
+{
+"name": "Jezersko",
+"slug": "jezersko"
+},
+{
+"name": "Juršinci",
+"slug": "jursinci"
+},
+{
+"name": "Kamnik",
+"slug": "kamnik"
+},
+{
+"name": "Kanal ob Soči",
+"slug": "kanal-ob-soci"
+},
+{
+"name": "Kidričevo",
+"slug": "kidricevo"
+},
+{
+"name": "Kobarid",
+"slug": "kobarid"
+},
+{
+"name": "Kobilje",
+"slug": "kobilje"
+},
+{
+"name": "Komen",
+"slug": "komen"
+},
+{
+"name": "Komenda",
+"slug": "komenda"
+},
+{
+"name": "Koper",
+"slug": "koper"
+},
+{
+"name": "Kostanjevica na Krki",
+"slug": "kostanjevica-na-krki"
+},
+{
+"name": "Kostel",
+"slug": "kostel"
+},
+{
+"name": "Kozje",
+"slug": "kozje"
+},
+{
+"name": "Kočevje",
+"slug": "kocevje"
+},
+{
+"name": "Kranj",
+"slug": "kranj"
+},
+{
+"name": "Kranjska Gora",
+"slug": "kranjska-gora"
+},
+{
+"name": "Križevci",
+"slug": "krizevci"
+},
+{
+"name": "Krško",
+"slug": "krsko"
+},
+{
+"name": "Kungota",
+"slug": "kungota"
+},
+{
+"name": "Kuzma",
+"slug": "kuzma"
+},
+{
+"name": "Laško",
+"slug": "lasko"
+},
+{
+"name": "Lenart",
+"slug": "lenart"
+},
+{
+"name": "Lendava",
+"slug": "lendava"
+},
+{
+"name": "Litija",
+"slug": "litija"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana"
+},
+{
+"name": "Ljubno",
+"slug": "ljubno"
+},
+{
+"name": "Ljutomer",
+"slug": "ljutomer"
+},
+{
+"name": "Log-Dragomer",
+"slug": "log-dragomer"
+},
+{
+"name": "Logatec",
+"slug": "logatec"
+},
+{
+"name": "Lovrenc na Pohorju",
+"slug": "lovrenc-na-pohorju"
+},
+{
+"name": "Loška dolina",
+"slug": "loska-dolina"
+},
+{
+"name": "Loški Potok",
+"slug": "loski-potok"
+},
+{
+"name": "Lukovica",
+"slug": "lukovica"
+},
+{
+"name": "Luče",
+"slug": "luce"
+},
+{
+"name": "Majšperk",
+"slug": "majsperk"
+},
+{
+"name": "Makole",
+"slug": "makole"
+},
+{
+"name": "Maribor",
+"slug": "maribor"
+},
+{
+"name": "Markovci",
+"slug": "markovci"
+},
+{
+"name": "Medvode",
+"slug": "medvode"
+},
+{
+"name": "Mengeš",
+"slug": "menges"
+},
+{
+"name": "Metlika",
+"slug": "metlika"
+},
+{
+"name": "Mežica",
+"slug": "mezica"
+},
+{
+"name": "Miklavž na Dravskem polju",
+"slug": "miklavz-na-dravskem-polju"
+},
+{
+"name": "Miren-Kostanjevica",
+"slug": "miren-kostanjevica"
+},
+{
+"name": "Mirna",
+"slug": "mirna"
+},
+{
+"name": "Mirna Peč",
+"slug": "mirna-pec"
+},
+{
+"name": "Mislinja",
+"slug": "mislinja"
+},
+{
+"name": "Mokronog-Trebelno",
+"slug": "mokronog-trebelno"
+},
+{
+"name": "Moravske Toplice",
+"slug": "moravske-toplice"
+},
+{
+"name": "Moravče",
+"slug": "moravce"
+},
+{
+"name": "Mozirje",
+"slug": "mozirje"
+},
+{
+"name": "Murska Sobota",
+"slug": "murska-sobota"
+},
+{
+"name": "Muta",
+"slug": "muta"
+},
+{
+"name": "Naklo",
+"slug": "naklo"
+},
+{
+"name": "Nazarje",
+"slug": "nazarje"
+},
+{
+"name": "Nova Gorica",
+"slug": "nova-gorica"
+},
+{
+"name": "Novo Mesto",
+"slug": "novo-mesto"
+},
+{
+"name": "Odranci",
+"slug": "odranci"
+},
+{
+"name": "Oplotnica",
+"slug": "oplotnica"
+},
+{
+"name": "Ormož",
+"slug": "ormoz"
+},
+{
+"name": "Osilnica",
+"slug": "osilnica"
+},
+{
+"name": "Pesnica",
+"slug": "pesnica"
+},
+{
+"name": "Piran",
+"slug": "piran"
+},
+{
+"name": "Pivka",
+"slug": "pivka"
+},
+{
+"name": "Podlehnik",
+"slug": "podlehnik"
+},
+{
+"name": "Podvelka",
+"slug": "podvelka"
+},
+{
+"name": "Podčetrtek",
+"slug": "podcetrtek"
+},
+{
+"name": "Poljčane",
+"slug": "poljcane"
+},
+{
+"name": "Polzela",
+"slug": "polzela"
+},
+{
+"name": "Postojna",
+"slug": "postojna"
+},
+{
+"name": "Prebold",
+"slug": "prebold"
+},
+{
+"name": "Preddvor",
+"slug": "preddvor"
+},
+{
+"name": "Prevalje",
+"slug": "prevalje"
+},
+{
+"name": "Ptuj",
+"slug": "ptuj"
+},
+{
+"name": "Puconci",
+"slug": "puconci"
+},
+{
+"name": "Radenci",
+"slug": "radenci"
+},
+{
+"name": "Radeče",
+"slug": "radece"
+},
+{
+"name": "Radlje ob Dravi",
+"slug": "radlje-ob-dravi"
+},
+{
+"name": "Radovljica",
+"slug": "radovljica"
+},
+{
+"name": "Ravne na Koroškem",
+"slug": "ravne-na-koroskem"
+},
+{
+"name": "Razkrižje",
+"slug": "razkrizje"
+},
+{
+"name": "Rače-Fram",
+"slug": "race-fram"
+},
+{
+"name": "Renče-Vogrsko",
+"slug": "rence-vogrsko"
+},
+{
+"name": "Rečica ob Savinji",
+"slug": "recica-ob-savinji"
+},
+{
+"name": "Ribnica",
+"slug": "ribnica"
+},
+{
+"name": "Ribnica na Pohorju",
+"slug": "ribnica-na-pohorju"
+},
+{
+"name": "Rogatec",
+"slug": "rogatec"
+},
+{
+"name": "Rogaška Slatina",
+"slug": "rogaska-slatina"
+},
+{
+"name": "Rogašovci",
+"slug": "rogasovci"
+},
+{
+"name": "Ruše",
+"slug": "ruse"
+},
+{
+"name": "Selnica ob Dravi",
+"slug": "selnica-ob-dravi"
+},
+{
+"name": "Semič",
+"slug": "semic"
+},
+{
+"name": "Sevnica",
+"slug": "sevnica"
+},
+{
+"name": "Sežana",
+"slug": "sezana"
+},
+{
+"name": "Slovenj Gradec",
+"slug": "slovenj-gradec"
+},
+{
+"name": "Slovenska Bistrica",
+"slug": "slovenska-bistrica"
+},
+{
+"name": "Slovenske Konjice",
+"slug": "slovenske-konjice"
+},
+{
+"name": "Sodražica",
+"slug": "sodrazica"
+},
+{
+"name": "Solčava",
+"slug": "solcava"
+},
+{
+"name": "Središče ob Dravi",
+"slug": "sredisce-ob-dravi"
+},
+{
+"name": "Starše",
+"slug": "starse"
+},
+{
+"name": "Straža",
+"slug": "straza"
+},
+{
+"name": "Sveta Ana",
+"slug": "sveta-ana"
+},
+{
+"name": "Sveta Trojica v Slovenskih goricah",
+"slug": "sveta-trojica-v-slovenskih-goricah"
+},
+{
+"name": "Sveti Andraž v Slovenskih goricah",
+"slug": "sveti-andraz-v-slovenskih-goricah"
+},
+{
+"name": "Sveti Jurij ob Ščavnici",
+"slug": "sveti-jurij-ob-scavnici"
+},
+{
+"name": "Sveti Jurij v Slovenskih goricah",
+"slug": "sveti-jurij-v-slovenskih-goricah"
+},
+{
+"name": "Sveti Tomaž",
+"slug": "sveti-tomaz"
+},
+{
+"name": "Tabor",
+"slug": "tabor"
+},
+{
+"name": "Tišina",
+"slug": "tisina"
+},
+{
+"name": "Tolmin",
+"slug": "tolmin"
+},
+{
+"name": "Trbovlje",
+"slug": "trbovlje"
+},
+{
+"name": "Trebnje",
+"slug": "trebnje"
+},
+{
+"name": "Trnovska Vas",
+"slug": "trnovska-vas"
+},
+{
+"name": "Trzin",
+"slug": "trzin"
+},
+{
+"name": "Tržič",
+"slug": "trzic"
+},
+{
+"name": "Turnišče",
+"slug": "turnisce"
+},
+{
+"name": "Velenje",
+"slug": "velenje"
+},
+{
+"name": "Velika Polana",
+"slug": "velika-polana"
+},
+{
+"name": "Velike Lašče",
+"slug": "velike-lasce"
+},
+{
+"name": "Veržej",
+"slug": "verzej"
+},
+{
+"name": "Videm",
+"slug": "videm"
+},
+{
+"name": "Vipava",
+"slug": "vipava"
+},
+{
+"name": "Vitanje",
+"slug": "vitanje"
+},
+{
+"name": "Vodice",
+"slug": "vodice"
+},
+{
+"name": "Vojnik",
+"slug": "vojnik"
+},
+{
+"name": "Vransko",
+"slug": "vransko"
+},
+{
+"name": "Vrhnika",
+"slug": "vrhnika"
+},
+{
+"name": "Vuzenica",
+"slug": "vuzenica"
+},
+{
+"name": "Zagorje ob Savi",
+"slug": "zagorje-ob-savi"
+},
+{
+"name": "Zavrč",
+"slug": "zavrc"
+},
+{
+"name": "Zreče",
+"slug": "zrece"
+},
+{
+"name": "Črenšovci",
+"slug": "crensovci"
+},
+{
+"name": "Črna na Koroškem",
+"slug": "crna-na-koroskem"
+},
+{
+"name": "Črnomelj",
+"slug": "crnomelj"
+},
+{
+"name": "Šalovci",
+"slug": "salovci"
+},
+{
+"name": "Šempeter-Vrtojba",
+"slug": "sempeter-vrtojba"
+},
+{
+"name": "Šentilj",
+"slug": "sentilj"
+},
+{
+"name": "Šentjernej",
+"slug": "sentjernej"
+},
+{
+"name": "Šentjur",
+"slug": "sentjur"
+},
+{
+"name": "Šentrupert",
+"slug": "sentrupert"
+},
+{
+"name": "Šenčur",
+"slug": "sencur"
+},
+{
+"name": "Škocjan",
+"slug": "skocjan"
+},
+{
+"name": "Škofja Loka",
+"slug": "skofja-loka"
+},
+{
+"name": "Škofljica",
+"slug": "skofljica"
+},
+{
+"name": "Šmarje pri Jelšah",
+"slug": "smarje-pri-jelsah"
+},
+{
+"name": "Šmarješke Toplice",
+"slug": "smarjeske-toplice"
+},
+{
+"name": "Šmartno ob Paki",
+"slug": "smartno-ob-paki"
+},
+{
+"name": "Šmartno pri Litiji",
+"slug": "smartno-pri-litiji"
+},
+{
+"name": "Šoštanj",
+"slug": "sostanj"
+},
+{
+"name": "Štore",
+"slug": "store"
+},
+{
+"name": "Žalec",
+"slug": "zalec"
+},
+{
+"name": "Železniki",
+"slug": "zelezniki"
+},
+{
+"name": "Žetale",
+"slug": "zetale"
+},
+{
+"name": "Žiri",
+"slug": "ziri"
+},
+{
+"name": "Žirovnica",
+"slug": "zirovnica"
+},
+{
+"name": "Žužemberk",
+"slug": "zuzemberk"
+}
+],
+"SK": [
+{
+"name": "Banskobystrický kraj",
+"slug": "banskobystricky-kraj"
+},
+{
+"name": "Bratislavský kraj",
+"slug": "bratislavsky-kraj"
+},
+{
+"name": "Košický kraj",
+"slug": "kosicky-kraj"
+},
+{
+"name": "Nitriansky kraj",
+"slug": "nitriansky-kraj"
+},
+{
+"name": "Prešovský kraj",
+"slug": "presovsky-kraj"
+},
+{
+"name": "Trenčiansky kraj",
+"slug": "trenciansky-kraj"
+},
+{
+"name": "Trnavský kraj",
+"slug": "trnavsky-kraj"
+},
+{
+"name": "Žilinský kraj",
+"slug": "zilinsky-kraj"
+}
+],
+"SL": [
+{
+"name": "Eastern",
+"slug": "eastern"
+},
+{
+"name": "North Western",
+"slug": "north-western"
+},
+{
+"name": "Northern",
+"slug": "northern"
+},
+{
+"name": "Southern",
+"slug": "southern"
+},
+{
+"name": "Western Area (Freetown)",
+"slug": "western-area-freetown"
+}
+],
+"SM": [
+{
+"name": "Acquaviva",
+"slug": "acquaviva"
+},
+{
+"name": "Borgo Maggiore",
+"slug": "borgo-maggiore"
+},
+{
+"name": "Chiesanuova",
+"slug": "chiesanuova"
+},
+{
+"name": "Città di San Marino",
+"slug": "citta-di-san-marino"
+},
+{
+"name": "Domagnano",
+"slug": "domagnano"
+},
+{
+"name": "Faetano",
+"slug": "faetano"
+},
+{
+"name": "Fiorentino",
+"slug": "fiorentino"
+},
+{
+"name": "Montegiardino",
+"slug": "montegiardino"
+},
+{
+"name": "Serravalle",
+"slug": "serravalle"
+}
+],
+"SN": [
+{
+"name": "Dakar",
+"slug": "dakar"
+},
+{
+"name": "Diourbel",
+"slug": "diourbel"
+},
+{
+"name": "Fatick",
+"slug": "fatick"
+},
+{
+"name": "Kaffrine",
+"slug": "kaffrine"
+},
+{
+"name": "Kaolack",
+"slug": "kaolack"
+},
+{
+"name": "Kolda",
+"slug": "kolda"
+},
+{
+"name": "Kédougou",
+"slug": "kedougou"
+},
+{
+"name": "Louga",
+"slug": "louga"
+},
+{
+"name": "Matam",
+"slug": "matam"
+},
+{
+"name": "Saint-Louis",
+"slug": "saint-louis"
+},
+{
+"name": "Sédhiou",
+"slug": "sedhiou"
+},
+{
+"name": "Tambacounda",
+"slug": "tambacounda"
+},
+{
+"name": "Thiès",
+"slug": "thies"
+},
+{
+"name": "Ziguinchor",
+"slug": "ziguinchor"
+}
+],
+"SO": [
+{
+"name": "Awdal",
+"slug": "awdal"
+},
+{
+"name": "Bakool",
+"slug": "bakool"
+},
+{
+"name": "Banaadir",
+"slug": "banaadir"
+},
+{
+"name": "Bari",
+"slug": "bari"
+},
+{
+"name": "Bay",
+"slug": "bay"
+},
+{
+"name": "Galguduud",
+"slug": "galguduud"
+},
+{
+"name": "Gedo",
+"slug": "gedo"
+},
+{
+"name": "Hiiraan",
+"slug": "hiiraan"
+},
+{
+"name": "Jubbada Dhexe",
+"slug": "jubbada-dhexe"
+},
+{
+"name": "Jubbada Hoose",
+"slug": "jubbada-hoose"
+},
+{
+"name": "Mudug",
+"slug": "mudug"
+},
+{
+"name": "Nugaal",
+"slug": "nugaal"
+},
+{
+"name": "Sanaag",
+"slug": "sanaag"
+},
+{
+"name": "Shabeellaha Dhexe",
+"slug": "shabeellaha-dhexe"
+},
+{
+"name": "Shabeellaha Hoose",
+"slug": "shabeellaha-hoose"
+},
+{
+"name": "Sool",
+"slug": "sool"
+},
+{
+"name": "Togdheer",
+"slug": "togdheer"
+},
+{
+"name": "Woqooyi Galbeed",
+"slug": "woqooyi-galbeed"
+}
+],
+"SR": [
+{
+"name": "Brokopondo",
+"slug": "brokopondo"
+},
+{
+"name": "Commewijne",
+"slug": "commewijne"
+},
+{
+"name": "Coronie",
+"slug": "coronie"
+},
+{
+"name": "Marowijne",
+"slug": "marowijne"
+},
+{
+"name": "Nickerie",
+"slug": "nickerie"
+},
+{
+"name": "Para",
+"slug": "para"
+},
+{
+"name": "Paramaribo",
+"slug": "paramaribo"
+},
+{
+"name": "Saramacca",
+"slug": "saramacca"
+},
+{
+"name": "Sipaliwini",
+"slug": "sipaliwini"
+},
+{
+"name": "Wanica",
+"slug": "wanica"
+}
+],
+"SS": [
+{
+"name": "Central Equatoria",
+"slug": "central-equatoria"
+},
+{
+"name": "Eastern Equatoria",
+"slug": "eastern-equatoria"
+},
+{
+"name": "Jonglei",
+"slug": "jonglei"
+},
+{
+"name": "Lakes",
+"slug": "lakes"
+},
+{
+"name": "Northern Bahr el Ghazal",
+"slug": "northern-bahr-el-ghazal"
+},
+{
+"name": "Unity",
+"slug": "unity"
+},
+{
+"name": "Upper Nile",
+"slug": "upper-nile"
+},
+{
+"name": "Warrap",
+"slug": "warrap"
+},
+{
+"name": "Western Bahr el Ghazal",
+"slug": "western-bahr-el-ghazal"
+},
+{
+"name": "Western Equatoria",
+"slug": "western-equatoria"
+}
+],
+"ST": [
+{
+"name": "Cantagalo",
+"slug": "cantagalo"
+},
+{
+"name": "Caué",
+"slug": "caue"
+},
+{
+"name": "Lembá",
+"slug": "lemba"
+},
+{
+"name": "Lobata",
+"slug": "lobata"
+},
+{
+"name": "Mé-Zóchi",
+"slug": "me-zochi"
+},
+{
+"name": "Príncipe",
+"slug": "principe"
+},
+{
+"name": "Água Grande",
+"slug": "agua-grande"
+}
+],
+"SV": [
+{
+"name": "Ahuachapán",
+"slug": "ahuachapan"
+},
+{
+"name": "Cabañas",
+"slug": "cabanas"
+},
+{
+"name": "Chalatenango",
+"slug": "chalatenango"
+},
+{
+"name": "Cuscatlán",
+"slug": "cuscatlan"
+},
+{
+"name": "La Libertad",
+"slug": "la-libertad"
+},
+{
+"name": "La Paz",
+"slug": "la-paz"
+},
+{
+"name": "La Unión",
+"slug": "la-union"
+},
+{
+"name": "Morazán",
+"slug": "morazan"
+},
+{
+"name": "San Miguel",
+"slug": "san-miguel"
+},
+{
+"name": "San Salvador",
+"slug": "san-salvador"
+},
+{
+"name": "San Vicente",
+"slug": "san-vicente"
+},
+{
+"name": "Santa Ana",
+"slug": "santa-ana"
+},
+{
+"name": "Sonsonate",
+"slug": "sonsonate"
+},
+{
+"name": "Usulután",
+"slug": "usulutan"
+}
+],
+"SY": [
+{
+"name": "Al Lādhiqīyah",
+"slug": "al-ladhiqiyah"
+},
+{
+"name": "Al Qunayţirah",
+"slug": "al-qunaytirah"
+},
+{
+"name": "Al Ḩasakah",
+"slug": "al-hasakah"
+},
+{
+"name": "Ar Raqqah",
+"slug": "ar-raqqah"
+},
+{
+"name": "As Suwaydā'",
+"slug": "as-suwayda"
+},
+{
+"name": "Dar'ā",
+"slug": "dar-a"
+},
+{
+"name": "Dayr az Zawr",
+"slug": "dayr-az-zawr"
+},
+{
+"name": "Dimashq",
+"slug": "dimashq"
+},
+{
+"name": "Idlib",
+"slug": "idlib"
+},
+{
+"name": "Rīf Dimashq",
+"slug": "rif-dimashq"
+},
+{
+"name": "Ţarţūs",
+"slug": "tartus"
+},
+{
+"name": "Ḩalab",
+"slug": "halab"
+},
+{
+"name": "Ḩamāh",
+"slug": "hamah"
+},
+{
+"name": "Ḩimş",
+"slug": "hims"
+}
+],
+"SZ": [
+{
+"name": "Hhohho",
+"slug": "hhohho"
+},
+{
+"name": "Lubombo",
+"slug": "lubombo"
+},
+{
+"name": "Manzini",
+"slug": "manzini"
+},
+{
+"name": "Shiselweni",
+"slug": "shiselweni"
+}
+],
+"TD": [
+{
+"name": "Bahr el Ghazal",
+"slug": "bahr-el-ghazal"
+},
+{
+"name": "Batha",
+"slug": "batha"
+},
+{
+"name": "Borkou",
+"slug": "borkou"
+},
+{
+"name": "Chari-Baguirmi",
+"slug": "chari-baguirmi"
+},
+{
+"name": "Ennedi-Est",
+"slug": "ennedi-est"
+},
+{
+"name": "Ennedi-Ouest",
+"slug": "ennedi-ouest"
+},
+{
+"name": "Guéra",
+"slug": "guera"
+},
+{
+"name": "Hadjer Lamis",
+"slug": "hadjer-lamis"
+},
+{
+"name": "Kanem",
+"slug": "kanem"
+},
+{
+"name": "Lac",
+"slug": "lac"
+},
+{
+"name": "Logone-Occidental",
+"slug": "logone-occidental"
+},
+{
+"name": "Logone-Oriental",
+"slug": "logone-oriental"
+},
+{
+"name": "Mandoul",
+"slug": "mandoul"
+},
+{
+"name": "Mayo-Kebbi-Est",
+"slug": "mayo-kebbi-est"
+},
+{
+"name": "Mayo-Kebbi-Ouest",
+"slug": "mayo-kebbi-ouest"
+},
+{
+"name": "Moyen-Chari",
+"slug": "moyen-chari"
+},
+{
+"name": "Ouaddaï",
+"slug": "ouaddai"
+},
+{
+"name": "Salamat",
+"slug": "salamat"
+},
+{
+"name": "Sila",
+"slug": "sila"
+},
+{
+"name": "Tandjilé",
+"slug": "tandjile"
+},
+{
+"name": "Tibesti",
+"slug": "tibesti"
+},
+{
+"name": "Ville de Ndjamena",
+"slug": "ville-de-ndjamena"
+},
+{
+"name": "Wadi Fira",
+"slug": "wadi-fira"
+}
+],
+"TG": [
+{
+"name": "Centrale",
+"slug": "centrale"
+},
+{
+"name": "Kara",
+"slug": "kara"
+},
+{
+"name": "Maritime (Région)",
+"slug": "maritime-region"
+},
+{
+"name": "Plateaux",
+"slug": "plateaux"
+},
+{
+"name": "Savanes",
+"slug": "savanes"
+}
+],
+"TH": [
+{
+"name": "Amnat Charoen",
+"slug": "amnat-charoen"
+},
+{
+"name": "Ang Thong",
+"slug": "ang-thong"
+},
+{
+"name": "Bueng Kan",
+"slug": "bueng-kan"
+},
+{
+"name": "Buri Ram",
+"slug": "buri-ram"
+},
+{
+"name": "Chachoengsao",
+"slug": "chachoengsao"
+},
+{
+"name": "Chai Nat",
+"slug": "chai-nat"
+},
+{
+"name": "Chaiyaphum",
+"slug": "chaiyaphum"
+},
+{
+"name": "Chanthaburi",
+"slug": "chanthaburi"
+},
+{
+"name": "Chiang Mai",
+"slug": "chiang-mai"
+},
+{
+"name": "Chiang Rai",
+"slug": "chiang-rai"
+},
+{
+"name": "Chon Buri",
+"slug": "chon-buri"
+},
+{
+"name": "Chumphon",
+"slug": "chumphon"
+},
+{
+"name": "Kalasin",
+"slug": "kalasin"
+},
+{
+"name": "Kamphaeng Phet",
+"slug": "kamphaeng-phet"
+},
+{
+"name": "Kanchanaburi",
+"slug": "kanchanaburi"
+},
+{
+"name": "Khon Kaen",
+"slug": "khon-kaen"
+},
+{
+"name": "Krabi",
+"slug": "krabi"
+},
+{
+"name": "Krung Thep Maha Nakhon",
+"slug": "krung-thep-maha-nakhon"
+},
+{
+"name": "Lampang",
+"slug": "lampang"
+},
+{
+"name": "Lamphun",
+"slug": "lamphun"
+},
+{
+"name": "Loei",
+"slug": "loei"
+},
+{
+"name": "Lop Buri",
+"slug": "lop-buri"
+},
+{
+"name": "Mae Hong Son",
+"slug": "mae-hong-son"
+},
+{
+"name": "Maha Sarakham",
+"slug": "maha-sarakham"
+},
+{
+"name": "Mukdahan",
+"slug": "mukdahan"
+},
+{
+"name": "Nakhon Nayok",
+"slug": "nakhon-nayok"
+},
+{
+"name": "Nakhon Pathom",
+"slug": "nakhon-pathom"
+},
+{
+"name": "Nakhon Phanom",
+"slug": "nakhon-phanom"
+},
+{
+"name": "Nakhon Ratchasima",
+"slug": "nakhon-ratchasima"
+},
+{
+"name": "Nakhon Sawan",
+"slug": "nakhon-sawan"
+},
+{
+"name": "Nakhon Si Thammarat",
+"slug": "nakhon-si-thammarat"
+},
+{
+"name": "Nan",
+"slug": "nan"
+},
+{
+"name": "Narathiwat",
+"slug": "narathiwat"
+},
+{
+"name": "Nong Bua Lam Phu",
+"slug": "nong-bua-lam-phu"
+},
+{
+"name": "Nong Khai",
+"slug": "nong-khai"
+},
+{
+"name": "Nonthaburi",
+"slug": "nonthaburi"
+},
+{
+"name": "Pathum Thani",
+"slug": "pathum-thani"
+},
+{
+"name": "Pattani",
+"slug": "pattani"
+},
+{
+"name": "Phangnga",
+"slug": "phangnga"
+},
+{
+"name": "Phatthalung",
+"slug": "phatthalung"
+},
+{
+"name": "Phatthaya",
+"slug": "phatthaya"
+},
+{
+"name": "Phayao",
+"slug": "phayao"
+},
+{
+"name": "Phetchabun",
+"slug": "phetchabun"
+},
+{
+"name": "Phetchaburi",
+"slug": "phetchaburi"
+},
+{
+"name": "Phichit",
+"slug": "phichit"
+},
+{
+"name": "Phitsanulok",
+"slug": "phitsanulok"
+},
+{
+"name": "Phra Nakhon Si Ayutthaya",
+"slug": "phra-nakhon-si-ayutthaya"
+},
+{
+"name": "Phrae",
+"slug": "phrae"
+},
+{
+"name": "Phuket",
+"slug": "phuket"
+},
+{
+"name": "Prachin Buri",
+"slug": "prachin-buri"
+},
+{
+"name": "Prachuap Khiri Khan",
+"slug": "prachuap-khiri-khan"
+},
+{
+"name": "Ranong",
+"slug": "ranong"
+},
+{
+"name": "Ratchaburi",
+"slug": "ratchaburi"
+},
+{
+"name": "Rayong",
+"slug": "rayong"
+},
+{
+"name": "Roi Et",
+"slug": "roi-et"
+},
+{
+"name": "Sa Kaeo",
+"slug": "sa-kaeo"
+},
+{
+"name": "Sakon Nakhon",
+"slug": "sakon-nakhon"
+},
+{
+"name": "Samut Prakan",
+"slug": "samut-prakan"
+},
+{
+"name": "Samut Sakhon",
+"slug": "samut-sakhon"
+},
+{
+"name": "Samut Songkhram",
+"slug": "samut-songkhram"
+},
+{
+"name": "Saraburi",
+"slug": "saraburi"
+},
+{
+"name": "Satun",
+"slug": "satun"
+},
+{
+"name": "Si Sa Ket",
+"slug": "si-sa-ket"
+},
+{
+"name": "Sing Buri",
+"slug": "sing-buri"
+},
+{
+"name": "Songkhla",
+"slug": "songkhla"
+},
+{
+"name": "Sukhothai",
+"slug": "sukhothai"
+},
+{
+"name": "Suphan Buri",
+"slug": "suphan-buri"
+},
+{
+"name": "Surat Thani",
+"slug": "surat-thani"
+},
+{
+"name": "Surin",
+"slug": "surin"
+},
+{
+"name": "Tak",
+"slug": "tak"
+},
+{
+"name": "Trang",
+"slug": "trang"
+},
+{
+"name": "Trat",
+"slug": "trat"
+},
+{
+"name": "Ubon Ratchathani",
+"slug": "ubon-ratchathani"
+},
+{
+"name": "Udon Thani",
+"slug": "udon-thani"
+},
+{
+"name": "Uthai Thani",
+"slug": "uthai-thani"
+},
+{
+"name": "Uttaradit",
+"slug": "uttaradit"
+},
+{
+"name": "Yala",
+"slug": "yala"
+},
+{
+"name": "Yasothon",
+"slug": "yasothon"
+}
+],
+"TJ": [
+{
+"name": "Dushanbe",
+"slug": "dushanbe"
+},
+{
+"name": "Khatlon",
+"slug": "khatlon"
+},
+{
+"name": "Kŭhistoni Badakhshon",
+"slug": "kuhistoni-badakhshon"
+},
+{
+"name": "nohiyahoi tobei jumhurí",
+"slug": "nohiyahoi-tobei-jumhuri"
+},
+{
+"name": "Sughd",
+"slug": "sughd"
+}
+],
+"TL": [
+{
+"name": "Aileu",
+"slug": "aileu"
+},
+{
+"name": "Ainaro",
+"slug": "ainaro"
+},
+{
+"name": "Baucau",
+"slug": "baucau"
+},
+{
+"name": "Bobonaro",
+"slug": "bobonaro"
+},
+{
+"name": "Cova Lima",
+"slug": "cova-lima"
+},
+{
+"name": "Díli",
+"slug": "dili"
+},
+{
+"name": "Ermera",
+"slug": "ermera"
+},
+{
+"name": "Lautein",
+"slug": "lautein"
+},
+{
+"name": "Likisá",
+"slug": "likisa"
+},
+{
+"name": "Manatuto",
+"slug": "manatuto"
+},
+{
+"name": "Manufahi",
+"slug": "manufahi"
+},
+{
+"name": "Oekusi-Ambenu",
+"slug": "oekusi-ambenu"
+},
+{
+"name": "Vikeke",
+"slug": "vikeke"
+}
+],
+"TM": [
+{
+"name": "Ahal",
+"slug": "ahal"
+},
+{
+"name": "Aşgabat",
+"slug": "asgabat"
+},
+{
+"name": "Balkan",
+"slug": "balkan"
+},
+{
+"name": "Daşoguz",
+"slug": "dasoguz"
+},
+{
+"name": "Lebap",
+"slug": "lebap"
+},
+{
+"name": "Mary",
+"slug": "mary"
+}
+],
+"TN": [
+{
+"name": "Ben Arous",
+"slug": "ben-arous"
+},
+{
+"name": "Bizerte",
+"slug": "bizerte"
+},
+{
+"name": "Béja",
+"slug": "beja"
+},
+{
+"name": "Gabès",
+"slug": "gabes"
+},
+{
+"name": "Gafsa",
+"slug": "gafsa"
+},
+{
+"name": "Jendouba",
+"slug": "jendouba"
+},
+{
+"name": "Kairouan",
+"slug": "kairouan"
+},
+{
+"name": "Kasserine",
+"slug": "kasserine"
+},
+{
+"name": "Kébili",
+"slug": "kebili"
+},
+{
+"name": "L'Ariana",
+"slug": "l-ariana"
+},
+{
+"name": "La Manouba",
+"slug": "la-manouba"
+},
+{
+"name": "Le Kef",
+"slug": "le-kef"
+},
+{
+"name": "Mahdia",
+"slug": "mahdia"
+},
+{
+"name": "Monastir",
+"slug": "monastir"
+},
+{
+"name": "Médenine",
+"slug": "medenine"
+},
+{
+"name": "Nabeul",
+"slug": "nabeul"
+},
+{
+"name": "Sfax",
+"slug": "sfax"
+},
+{
+"name": "Sidi Bouzid",
+"slug": "sidi-bouzid"
+},
+{
+"name": "Siliana",
+"slug": "siliana"
+},
+{
+"name": "Sousse",
+"slug": "sousse"
+},
+{
+"name": "Tataouine",
+"slug": "tataouine"
+},
+{
+"name": "Tozeur",
+"slug": "tozeur"
+},
+{
+"name": "Tunis",
+"slug": "tunis"
+},
+{
+"name": "Zaghouan",
+"slug": "zaghouan"
+}
+],
+"TO": [
+{
+"name": "'Eua",
+"slug": "eua"
+},
+{
+"name": "Ha'apai",
+"slug": "ha-apai"
+},
+{
+"name": "Niuas",
+"slug": "niuas"
+},
+{
+"name": "Tongatapu",
+"slug": "tongatapu"
+},
+{
+"name": "Vava'u",
+"slug": "vava-u"
+}
+],
+"TR": [
+{
+"name": "Adana",
+"slug": "adana"
+},
+{
+"name": "Adıyaman",
+"slug": "adiyaman"
+},
+{
+"name": "Afyonkarahisar",
+"slug": "afyonkarahisar"
+},
+{
+"name": "Aksaray",
+"slug": "aksaray"
+},
+{
+"name": "Amasya",
+"slug": "amasya"
+},
+{
+"name": "Ankara",
+"slug": "ankara"
+},
+{
+"name": "Antalya",
+"slug": "antalya"
+},
+{
+"name": "Ardahan",
+"slug": "ardahan"
+},
+{
+"name": "Artvin",
+"slug": "artvin"
+},
+{
+"name": "Aydın",
+"slug": "aydin"
+},
+{
+"name": "Ağrı",
+"slug": "agri"
+},
+{
+"name": "Balıkesir",
+"slug": "balikesir"
+},
+{
+"name": "Bartın",
+"slug": "bartin"
+},
+{
+"name": "Batman",
+"slug": "batman"
+},
+{
+"name": "Bayburt",
+"slug": "bayburt"
+},
+{
+"name": "Bilecik",
+"slug": "bilecik"
+},
+{
+"name": "Bingöl",
+"slug": "bingol"
+},
+{
+"name": "Bitlis",
+"slug": "bitlis"
+},
+{
+"name": "Bolu",
+"slug": "bolu"
+},
+{
+"name": "Burdur",
+"slug": "burdur"
+},
+{
+"name": "Bursa",
+"slug": "bursa"
+},
+{
+"name": "Denizli",
+"slug": "denizli"
+},
+{
+"name": "Diyarbakır",
+"slug": "diyarbakir"
+},
+{
+"name": "Düzce",
+"slug": "duzce"
+},
+{
+"name": "Edirne",
+"slug": "edirne"
+},
+{
+"name": "Elazığ",
+"slug": "elazig"
+},
+{
+"name": "Erzincan",
+"slug": "erzincan"
+},
+{
+"name": "Erzurum",
+"slug": "erzurum"
+},
+{
+"name": "Eskişehir",
+"slug": "eskisehir"
+},
+{
+"name": "Gaziantep",
+"slug": "gaziantep"
+},
+{
+"name": "Giresun",
+"slug": "giresun"
+},
+{
+"name": "Gümüşhane",
+"slug": "gumushane"
+},
+{
+"name": "Hakkâri",
+"slug": "hakkari"
+},
+{
+"name": "Hatay",
+"slug": "hatay"
+},
+{
+"name": "Isparta",
+"slug": "isparta"
+},
+{
+"name": "Iğdır",
+"slug": "igdir"
+},
+{
+"name": "İstanbul",
+"slug": "istanbul"
+},
+{
+"name": "İzmir",
+"slug": "izmir"
+},
+{
+"name": "Kahramanmaraş",
+"slug": "kahramanmaras"
+},
+{
+"name": "Karabük",
+"slug": "karabuk"
+},
+{
+"name": "Karaman",
+"slug": "karaman"
+},
+{
+"name": "Kars",
+"slug": "kars"
+},
+{
+"name": "Kastamonu",
+"slug": "kastamonu"
+},
+{
+"name": "Kayseri",
+"slug": "kayseri"
+},
+{
+"name": "Kilis",
+"slug": "kilis"
+},
+{
+"name": "Kocaeli",
+"slug": "kocaeli"
+},
+{
+"name": "Konya",
+"slug": "konya"
+},
+{
+"name": "Kütahya",
+"slug": "kutahya"
+},
+{
+"name": "Kırklareli",
+"slug": "kirklareli"
+},
+{
+"name": "Kırıkkale",
+"slug": "kirikkale"
+},
+{
+"name": "Kırşehir",
+"slug": "kirsehir"
+},
+{
+"name": "Malatya",
+"slug": "malatya"
+},
+{
+"name": "Manisa",
+"slug": "manisa"
+},
+{
+"name": "Mardin",
+"slug": "mardin"
+},
+{
+"name": "Mersin",
+"slug": "mersin"
+},
+{
+"name": "Muğla",
+"slug": "mugla"
+},
+{
+"name": "Muş",
+"slug": "mus"
+},
+{
+"name": "Nevşehir",
+"slug": "nevsehir"
+},
+{
+"name": "Niğde",
+"slug": "nigde"
+},
+{
+"name": "Ordu",
+"slug": "ordu"
+},
+{
+"name": "Osmaniye",
+"slug": "osmaniye"
+},
+{
+"name": "Rize",
+"slug": "rize"
+},
+{
+"name": "Sakarya",
+"slug": "sakarya"
+},
+{
+"name": "Samsun",
+"slug": "samsun"
+},
+{
+"name": "Siirt",
+"slug": "siirt"
+},
+{
+"name": "Sinop",
+"slug": "sinop"
+},
+{
+"name": "Sivas",
+"slug": "sivas"
+},
+{
+"name": "Tekirdağ",
+"slug": "tekirdag"
+},
+{
+"name": "Tokat",
+"slug": "tokat"
+},
+{
+"name": "Trabzon",
+"slug": "trabzon"
+},
+{
+"name": "Tunceli",
+"slug": "tunceli"
+},
+{
+"name": "Uşak",
+"slug": "usak"
+},
+{
+"name": "Van",
+"slug": "van"
+},
+{
+"name": "Yalova",
+"slug": "yalova"
+},
+{
+"name": "Yozgat",
+"slug": "yozgat"
+},
+{
+"name": "Zonguldak",
+"slug": "zonguldak"
+},
+{
+"name": "Çanakkale",
+"slug": "canakkale"
+},
+{
+"name": "Çankırı",
+"slug": "cankiri"
+},
+{
+"name": "Çorum",
+"slug": "corum"
+},
+{
+"name": "Şanlıurfa",
+"slug": "sanliurfa"
+},
+{
+"name": "Şırnak",
+"slug": "sirnak"
+}
+],
+"TT": [
+{
+"name": "Arima",
+"slug": "arima"
+},
+{
+"name": "Chaguanas",
+"slug": "chaguanas"
+},
+{
+"name": "Couva-Tabaquite-Talparo",
+"slug": "couva-tabaquite-talparo"
+},
+{
+"name": "Diego Martin",
+"slug": "diego-martin"
+},
+{
+"name": "Mayaro-Rio Claro",
+"slug": "mayaro-rio-claro"
+},
+{
+"name": "Penal-Debe",
+"slug": "penal-debe"
+},
+{
+"name": "Point Fortin",
+"slug": "point-fortin"
+},
+{
+"name": "Port of Spain",
+"slug": "port-of-spain"
+},
+{
+"name": "Princes Town",
+"slug": "princes-town"
+},
+{
+"name": "San Fernando",
+"slug": "san-fernando"
+},
+{
+"name": "San Juan-Laventille",
+"slug": "san-juan-laventille"
+},
+{
+"name": "Sangre Grande",
+"slug": "sangre-grande"
+},
+{
+"name": "Siparia",
+"slug": "siparia"
+},
+{
+"name": "Tobago",
+"slug": "tobago"
+},
+{
+"name": "Tunapuna-Piarco",
+"slug": "tunapuna-piarco"
+}
+],
+"TV": [
+{
+"name": "Funafuti",
+"slug": "funafuti"
+},
+{
+"name": "Nanumaga",
+"slug": "nanumaga"
+},
+{
+"name": "Nanumea",
+"slug": "nanumea"
+},
+{
+"name": "Niutao",
+"slug": "niutao"
+},
+{
+"name": "Nui",
+"slug": "nui"
+},
+{
+"name": "Nukufetau",
+"slug": "nukufetau"
+},
+{
+"name": "Nukulaelae",
+"slug": "nukulaelae"
+},
+{
+"name": "Vaitupu",
+"slug": "vaitupu"
+}
+],
+"TW": [
+{
+"name": "Changhua",
+"slug": "changhua"
+},
+{
+"name": "Chiayi (city)",
+"slug": "chiayi-cyi"
+},
+{
+"name": "Chiayi (county)",
+"slug": "chiayi-cyq"
+},
+{
+"name": "Hsinchu (county)",
+"slug": "hsinchu-hsq"
+},
+{
+"name": "Hsinchu (city)",
+"slug": "hsinchu-hsz"
+},
+{
+"name": "Hualien",
+"slug": "hualien"
+},
+{
+"name": "Kaohsiung",
+"slug": "kaohsiung"
+},
+{
+"name": "Keelung",
+"slug": "keelung"
+},
+{
+"name": "Kinmen",
+"slug": "kinmen"
+},
+{
+"name": "Lienchiang",
+"slug": "lienchiang"
+},
+{
+"name": "Miaoli",
+"slug": "miaoli"
+},
+{
+"name": "Nantou",
+"slug": "nantou"
+},
+{
+"name": "New Taipei",
+"slug": "new-taipei"
+},
+{
+"name": "Penghu",
+"slug": "penghu"
+},
+{
+"name": "Pingtung",
+"slug": "pingtung"
+},
+{
+"name": "Taichung",
+"slug": "taichung"
+},
+{
+"name": "Tainan",
+"slug": "tainan"
+},
+{
+"name": "Taipei",
+"slug": "taipei"
+},
+{
+"name": "Taitung",
+"slug": "taitung"
+},
+{
+"name": "Taoyuan",
+"slug": "taoyuan"
+},
+{
+"name": "Yilan",
+"slug": "yilan"
+},
+{
+"name": "Yunlin",
+"slug": "yunlin"
+}
+],
+"TZ": [
+{
+"name": "Arusha",
+"slug": "arusha"
+},
+{
+"name": "Coast",
+"slug": "coast"
+},
+{
+"name": "Dar es Salaam",
+"slug": "dar-es-salaam"
+},
+{
+"name": "Dodoma",
+"slug": "dodoma"
+},
+{
+"name": "Geita",
+"slug": "geita"
+},
+{
+"name": "Iringa",
+"slug": "iringa"
+},
+{
+"name": "Kagera",
+"slug": "kagera"
+},
+{
+"name": "Katavi",
+"slug": "katavi"
+},
+{
+"name": "Kigoma",
+"slug": "kigoma"
+},
+{
+"name": "Kilimanjaro",
+"slug": "kilimanjaro"
+},
+{
+"name": "Lindi",
+"slug": "lindi"
+},
+{
+"name": "Manyara",
+"slug": "manyara"
+},
+{
+"name": "Mara",
+"slug": "mara"
+},
+{
+"name": "Mbeya",
+"slug": "mbeya"
+},
+{
+"name": "Morogoro",
+"slug": "morogoro"
+},
+{
+"name": "Mtwara",
+"slug": "mtwara"
+},
+{
+"name": "Mwanza",
+"slug": "mwanza"
+},
+{
+"name": "Njombe",
+"slug": "njombe"
+},
+{
+"name": "Pemba North",
+"slug": "pemba-north"
+},
+{
+"name": "Pemba South",
+"slug": "pemba-south"
+},
+{
+"name": "Rukwa",
+"slug": "rukwa"
+},
+{
+"name": "Ruvuma",
+"slug": "ruvuma"
+},
+{
+"name": "Shinyanga",
+"slug": "shinyanga"
+},
+{
+"name": "Simiyu",
+"slug": "simiyu"
+},
+{
+"name": "Singida",
+"slug": "singida"
+},
+{
+"name": "Songwe",
+"slug": "songwe"
+},
+{
+"name": "Tabora",
+"slug": "tabora"
+},
+{
+"name": "Tanga",
+"slug": "tanga"
+},
+{
+"name": "Zanzibar North",
+"slug": "zanzibar-north"
+},
+{
+"name": "Zanzibar South",
+"slug": "zanzibar-south"
+},
+{
+"name": "Zanzibar West",
+"slug": "zanzibar-west"
+}
+],
+"UA": [
+{
+"name": "Avtonomna Respublika Krym",
+"slug": "avtonomna-respublika-krym"
+},
+{
+"name": "Cherkaska oblast",
+"slug": "cherkaska-oblast"
+},
+{
+"name": "Chernihivska oblast",
+"slug": "chernihivska-oblast"
+},
+{
+"name": "Chernivetska oblast",
+"slug": "chernivetska-oblast"
+},
+{
+"name": "Dnipropetrovska oblast",
+"slug": "dnipropetrovska-oblast"
+},
+{
+"name": "Donetska oblast",
+"slug": "donetska-oblast"
+},
+{
+"name": "Ivano-Frankivska oblast",
+"slug": "ivano-frankivska-oblast"
+},
+{
+"name": "Kharkivska oblast",
+"slug": "kharkivska-oblast"
+},
+{
+"name": "Khersonska oblast",
+"slug": "khersonska-oblast"
+},
+{
+"name": "Khmelnytska oblast",
+"slug": "khmelnytska-oblast"
+},
+{
+"name": "Kirovohradska oblast",
+"slug": "kirovohradska-oblast"
+},
+{
+"name": "Kyiv",
+"slug": "kyiv"
+},
+{
+"name": "Kyivska oblast",
+"slug": "kyivska-oblast"
+},
+{
+"name": "Luhanska oblast",
+"slug": "luhanska-oblast"
+},
+{
+"name": "Lvivska oblast",
+"slug": "lvivska-oblast"
+},
+{
+"name": "Mykolaivska oblast",
+"slug": "mykolaivska-oblast"
+},
+{
+"name": "Odeska oblast",
+"slug": "odeska-oblast"
+},
+{
+"name": "Poltavska oblast",
+"slug": "poltavska-oblast"
+},
+{
+"name": "Rivnenska oblast",
+"slug": "rivnenska-oblast"
+},
+{
+"name": "Sevastopol",
+"slug": "sevastopol"
+},
+{
+"name": "Sumska oblast",
+"slug": "sumska-oblast"
+},
+{
+"name": "Ternopilska oblast",
+"slug": "ternopilska-oblast"
+},
+{
+"name": "Vinnytska oblast",
+"slug": "vinnytska-oblast"
+},
+{
+"name": "Volynska oblast",
+"slug": "volynska-oblast"
+},
+{
+"name": "Zakarpatska oblast",
+"slug": "zakarpatska-oblast"
+},
+{
+"name": "Zaporizka oblast",
+"slug": "zaporizka-oblast"
+},
+{
+"name": "Zhytomyrska oblast",
+"slug": "zhytomyrska-oblast"
+}
+],
+"UG": [
+{
+"name": "Central",
+"slug": "central"
+},
+{
+"name": "Eastern",
+"slug": "eastern"
+},
+{
+"name": "Northern",
+"slug": "northern"
+},
+{
+"name": "Western",
+"slug": "western"
+}
+],
+"UM": [
+{
+"name": "Baker Island",
+"slug": "baker-island"
+},
+{
+"name": "Howland Island",
+"slug": "howland-island"
+},
+{
+"name": "Jarvis Island",
+"slug": "jarvis-island"
+},
+{
+"name": "Johnston Atoll",
+"slug": "johnston-atoll"
+},
+{
+"name": "Kingman Reef",
+"slug": "kingman-reef"
+},
+{
+"name": "Midway Islands",
+"slug": "midway-islands"
+},
+{
+"name": "Navassa Island",
+"slug": "navassa-island"
+},
+{
+"name": "Palmyra Atoll",
+"slug": "palmyra-atoll"
+},
+{
+"name": "Wake Island",
+"slug": "wake-island"
+}
+],
+"US": [
+{
+"name": "Alabama",
+"slug": "alabama"
+},
+{
+"name": "Alaska",
+"slug": "alaska"
+},
+{
+"name": "Arizona",
+"slug": "arizona"
+},
+{
+"name": "Arkansas",
+"slug": "arkansas"
+},
+{
+"name": "California",
+"slug": "california"
+},
+{
+"name": "Colorado",
+"slug": "colorado"
+},
+{
+"name": "Connecticut",
+"slug": "connecticut"
+},
+{
+"name": "Delaware",
+"slug": "delaware"
+},
+{
+"name": "District of Columbia",
+"slug": "district-of-columbia"
+},
+{
+"name": "Florida",
+"slug": "florida"
+},
+{
+"name": "Georgia",
+"slug": "georgia"
+},
+{
+"name": "Hawaii",
+"slug": "hawaii"
+},
+{
+"name": "Idaho",
+"slug": "idaho"
+},
+{
+"name": "Illinois",
+"slug": "illinois"
+},
+{
+"name": "Indiana",
+"slug": "indiana"
+},
+{
+"name": "Iowa",
+"slug": "iowa"
+},
+{
+"name": "Kansas",
+"slug": "kansas"
+},
+{
+"name": "Kentucky",
+"slug": "kentucky"
+},
+{
+"name": "Louisiana",
+"slug": "louisiana"
+},
+{
+"name": "Maine",
+"slug": "maine"
+},
+{
+"name": "Maryland",
+"slug": "maryland"
+},
+{
+"name": "Massachusetts",
+"slug": "massachusetts"
+},
+{
+"name": "Michigan",
+"slug": "michigan"
+},
+{
+"name": "Minnesota",
+"slug": "minnesota"
+},
+{
+"name": "Mississippi",
+"slug": "mississippi"
+},
+{
+"name": "Missouri",
+"slug": "missouri"
+},
+{
+"name": "Montana",
+"slug": "montana"
+},
+{
+"name": "Nebraska",
+"slug": "nebraska"
+},
+{
+"name": "Nevada",
+"slug": "nevada"
+},
+{
+"name": "New Hampshire",
+"slug": "new-hampshire"
+},
+{
+"name": "New Jersey",
+"slug": "new-jersey"
+},
+{
+"name": "New Mexico",
+"slug": "new-mexico"
+},
+{
+"name": "New York",
+"slug": "new-york"
+},
+{
+"name": "North Carolina",
+"slug": "north-carolina"
+},
+{
+"name": "North Dakota",
+"slug": "north-dakota"
+},
+{
+"name": "Ohio",
+"slug": "ohio"
+},
+{
+"name": "Oklahoma",
+"slug": "oklahoma"
+},
+{
+"name": "Oregon",
+"slug": "oregon"
+},
+{
+"name": "Pennsylvania",
+"slug": "pennsylvania"
+},
+{
+"name": "Rhode Island",
+"slug": "rhode-island"
+},
+{
+"name": "South Carolina",
+"slug": "south-carolina"
+},
+{
+"name": "South Dakota",
+"slug": "south-dakota"
+},
+{
+"name": "Tennessee",
+"slug": "tennessee"
+},
+{
+"name": "Texas",
+"slug": "texas"
+},
+{
+"name": "Utah",
+"slug": "utah"
+},
+{
+"name": "Vermont",
+"slug": "vermont"
+},
+{
+"name": "Virginia",
+"slug": "virginia"
+},
+{
+"name": "Washington",
+"slug": "washington"
+},
+{
+"name": "West Virginia",
+"slug": "west-virginia"
+},
+{
+"name": "Wisconsin",
+"slug": "wisconsin"
+},
+{
+"name": "Wyoming",
+"slug": "wyoming"
+}
+],
+"UY": [
+{
+"name": "Artigas",
+"slug": "artigas"
+},
+{
+"name": "Canelones",
+"slug": "canelones"
+},
+{
+"name": "Cerro Largo",
+"slug": "cerro-largo"
+},
+{
+"name": "Colonia",
+"slug": "colonia"
+},
+{
+"name": "Durazno",
+"slug": "durazno"
+},
+{
+"name": "Flores",
+"slug": "flores"
+},
+{
+"name": "Florida",
+"slug": "florida"
+},
+{
+"name": "Lavalleja",
+"slug": "lavalleja"
+},
+{
+"name": "Maldonado",
+"slug": "maldonado"
+},
+{
+"name": "Montevideo",
+"slug": "montevideo"
+},
+{
+"name": "Paysandú",
+"slug": "paysandu"
+},
+{
+"name": "Rivera",
+"slug": "rivera"
+},
+{
+"name": "Rocha",
+"slug": "rocha"
+},
+{
+"name": "Río Negro",
+"slug": "rio-negro"
+},
+{
+"name": "Salto",
+"slug": "salto"
+},
+{
+"name": "San José",
+"slug": "san-jose"
+},
+{
+"name": "Soriano",
+"slug": "soriano"
+},
+{
+"name": "Tacuarembó",
+"slug": "tacuarembo"
+},
+{
+"name": "Treinta y Tres",
+"slug": "treinta-y-tres"
+}
+],
+"UZ": [
+{
+"name": "Andijon",
+"slug": "andijon"
+},
+{
+"name": "Buxoro",
+"slug": "buxoro"
+},
+{
+"name": "Farg‘ona",
+"slug": "fargona"
+},
+{
+"name": "Jizzax",
+"slug": "jizzax"
+},
+{
+"name": "Namangan",
+"slug": "namangan"
+},
+{
+"name": "Navoiy",
+"slug": "navoiy"
+},
+{
+"name": "Qashqadaryo",
+"slug": "qashqadaryo"
+},
+{
+"name": "Qoraqalpog‘iston Respublikasi",
+"slug": "qoraqalpogiston-respublikasi"
+},
+{
+"name": "Samarqand",
+"slug": "samarqand"
+},
+{
+"name": "Sirdaryo",
+"slug": "sirdaryo"
+},
+{
+"name": "Surxondaryo",
+"slug": "surxondaryo"
+},
+{
+"name": "Toshkent (city)",
+"slug": "toshkent-tk"
+},
+{
+"name": "Toshkent (region)",
+"slug": "toshkent-to"
+},
+{
+"name": "Xorazm",
+"slug": "xorazm"
+}
+],
+"VC": [
+{
+"name": "Charlotte",
+"slug": "charlotte"
+},
+{
+"name": "Grenadines",
+"slug": "grenadines"
+},
+{
+"name": "Saint Andrew",
+"slug": "saint-andrew"
+},
+{
+"name": "Saint David",
+"slug": "saint-david"
+},
+{
+"name": "Saint George",
+"slug": "saint-george"
+},
+{
+"name": "Saint Patrick",
+"slug": "saint-patrick"
+}
+],
+"VE": [
+{
+"name": "Amazonas",
+"slug": "amazonas"
+},
+{
+"name": "Anzoátegui",
+"slug": "anzoategui"
+},
+{
+"name": "Apure",
+"slug": "apure"
+},
+{
+"name": "Aragua",
+"slug": "aragua"
+},
+{
+"name": "Barinas",
+"slug": "barinas"
+},
+{
+"name": "Bolívar",
+"slug": "bolivar"
+},
+{
+"name": "Carabobo",
+"slug": "carabobo"
+},
+{
+"name": "Cojedes",
+"slug": "cojedes"
+},
+{
+"name": "Delta Amacuro",
+"slug": "delta-amacuro"
+},
+{
+"name": "Dependencias Federales",
+"slug": "dependencias-federales"
+},
+{
+"name": "Distrito Capital",
+"slug": "distrito-capital"
+},
+{
+"name": "Falcón",
+"slug": "falcon"
+},
+{
+"name": "Guárico",
+"slug": "guarico"
+},
+{
+"name": "La Guaira",
+"slug": "la-guaira"
+},
+{
+"name": "Lara",
+"slug": "lara"
+},
+{
+"name": "Miranda",
+"slug": "miranda"
+},
+{
+"name": "Monagas",
+"slug": "monagas"
+},
+{
+"name": "Mérida",
+"slug": "merida"
+},
+{
+"name": "Nueva Esparta",
+"slug": "nueva-esparta"
+},
+{
+"name": "Portuguesa",
+"slug": "portuguesa"
+},
+{
+"name": "Sucre",
+"slug": "sucre"
+},
+{
+"name": "Trujillo",
+"slug": "trujillo"
+},
+{
+"name": "Táchira",
+"slug": "tachira"
+},
+{
+"name": "Yaracuy",
+"slug": "yaracuy"
+},
+{
+"name": "Zulia",
+"slug": "zulia"
+}
+],
+"VN": [
+{
+"name": "An Giang",
+"slug": "an-giang"
+},
+{
+"name": "Bà Rịa - Vũng Tàu",
+"slug": "ba-ria-vung-tau"
+},
+{
+"name": "Bình Dương",
+"slug": "binh-duong"
+},
+{
+"name": "Bình Phước",
+"slug": "binh-phuoc"
+},
+{
+"name": "Bình Thuận",
+"slug": "binh-thuan"
+},
+{
+"name": "Bình Định",
+"slug": "binh-dinh"
+},
+{
+"name": "Bạc Liêu",
+"slug": "bac-lieu"
+},
+{
+"name": "Bắc Giang",
+"slug": "bac-giang"
+},
+{
+"name": "Bắc Kạn",
+"slug": "bac-kan"
+},
+{
+"name": "Bắc Ninh",
+"slug": "bac-ninh"
+},
+{
+"name": "Bến Tre",
+"slug": "ben-tre"
+},
+{
+"name": "Cao Bằng",
+"slug": "cao-bang"
+},
+{
+"name": "Cà Mau",
+"slug": "ca-mau"
+},
+{
+"name": "Cần Thơ",
+"slug": "can-tho"
+},
+{
+"name": "Gia Lai",
+"slug": "gia-lai"
+},
+{
+"name": "Hà Giang",
+"slug": "ha-giang"
+},
+{
+"name": "Hà Nam",
+"slug": "ha-nam"
+},
+{
+"name": "Hà Nội",
+"slug": "ha-noi"
+},
+{
+"name": "Hà Tĩnh",
+"slug": "ha-tinh"
+},
+{
+"name": "Hòa Bình",
+"slug": "hoa-binh"
+},
+{
+"name": "Hưng Yên",
+"slug": "hung-yen"
+},
+{
+"name": "Hải Dương",
+"slug": "hai-duong"
+},
+{
+"name": "Hải Phòng",
+"slug": "hai-phong"
+},
+{
+"name": "Hậu Giang",
+"slug": "hau-giang"
+},
+{
+"name": "Hồ Chí Minh",
+"slug": "ho-chi-minh"
+},
+{
+"name": "Khánh Hòa",
+"slug": "khanh-hoa"
+},
+{
+"name": "Kiến Giang",
+"slug": "kien-giang"
+},
+{
+"name": "Kon Tum",
+"slug": "kon-tum"
+},
+{
+"name": "Lai Châu",
+"slug": "lai-chau"
+},
+{
+"name": "Long An",
+"slug": "long-an"
+},
+{
+"name": "Lào Cai",
+"slug": "lao-cai"
+},
+{
+"name": "Lâm Đồng",
+"slug": "lam-dong"
+},
+{
+"name": "Lạng Sơn",
+"slug": "lang-son"
+},
+{
+"name": "Nam Định",
+"slug": "nam-dinh"
+},
+{
+"name": "Nghệ An",
+"slug": "nghe-an"
+},
+{
+"name": "Ninh Bình",
+"slug": "ninh-binh"
+},
+{
+"name": "Ninh Thuận",
+"slug": "ninh-thuan"
+},
+{
+"name": "Phú Thọ",
+"slug": "phu-tho"
+},
+{
+"name": "Phú Yên",
+"slug": "phu-yen"
+},
+{
+"name": "Quảng Bình",
+"slug": "quang-binh"
+},
+{
+"name": "Quảng Nam",
+"slug": "quang-nam"
+},
+{
+"name": "Quảng Ngãi",
+"slug": "quang-ngai"
+},
+{
+"name": "Quảng Ninh",
+"slug": "quang-ninh"
+},
+{
+"name": "Quảng Trị",
+"slug": "quang-tri"
+},
+{
+"name": "Sóc Trăng",
+"slug": "soc-trang"
+},
+{
+"name": "Sơn La",
+"slug": "son-la"
+},
+{
+"name": "Thanh Hóa",
+"slug": "thanh-hoa"
+},
+{
+"name": "Thái Bình",
+"slug": "thai-binh"
+},
+{
+"name": "Thái Nguyên",
+"slug": "thai-nguyen"
+},
+{
+"name": "Thừa Thiên-Huế",
+"slug": "thua-thien-hue"
+},
+{
+"name": "Tiền Giang",
+"slug": "tien-giang"
+},
+{
+"name": "Trà Vinh",
+"slug": "tra-vinh"
+},
+{
+"name": "Tuyên Quang",
+"slug": "tuyen-quang"
+},
+{
+"name": "Tây Ninh",
+"slug": "tay-ninh"
+},
+{
+"name": "Vĩnh Long",
+"slug": "vinh-long"
+},
+{
+"name": "Vĩnh Phúc",
+"slug": "vinh-phuc"
+},
+{
+"name": "Yên Bái",
+"slug": "yen-bai"
+},
+{
+"name": "Điện Biên",
+"slug": "dien-bien"
+},
+{
+"name": "Đà Nẵng",
+"slug": "da-nang"
+},
+{
+"name": "Đắk Lắk",
+"slug": "dak-lak"
+},
+{
+"name": "Đắk Nông",
+"slug": "dak-nong"
+},
+{
+"name": "Đồng Nai",
+"slug": "dong-nai"
+},
+{
+"name": "Đồng Tháp",
+"slug": "dong-thap"
+}
+],
+"VU": [
+{
+"name": "Malampa",
+"slug": "malampa"
+},
+{
+"name": "Pénama",
+"slug": "penama"
+},
+{
+"name": "Sanma",
+"slug": "sanma"
+},
+{
+"name": "Shéfa",
+"slug": "shefa"
+},
+{
+"name": "Taféa",
+"slug": "tafea"
+},
+{
+"name": "Torba",
+"slug": "torba"
+}
+],
+"WF": [
+{
+"name": "Alo",
+"slug": "alo"
+},
+{
+"name": "Sigave",
+"slug": "sigave"
+},
+{
+"name": "Uvea",
+"slug": "uvea"
+}
+],
+"WS": [
+{
+"name": "A'ana",
+"slug": "a-ana"
+},
+{
+"name": "Aiga-i-le-Tai",
+"slug": "aiga-i-le-tai"
+},
+{
+"name": "Atua",
+"slug": "atua"
+},
+{
+"name": "Fa'asaleleaga",
+"slug": "fa-asaleleaga"
+},
+{
+"name": "Gaga'emauga",
+"slug": "gaga-emauga"
+},
+{
+"name": "Gagaifomauga",
+"slug": "gagaifomauga"
+},
+{
+"name": "Palauli",
+"slug": "palauli"
+},
+{
+"name": "Satupa'itea",
+"slug": "satupa-itea"
+},
+{
+"name": "Tuamasaga",
+"slug": "tuamasaga"
+},
+{
+"name": "Va'a-o-Fonoti",
+"slug": "va-a-o-fonoti"
+},
+{
+"name": "Vaisigano",
+"slug": "vaisigano"
+}
+],
+"YE": [
+{
+"name": "Abyan",
+"slug": "abyan"
+},
+{
+"name": "Al Bayḑā’",
+"slug": "al-bayda"
+},
+{
+"name": "Al Jawf",
+"slug": "al-jawf"
+},
+{
+"name": "Al Mahrah",
+"slug": "al-mahrah"
+},
+{
+"name": "Al Maḩwīt",
+"slug": "al-mahwit"
+},
+{
+"name": "Al Ḩudaydah",
+"slug": "al-hudaydah"
+},
+{
+"name": "Amānat al ‘Āşimah",
+"slug": "amanat-al-asimah"
+},
+{
+"name": "Arkhabīl Suquţrá",
+"slug": "arkhabil-suqutra"
+},
+{
+"name": "Aḑ Ḑāli‘",
+"slug": "ad-dali"
+},
+{
+"name": "Dhamār",
+"slug": "dhamar"
+},
+{
+"name": "Ibb",
+"slug": "ibb"
+},
+{
+"name": "Laḩij",
+"slug": "lahij"
+},
+{
+"name": "Ma’rib",
+"slug": "marib"
+},
+{
+"name": "Raymah",
+"slug": "raymah"
+},
+{
+"name": "Shabwah",
+"slug": "shabwah"
+},
+{
+"name": "Tāʻizz",
+"slug": "taizz"
+},
+{
+"name": "Şanʻā’",
+"slug": "sana"
+},
+{
+"name": "Şāʻdah",
+"slug": "sadah"
+},
+{
+"name": "Ḩajjah",
+"slug": "hajjah"
+},
+{
+"name": "Ḩaḑramawt",
+"slug": "hadramawt"
+},
+{
+"name": "‘Adan",
+"slug": "adan"
+},
+{
+"name": "‘Amrān",
+"slug": "amran"
+}
+],
+"ZA": [
+{
+"name": "Eastern Cape",
+"slug": "eastern-cape"
+},
+{
+"name": "Free State",
+"slug": "free-state"
+},
+{
+"name": "Gauteng",
+"slug": "gauteng"
+},
+{
+"name": "Kwazulu-Natal",
+"slug": "kwazulu-natal"
+},
+{
+"name": "Limpopo",
+"slug": "limpopo"
+},
+{
+"name": "Mpumalanga",
+"slug": "mpumalanga"
+},
+{
+"name": "North-West",
+"slug": "north-west"
+},
+{
+"name": "Northern Cape",
+"slug": "northern-cape"
+},
+{
+"name": "Western Cape",
+"slug": "western-cape"
+}
+],
+"ZM": [
+{
+"name": "Central",
+"slug": "central"
+},
+{
+"name": "Copperbelt",
+"slug": "copperbelt"
+},
+{
+"name": "Eastern",
+"slug": "eastern"
+},
+{
+"name": "Luapula",
+"slug": "luapula"
+},
+{
+"name": "Lusaka",
+"slug": "lusaka"
+},
+{
+"name": "Muchinga",
+"slug": "muchinga"
+},
+{
+"name": "North-Western",
+"slug": "north-western"
+},
+{
+"name": "Northern",
+"slug": "northern"
+},
+{
+"name": "Southern",
+"slug": "southern"
+},
+{
+"name": "Western",
+"slug": "western"
+}
+],
+"ZW": [
+{
+"name": "Bulawayo",
+"slug": "bulawayo"
+},
+{
+"name": "Harare",
+"slug": "harare"
+},
+{
+"name": "Manicaland",
+"slug": "manicaland"
+},
+{
+"name": "Mashonaland Central",
+"slug": "mashonaland-central"
+},
+{
+"name": "Mashonaland East",
+"slug": "mashonaland-east"
+},
+{
+"name": "Mashonaland West",
+"slug": "mashonaland-west"
+},
+{
+"name": "Masvingo",
+"slug": "masvingo"
+},
+{
+"name": "Matabeleland North",
+"slug": "matabeleland-north"
+},
+{
+"name": "Matabeleland South",
+"slug": "matabeleland-south"
+},
+{
+"name": "Midlands",
+"slug": "midlands"
+}
+]
+}

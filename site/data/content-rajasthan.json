@@ -1,0 +1,2739 @@
+{
+  "sources": {
+    "rj_districts": {
+      "title": "Districts – Rajasthan (41 district directory)",
+      "publisher": "Integrated Government Online Directory, Government of India",
+      "url": "https://igod.gov.in/sg/RJ/E042/organizations"
+    },
+    "rj_tourism_index": {
+      "title": "Tourist Places to Visit in Rajasthan",
+      "publisher": "Department of Tourism, Government of Rajasthan",
+      "url": "https://www.tourism.rajasthan.gov.in/tourist-destinations.html"
+    },
+    "rj_tourism_jaipur": {
+      "title": "Jaipur – The Pink City",
+      "publisher": "Department of Tourism, Government of Rajasthan",
+      "url": "https://www.tourism.rajasthan.gov.in/jaipur.html"
+    },
+    "unesco_hillforts": {
+      "title": "Hill Forts of Rajasthan (World Heritage List 247)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/247/"
+    },
+    "unesco_jantar": {
+      "title": "The Jantar Mantar, Jaipur (World Heritage List 1338)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1338/"
+    },
+    "unesco_keoladeo": {
+      "title": "Keoladeo National Park (World Heritage List 340)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/340/"
+    },
+    "rj_tourism_travel": {
+      "title": "How to Get There – Rajasthan",
+      "publisher": "Department of Tourism, Government of Rajasthan",
+      "url": "https://www.tourism.rajasthan.gov.in/how-to-get-there.html"
+    },
+    "jod_incredible": {
+      "title": "Jodhpur",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India",
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/jodhpur"
+    },
+    "jod_sahapedia": {
+      "title": "The Urban History of Jodhpur",
+      "publisher": "Sahapedia",
+      "url": "https://www.sahapedia.org/index.php/the-urban-history-of-jodhpur"
+    },
+    "jod_ebsco_founding": {
+      "title": "Rao Jodha Founds Jodhpur",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/history/rao-jodha-founds-jodhpur"
+    },
+    "wiki_jodhpur": {
+      "title": "Jodhpur",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Jodhpur"
+    },
+    "wiki_mehrangarh": {
+      "title": "Mehrangarh",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Mehrangarh"
+    },
+    "wiki_marwar": {
+      "title": "Kingdom of Marwar",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+    },
+    "wiki_rao_jodha": {
+      "title": "Rao Jodha",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Rao_Jodha"
+    },
+    "wiki_durgadas": {
+      "title": "Durgadas Rathore",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Durgadas_Rathore"
+    },
+    "wiki_rathore_rebellion": {
+      "title": "Rathore rebellion (1679-1707)",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Rathore_rebellion_(1679%E2%80%931707)"
+    },
+    "ebsco_rajput_rebellion": {
+      "title": "Rajput Rebellion",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/history/rajput-rebellion"
+    },
+    "wiki_jodhpur_state": {
+      "title": "Jodhpur State",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Jodhpur_State"
+    },
+    "wiki_umaid": {
+      "title": "Umaid Bhawan Palace",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Umaid_Bhawan_Palace"
+    },
+    "jod_umaid_incredible": {
+      "title": "Umaid Bhawan Palace",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India",
+      "url": "https://incredibleindia.gov.in/en/rajasthan/jodhpur/umaid-bhawan"
+    },
+    "jod_dna_accession": {
+      "title": "The curious case of Jodhpur's accession",
+      "publisher": "DNA India",
+      "url": "https://www.dnaindia.com/analysis/column-the-curious-case-of-jodhpur-s-accession-2320083"
+    },
+    "jod_dc_rajasthan": {
+      "title": "From Rajputana to Rajasthan: The Making of a State",
+      "publisher": "Deccan Chronicle",
+      "url": "https://www.deccanchronicle.com/lifestyle/culture-and-society/from-rajputana-to-rajasthan-the-making-of-a-state-1947271"
+    },
+    "jod_marwar_fest": {
+      "title": "Marwar Festival",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India",
+      "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/marwar-festival"
+    },
+    "jod_utsav_marwar": {
+      "title": "Marwar Festival",
+      "publisher": "Utsav, Ministry of Culture, Government of India",
+      "url": "https://utsav.gov.in/view-event/marwar-festival"
+    },
+    "jod_riff": {
+      "title": "Rajasthan International Folk Festival",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India",
+      "url": "https://incredibleindia.gov.in/en/festivals-and-events/rajasthan-international-folk-festival"
+    }
+  },
+  "districts": [
+    {
+      "state_slug": "rajasthan",
+      "slug": "ajmer",
+      "overview": "Ajmer is a historic city-district in central Rajasthan, known for the Ajmer Sharif Dargah, Ana Sagar Lake and its links with pilgrimage and regional history.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "The Ajmer Sharif Dargah",
+          "kind": "building",
+          "built_period": null,
+          "description": "A major Sufi pilgrimage site associated with Khwaja Moinuddin Chishti. The Rajasthan Tourism directory lists it among the state’s religious destinations.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Ana Sagar Lake",
+          "kind": "other",
+          "built_period": null,
+          "description": "A historic lake in Ajmer and one of the city’s best-known waterfront landmarks.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "The Ajmer Sharif Dargah",
+          "description": "A major Sufi pilgrimage site associated with Khwaja Moinuddin Chishti. The Rajasthan Tourism directory lists it among the state’s religious destinations.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Ana Sagar Lake",
+          "description": "A historic lake in Ajmer and one of the city’s best-known waterfront landmarks.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "alwar",
+      "overview": "Alwar lies in northeastern Rajasthan and is known for its forts, palaces, lakes and nearby forest landscapes, including the Sariska area.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Bala Qila (Alwar Fort)",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A hilltop fort overlooking Alwar. Rajasthan Tourism includes Bala Qila among its listed forts.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Siliserh Lake",
+          "kind": "other",
+          "built_period": null,
+          "description": "A lake destination near Alwar listed in Rajasthan Tourism’s destination directory.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Bala Qila (Alwar Fort)",
+          "description": "A hilltop fort overlooking Alwar. Rajasthan Tourism includes Bala Qila among its listed forts.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Siliserh Lake",
+          "description": "A lake destination near Alwar listed in Rajasthan Tourism’s destination directory.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "balotra",
+      "overview": "Balotra is a western Rajasthan district with important religious and regional heritage, including the Nakoda Jain pilgrimage centre. Its district-level history should be read alongside the wider former Barmer region.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Shri Nakoda Jain Temple",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A prominent Jain pilgrimage destination in the Balotra region; listed by Rajasthan Tourism as Shri Nakoda Jain Temple.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Shri Nakoda Jain Temple",
+          "description": "A prominent Jain pilgrimage destination in the Balotra region; listed by Rajasthan Tourism as Shri Nakoda Jain Temple.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "banswara",
+      "overview": "Banswara is in southern Rajasthan and is associated with the Mahi river landscape, forested hills and tribal cultural traditions.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Tripura Sundari Temple",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A well-known Shakti shrine associated with the Banswara region and listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Mahi Dam",
+          "kind": "other",
+          "built_period": null,
+          "description": "A major water infrastructure and visitor landmark in the Banswara area, listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Tripura Sundari Temple",
+          "description": "A well-known Shakti shrine associated with the Banswara region and listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Mahi Dam",
+          "description": "A major water infrastructure and visitor landmark in the Banswara area, listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "art",
+          "title": "Vagad regional traditions",
+          "description": "The district’s cultural identity is commonly discussed in the context of the Vagad region and the traditions of southern Rajasthan.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "baran",
+      "overview": "Baran lies in southeastern Rajasthan and is known for its forested landscape, historic forts and religious destinations such as Sitabari.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Shahabad Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A historic fort in the Baran region listed in Rajasthan Tourism’s forts directory.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Sitabari",
+          "kind": "other",
+          "built_period": null,
+          "description": "A religious and cultural destination in the Baran region listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Shahabad Fort",
+          "description": "A historic fort in the Baran region listed in Rajasthan Tourism’s forts directory.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Sitabari",
+          "description": "A religious and cultural destination in the Baran region listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "barmer",
+      "overview": "Barmer is in western Rajasthan, in the Thar region, and is known for desert landscapes, folk traditions, temples and historic sites such as Kiradu.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Barmer Fort and Garh Temple",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A fort-and-temple heritage site listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Kiradu Temples",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A group of historic temple remains in the Barmer region, listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Barmer Fort and Garh Temple",
+          "description": "A fort-and-temple heritage site listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Kiradu Temples",
+          "description": "A group of historic temple remains in the Barmer region, listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "art",
+          "title": "Desert folk arts",
+          "description": "Barmer is associated with western Rajasthan’s folk music, embroidery, appliqué and other desert craft traditions.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "beawar",
+      "overview": "Beawar is a district in central Rajasthan. This initial content pack records its administrative identity; district-specific heritage entries are intentionally left for verification from local gazetteers and official records.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [],
+      "tourism": [],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "bharatpur",
+      "overview": "Bharatpur is in eastern Rajasthan and is especially known for Keoladeo National Park, a UNESCO World Heritage Site, as well as the historic Lohagarh Fort.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1985,
+          "period_label": "1985",
+          "title": "Keoladeo National Park inscribed as a UNESCO World Heritage Site",
+          "description": "Keoladeo National Park was inscribed on the UNESCO World Heritage List in 1985. UNESCO describes it as an important wintering ground for migratory waterfowl.",
+          "class": "verified_fact",
+          "src": [
+            "unesco_keoladeo"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Keoladeo National Park",
+          "kind": "archaeological_site",
+          "built_period": null,
+          "description": "A wetland of international importance and a UNESCO World Heritage Site. UNESCO describes it as an important wintering ground for migratory waterfowl.",
+          "class": "verified_fact",
+          "src": [
+            "rj_tourism_index",
+            "unesco_keoladeo"
+          ]
+        },
+        {
+          "name": "Lohagarh Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A major historic fort in Bharatpur listed in Rajasthan Tourism’s forts directory.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Keoladeo National Park",
+          "description": "A wetland of international importance and a UNESCO World Heritage Site. UNESCO describes it as an important wintering ground for migratory waterfowl.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index",
+            "unesco_keoladeo"
+          ]
+        },
+        {
+          "name": "Lohagarh Fort",
+          "description": "A major historic fort in Bharatpur listed in Rajasthan Tourism’s forts directory.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "bhilwara",
+      "overview": "Bhilwara is in southeastern Rajasthan and is known for its textile industry as well as heritage and natural sites in the surrounding region.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Menal Waterfall and Temple Complex",
+          "kind": "other",
+          "built_period": null,
+          "description": "A scenic and heritage destination in the Bhilwara region listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Harni Mahadev",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A well-known religious destination associated with Bhilwara and listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Menal Waterfall and Temple Complex",
+          "description": "A scenic and heritage destination in the Bhilwara region listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Harni Mahadev",
+          "description": "A well-known religious destination associated with Bhilwara and listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "bikaner",
+      "overview": "Bikaner is a northwestern Rajasthan district with a rich desert-region heritage, historic forts, palaces, temples and distinctive food and craft traditions.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Junagarh Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A major fort and palace complex in Bikaner listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Karni Mata Temple, Deshnok",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A well-known temple destination near Bikaner listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Junagarh Fort",
+          "description": "A major fort and palace complex in Bikaner listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Karni Mata Temple, Deshnok",
+          "description": "A well-known temple destination near Bikaner listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "cuisine",
+          "title": "Desert food traditions",
+          "description": "Bikaner is widely associated with distinctive desert-region snacks and sweets, alongside local dairy and grain-based food traditions.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "bundi",
+      "overview": "Bundi is known for its hill fort, palaces, painted architecture and stepwells, which reflect the region’s historic water-management traditions.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Taragarh Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A historic hill fort overlooking Bundi and listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Raniji ki Baori",
+          "kind": "other",
+          "built_period": null,
+          "description": "An ornate stepwell and a notable example of Bundi’s historic water architecture, listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Taragarh Fort",
+          "description": "A historic hill fort overlooking Bundi and listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Raniji ki Baori",
+          "description": "An ornate stepwell and a notable example of Bundi’s historic water architecture, listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "art",
+          "title": "Bundi painting and architecture",
+          "description": "Bundi is noted for its painted palace interiors, murals and distinctive stepwell architecture.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "chittorgarh",
+      "overview": "Chittorgarh is strongly associated with the history of Mewar and the monumental Chittorgarh Fort, one of the six UNESCO-listed Hill Forts of Rajasthan.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 2013,
+          "period_label": "2013",
+          "title": "Hill Forts of Rajasthan inscribed on the UNESCO World Heritage List",
+          "description": "The six-fort serial World Heritage property includes the fort associated with this district. The inscription recognises the historic fortified seats of Rajput princely states and their architecture.",
+          "class": "verified_fact",
+          "src": [
+            "unesco_hillforts"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Chittorgarh Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "Part of the UNESCO-listed Hill Forts of Rajasthan. UNESCO describes Chittorgarh as a former Sisodia capital associated with Rajput history.",
+          "class": "verified_fact",
+          "src": [
+            "rj_tourism_index",
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "name": "Vijay Stambh",
+          "kind": "other",
+          "built_period": null,
+          "description": "A celebrated tower within Chittorgarh Fort and listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Chittorgarh Fort",
+          "description": "Part of the UNESCO-listed Hill Forts of Rajasthan. UNESCO describes Chittorgarh as a former Sisodia capital associated with Rajput history.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index",
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "name": "Vijay Stambh",
+          "description": "A celebrated tower within Chittorgarh Fort and listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "churu",
+      "overview": "Churu is part of the Shekhawati region of northeastern Rajasthan, known for historic settlements, havelis and the Tal Chhapar grassland landscape.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Tal Chhapar Sanctuary",
+          "kind": "other",
+          "built_period": null,
+          "description": "A grassland wildlife destination in the Churu region listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Ratangarh Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A historic fort listed in Rajasthan Tourism’s forts directory.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Tal Chhapar Sanctuary",
+          "description": "A grassland wildlife destination in the Churu region listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Ratangarh Fort",
+          "description": "A historic fort listed in Rajasthan Tourism’s forts directory.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "art",
+          "title": "Shekhawati fresco heritage",
+          "description": "Churu forms part of the Shekhawati cultural region, known for painted havelis and merchant architecture.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "dausa",
+      "overview": "Dausa is an ancient town-district in eastern Rajasthan. Abhaneri’s Chand Baori and Harshat Mata Temple are among its best-known heritage attractions.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Chand Baori, Abhaneri",
+          "kind": "other",
+          "built_period": null,
+          "description": "A celebrated stepwell at Abhaneri. Rajasthan Tourism describes Dausa as an ancient town and lists Chand Baori among its attractions.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Harshat Mata Temple, Abhaneri",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A temple at Abhaneri listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Chand Baori, Abhaneri",
+          "description": "A celebrated stepwell at Abhaneri. Rajasthan Tourism describes Dausa as an ancient town and lists Chand Baori among its attractions.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Harshat Mata Temple, Abhaneri",
+          "description": "A temple at Abhaneri listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "deeg",
+      "overview": "Deeg is in eastern Rajasthan and is known for its palace-garden complex, associated with the history of the Bharatpur Jat rulers.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Deeg Palace",
+          "kind": "building",
+          "built_period": null,
+          "description": "A palace and garden complex associated with the former Jat rulers of Bharatpur; listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Deeg Palace",
+          "description": "A palace and garden complex associated with the former Jat rulers of Bharatpur; listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "dholpur",
+      "overview": "Dholpur lies in eastern Rajasthan and is known for its red sandstone heritage, historic forts, palaces and religious destinations.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Machkund",
+          "kind": "other",
+          "built_period": null,
+          "description": "A historic religious and water-side destination in Dholpur listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Shergarh Fort, Dholpur",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A fort in Dholpur listed in Rajasthan Tourism’s forts directory.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Machkund",
+          "description": "A historic religious and water-side destination in Dholpur listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Shergarh Fort, Dholpur",
+          "description": "A fort in Dholpur listed in Rajasthan Tourism’s forts directory.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "didwana-kuchaman",
+      "overview": "Didwana-Kuchaman is in central Rajasthan and includes the historic Kuchaman area, known for its hill fort and regional trade routes.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Kuchaman Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A prominent fort associated with Kuchaman and listed by Rajasthan Tourism as Kuchaman City and Kuchaman-related heritage.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Kuchaman Fort",
+          "description": "A prominent fort associated with Kuchaman and listed by Rajasthan Tourism as Kuchaman City and Kuchaman-related heritage.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "dungarpur",
+      "overview": "Dungarpur lies in southern Rajasthan near the Aravalli landscape and is known for historic palaces, lakes and the cultural traditions of the Vagad region.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Juna Mahal",
+          "kind": "building",
+          "built_period": null,
+          "description": "A historic palace in Dungarpur listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Gaib Sagar Lake",
+          "kind": "other",
+          "built_period": null,
+          "description": "A lake destination in Dungarpur listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Juna Mahal",
+          "description": "A historic palace in Dungarpur listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Gaib Sagar Lake",
+          "description": "A lake destination in Dungarpur listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "custom",
+          "title": "Vagad cultural traditions",
+          "description": "Dungarpur’s cultural landscape is associated with the Vagad region and the traditions of southern Rajasthan.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "ganganagar",
+      "overview": "Ganganagar lies in northern Rajasthan near the international border and is often described in state tourism material as an important agricultural region.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Anupgarh Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A fort listed in Rajasthan Tourism’s official forts directory.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Hindumalkot Border",
+          "kind": "other",
+          "built_period": null,
+          "description": "A destination listed by Rajasthan Tourism in its Rajasthan attractions directory.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Anupgarh Fort",
+          "description": "A fort listed in Rajasthan Tourism’s official forts directory.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Hindumalkot Border",
+          "description": "A destination listed by Rajasthan Tourism in its Rajasthan attractions directory.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "hanumangarh",
+      "overview": "Hanumangarh is in northern Rajasthan and has an important archaeological and historical landscape, including Kalibangan and Bhatner Fort.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Bhatner Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A historic fort at Hanumangarh, listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Kalibangan",
+          "kind": "archaeological_site",
+          "built_period": null,
+          "description": "An important archaeological site associated with the Indus Valley Civilisation and listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Bhatner Fort",
+          "description": "A historic fort at Hanumangarh, listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Kalibangan",
+          "description": "An important archaeological site associated with the Indus Valley Civilisation and listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "jaipur",
+      "overview": "Jaipur, the capital of Rajasthan, was established in 1727 by Sawai Jai Singh II. Its planned urban form, forts, palaces and Jantar Mantar give it outstanding historical significance.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1727,
+          "period_label": "1727",
+          "title": "Jaipur founded by Sawai Jai Singh II",
+          "description": "Rajasthan Tourism states that Jaipur was established in 1727 by Jai Singh II, the Raja of Amber, who shifted his capital to the new planned city.",
+          "class": "verified_fact",
+          "src": [
+            "rj_tourism_jaipur"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2013,
+          "period_label": "2013",
+          "title": "Hill Forts of Rajasthan inscribed on the UNESCO World Heritage List",
+          "description": "The six-fort serial World Heritage property includes the fort associated with this district. The inscription recognises the historic fortified seats of Rajput princely states and their architecture.",
+          "class": "verified_fact",
+          "src": [
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2010,
+          "period_label": "2010",
+          "title": "Jantar Mantar, Jaipur inscribed on the UNESCO World Heritage List",
+          "description": "The Jantar Mantar observatory in Jaipur was inscribed on the World Heritage List in 2010. UNESCO describes it as an early-18th-century astronomical observation site.",
+          "class": "verified_fact",
+          "src": [
+            "unesco_jantar"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Amber Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "Part of the UNESCO-listed Hill Forts of Rajasthan and a major historic fort complex near Jaipur.",
+          "class": "verified_fact",
+          "src": [
+            "rj_tourism_index",
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "name": "Jantar Mantar, Jaipur",
+          "kind": "archaeological_site",
+          "built_period": null,
+          "description": "An early-18th-century astronomical observatory and UNESCO World Heritage Site.",
+          "class": "verified_fact",
+          "src": [
+            "rj_tourism_index",
+            "unesco_jantar"
+          ]
+        },
+        {
+          "name": "Hawa Mahal",
+          "kind": "building",
+          "built_period": null,
+          "description": "A landmark palace façade in Jaipur listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Amber Fort",
+          "description": "Part of the UNESCO-listed Hill Forts of Rajasthan and a major historic fort complex near Jaipur.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index",
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "name": "Jantar Mantar, Jaipur",
+          "description": "An early-18th-century astronomical observatory and UNESCO World Heritage Site.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index",
+            "unesco_jantar"
+          ]
+        },
+        {
+          "name": "Hawa Mahal",
+          "description": "A landmark palace façade in Jaipur listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "art",
+          "title": "Blue pottery and crafts",
+          "description": "Jaipur is known for traditional crafts including blue pottery, block printing, jewellery and gemstone work.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": [
+        {
+          "name": "Sawai Jai Singh II",
+          "category": "Founder of Jaipur; ruler of Amber/Jaipur",
+          "birth_year": 1688,
+          "death_year": 1743,
+          "summary": "Rajasthan Tourism credits Jai Singh II with establishing Jaipur in 1727 and shifting the capital from Amber to the new city.",
+          "class": "verified_fact",
+          "src": [
+            "rj_tourism_jaipur",
+            "unesco_jantar"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "jaisalmer",
+      "overview": "Jaisalmer is in the Thar Desert of western Rajasthan. Its living fort, merchant havelis and desert heritage make it one of the state’s best-known historic districts.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 2013,
+          "period_label": "2013",
+          "title": "Hill Forts of Rajasthan inscribed on the UNESCO World Heritage List",
+          "description": "The six-fort serial World Heritage property includes the fort associated with this district. The inscription recognises the historic fortified seats of Rajput princely states and their architecture.",
+          "class": "verified_fact",
+          "src": [
+            "unesco_hillforts"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Jaisalmer Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "Part of the UNESCO-listed Hill Forts of Rajasthan. UNESCO notes that the fort contains a living urban settlement.",
+          "class": "verified_fact",
+          "src": [
+            "rj_tourism_index",
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "name": "Patwon Ki Haveli",
+          "kind": "building",
+          "built_period": null,
+          "description": "A group of historic merchant havelis in Jaisalmer listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Jaisalmer Fort",
+          "description": "Part of the UNESCO-listed Hill Forts of Rajasthan. UNESCO notes that the fort contains a living urban settlement.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index",
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "name": "Patwon Ki Haveli",
+          "description": "A group of historic merchant havelis in Jaisalmer listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "art",
+          "title": "Desert music and craft",
+          "description": "Jaisalmer is associated with the folk music and craft traditions of the Thar Desert.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "jalore",
+      "overview": "Jalore lies in southwestern Rajasthan and is known for its hill fort, temples and the landscape of the Aravalli foothills and adjoining plains.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Jalore Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A hill fort listed in Rajasthan Tourism’s forts directory.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Sundha Mata Temple",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A hilltop temple destination in the Jalore region listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Jalore Fort",
+          "description": "A hill fort listed in Rajasthan Tourism’s forts directory.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Sundha Mata Temple",
+          "description": "A hilltop temple destination in the Jalore region listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "jhalawar",
+      "overview": "Jhalawar is in southeastern Rajasthan and is known for Gagron Fort, temple heritage and a landscape shaped by rivers and the Malwa plateau edge.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 2013,
+          "period_label": "2013",
+          "title": "Hill Forts of Rajasthan inscribed on the UNESCO World Heritage List",
+          "description": "The six-fort serial World Heritage property includes the fort associated with this district. The inscription recognises the historic fortified seats of Rajput princely states and their architecture.",
+          "class": "verified_fact",
+          "src": [
+            "unesco_hillforts"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Gagron Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "Part of the UNESCO-listed Hill Forts of Rajasthan; UNESCO identifies it as a river-protected fort.",
+          "class": "verified_fact",
+          "src": [
+            "rj_tourism_index",
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "name": "Jhalawar Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A fort listed in Rajasthan Tourism’s official forts directory.",
+          "class": "verified_fact",
+          "src": [
+            "rj_tourism_index",
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "name": "Chandrabhaga Temple Complex",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A temple destination in the Jhalawar region listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Gagron Fort",
+          "description": "Part of the UNESCO-listed Hill Forts of Rajasthan; UNESCO identifies it as a river-protected fort.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index",
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "name": "Jhalawar Fort",
+          "description": "A fort listed in Rajasthan Tourism’s official forts directory.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index",
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "name": "Chandrabhaga Temple Complex",
+          "description": "A temple destination in the Jhalawar region listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "jhunjhunu",
+      "overview": "Jhunjhunu is part of the Shekhawati region, noted for painted havelis, merchant heritage, temples and historic towns.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Khetri Mahal",
+          "kind": "building",
+          "built_period": null,
+          "description": "A notable historic building in the Shekhawati region listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Rani Sati Mandir",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A prominent temple destination in Jhunjhunu listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Khetri Mahal",
+          "description": "A notable historic building in the Shekhawati region listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Rani Sati Mandir",
+          "description": "A prominent temple destination in Jhunjhunu listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "art",
+          "title": "Shekhawati havelis",
+          "description": "Jhunjhunu is part of Shekhawati, a region known for havelis decorated with fresco paintings.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "jodhpur",
+      "overview": "Jodhpur is the historic capital of the Kingdom of Marwar. It was founded in 1459 by Rao Jodha of the Rathore clan, who moved the capital here from Mandore and began building Mehrangarh Fort on a rocky hill. Jodhpur's rulers signed the Instrument of Accession to India on 11 August 1947, and the state joined Greater Rajasthan on 30 March 1949.",
+      "src": [
+        "rj_districts",
+        "jod_incredible",
+        "jod_sahapedia",
+        "wiki_jodhpur"
+      ],
+      "events": [
+        {
+          "era": "medieval",
+          "year_start": 1459,
+          "year_end": 1459,
+          "period_label": "1459",
+          "title": "Rao Jodha founds Jodhpur and shifts the Marwar capital from Mandore",
+          "description": "Rao Jodha, chief of the Rathore clan, founded Jodhpur in 1459 as the new capital of Marwar in place of Mandore. He began a large fortress on a rocky hill about 9 km from Mandore. The city takes its name from him.",
+          "class": "verified_fact",
+          "src": [
+            "jod_incredible",
+            "jod_sahapedia",
+            "jod_ebsco_founding"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1679,
+          "year_end": 1707,
+          "period_label": "1679 to 1707",
+          "title": "Rathore resistance to Mughal control after the death of Maharaja Jaswant Singh",
+          "description": "After Maharaja Jaswant Singh died in 1678, Emperor Aurangzeb refused to accept his infant son Ajit Singh as ruler. The general Durgadas Rathore and other nobles protected Ajit Singh and led a long resistance. After Aurangzeb died in 1707, Jodhpur was recovered and Ajit Singh was proclaimed Maharaja.",
+          "class": "verified_fact",
+          "src": [
+            "wiki_rathore_rebellion",
+            "ebsco_rajput_rebellion",
+            "wiki_durgadas"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1818,
+          "year_end": 1818,
+          "period_label": "1818",
+          "title": "Marwar becomes a princely state under British rule",
+          "description": "Marwar, also called Jodhpur State, remained a princely state under British rule from 1818 until 1947.",
+          "class": "verified_fact",
+          "src": [
+            "wiki_marwar",
+            "wiki_jodhpur_state"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1929,
+          "year_end": 1943,
+          "period_label": "c. 1928/29 to 1943",
+          "title": "Umaid Bhawan Palace built as a famine-relief project",
+          "description": "Maharaja Umaid Singh began Umaid Bhawan Palace on Chittar Hill after a famine in the 1920s, so that thousands of people would have work. It was completed in 1943. Sources differ slightly on whether work started in 1928 or 1929.",
+          "class": "verified_fact",
+          "src": [
+            "jod_umaid_incredible",
+            "wiki_umaid"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1947,
+          "year_end": 1947,
+          "period_label": "11 August 1947",
+          "title": "Jodhpur signs the Instrument of Accession to India",
+          "description": "Maharaja Hanwant Singh, the last ruler of Jodhpur State, signed the Instrument of Accession on 11 August 1947, four days before India's independence. Historians discuss how reluctant he was before signing.",
+          "class": "verified_fact",
+          "src": [
+            "wiki_jodhpur",
+            "jod_dna_accession"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1949,
+          "year_end": 1949,
+          "period_label": "30 March 1949",
+          "title": "Jodhpur joins Greater Rajasthan",
+          "description": "On 30 March 1949 Jodhpur, along with Jaipur, Bikaner and Jaisalmer, merged with the Rajasthan Union to form Greater Rajasthan. This day is now celebrated as Rajasthan Day.",
+          "class": "verified_fact",
+          "src": [
+            "jod_dc_rajasthan",
+            "wiki_jodhpur"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Mehrangarh Fort",
+          "kind": "fort",
+          "built_period": "begun c. 1459; most of the present structure is from the 17th century",
+          "description": "A massive hilltop fort above Jodhpur. Rao Jodha began it around 1459. According to Wikipedia, most of the structure standing today dates from the time of Maharaja Jaswant Singh (1638 to 1678). It is also where the Rajasthan International Folk Festival is held.",
+          "class": "verified_fact",
+          "src": [
+            "jod_sahapedia",
+            "wiki_mehrangarh",
+            "jod_riff"
+          ],
+          "lat": 26.29806,
+          "lng": 73.01889
+        },
+        {
+          "name": "Jaswant Thada",
+          "kind": "building",
+          "built_period": null,
+          "description": "A marble memorial near Mehrangarh Fort, listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Mandore Gardens",
+          "kind": "other",
+          "built_period": null,
+          "description": "A historic garden and memorial complex associated with the former Marwar capital of Mandore.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Umaid Bhawan Palace",
+          "kind": "building",
+          "built_period": "c. 1929 to 1943",
+          "description": "A palace on Chittar Hill commissioned by Maharaja Umaid Singh during a famine, partly to give work to thousands of people. It is named after him. Today it houses the royal family's residence, a museum and a hotel.",
+          "class": "verified_fact",
+          "src": [
+            "jod_umaid_incredible",
+            "wiki_umaid"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Mehrangarh Fort",
+          "description": "A massive hilltop fort above Jodhpur. Rao Jodha began it around 1459. According to Wikipedia, most of the structure standing today dates from the time of Maharaja Jaswant Singh (1638 to 1678). It is also where the Rajasthan International Folk Festival is held.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "jod_sahapedia",
+            "wiki_mehrangarh",
+            "jod_riff"
+          ]
+        },
+        {
+          "name": "Jaswant Thada",
+          "description": "A marble memorial near Mehrangarh Fort, listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Mandore Gardens",
+          "description": "A historic garden and memorial complex associated with the former Marwar capital of Mandore.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Umaid Bhawan Palace",
+          "description": "A palace on Chittar Hill commissioned by Maharaja Umaid Singh during a famine, partly to give work to thousands of people. It is named after him. Today it houses the royal family's residence, a museum and a hotel.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "jod_umaid_incredible",
+            "wiki_umaid"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "festival",
+          "title": "Marwar Festival",
+          "description": "The Marwar Festival, originally known as the Maand Festival, is held in Jodhpur around the full moon of Sharad Purnima in the Hindu month of Ashwin (September to October). It celebrates the folk music and dance of Marwar and the memory of the region's heroes.",
+          "class": "verified_fact",
+          "src": [
+            "jod_marwar_fest",
+            "jod_utsav_marwar"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Rajasthan International Folk Festival (RIFF)",
+          "description": "Jodhpur RIFF is an annual music festival held in and around Mehrangarh Fort. It brings together Rajasthani folk musicians, Indian artists and international roots musicians.",
+          "class": "verified_fact",
+          "src": [
+            "jod_riff"
+          ]
+        },
+        {
+          "topic": "language",
+          "title": "Marwari",
+          "description": "Marwari was the common language of the Kingdom of Marwar, whose capital was Jodhpur from 1459.",
+          "class": "verified_fact",
+          "src": [
+            "wiki_marwar"
+          ]
+        },
+        {
+          "topic": "cuisine",
+          "title": "Marwar food traditions",
+          "description": "Jodhpur is associated with Marwari food traditions and regional crafts of western Rajasthan.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": [
+        {
+          "name": "Rao Jodha",
+          "category": "Ruler and founder of Jodhpur",
+          "birth_year": 1416,
+          "death_year": 1489,
+          "summary": "Fifteenth Rathore ruler of Marwar. He recovered Rathore power in Marwar and founded Jodhpur in 1459, moving the capital from Mandore and starting the fort of Mehrangarh.",
+          "class": "verified_fact",
+          "src": [
+            "jod_incredible",
+            "wiki_rao_jodha"
+          ]
+        },
+        {
+          "name": "Durgadas Rathore",
+          "category": "General and statesman of Marwar",
+          "birth_year": 1638,
+          "death_year": 1718,
+          "summary": "Remembered for protecting the infant Ajit Singh of Marwar after 1678 and for leading the long Rathore resistance against Mughal rule until Ajit Singh was restored in 1707.",
+          "class": "verified_fact",
+          "src": [
+            "wiki_durgadas",
+            "wiki_rathore_rebellion"
+          ]
+        },
+        {
+          "name": "Maharaja Umaid Singh",
+          "category": "Ruler of Marwar",
+          "birth_year": null,
+          "death_year": 1947,
+          "summary": "Ruler of Marwar from 1918 until his death in 1947. He commissioned Umaid Bhawan Palace as a famine-relief project.",
+          "class": "verified_fact",
+          "src": [
+            "wiki_jodhpur_state",
+            "jod_umaid_incredible"
+          ]
+        },
+        {
+          "name": "Maharaja Hanwant Singh",
+          "category": "Last ruler of Jodhpur State",
+          "birth_year": null,
+          "death_year": 1952,
+          "summary": "Last ruler of Jodhpur State. He signed the Instrument of Accession on 11 August 1947 and saw Jodhpur join Greater Rajasthan in 1949. He died on 26 January 1952.",
+          "class": "verified_fact",
+          "src": [
+            "wiki_jodhpur_state",
+            "jod_dna_accession"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "karauli",
+      "overview": "Karauli lies in eastern Rajasthan and is known for red sandstone architecture, its city palace and the Kaila Devi pilgrimage centre.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "City Palace, Karauli",
+          "kind": "building",
+          "built_period": null,
+          "description": "A palace heritage site listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Kaila Devi Temple",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A major pilgrimage destination in Karauli district listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "City Palace, Karauli",
+          "description": "A palace heritage site listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Kaila Devi Temple",
+          "description": "A major pilgrimage destination in Karauli district listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "khairthal-tijara",
+      "overview": "Khairthal-Tijara is in northeastern Rajasthan and includes the Tijara area, known for its Jain pilgrimage heritage. Its newer district boundaries should be kept distinct from older Alwar references.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Tijara Jain Temple",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A Jain pilgrimage destination listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Tijara Jain Temple",
+          "description": "A Jain pilgrimage destination listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "kota",
+      "overview": "Kota lies on the Chambal River in southeastern Rajasthan and is known for its palace heritage, riverfront landscape and historic links with the Hadoti region.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Garadia Mahadev Temple",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A temple and scenic viewpoint in the Chambal landscape, listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Kota Garh Palace",
+          "kind": "building",
+          "built_period": null,
+          "description": "A historic palace complex in Kota; Rajasthan Tourism lists the Maharao Madho Singh Museum in the palace complex.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Chambal Garden",
+          "kind": "other",
+          "built_period": null,
+          "description": "A public garden and visitor destination listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Garadia Mahadev Temple",
+          "description": "A temple and scenic viewpoint in the Chambal landscape, listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Kota Garh Palace",
+          "description": "A historic palace complex in Kota; Rajasthan Tourism lists the Maharao Madho Singh Museum in the palace complex.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Chambal Garden",
+          "description": "A public garden and visitor destination listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "art",
+          "title": "Kota painting tradition",
+          "description": "The Hadoti region is associated with the Kota school of miniature painting.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "kotputli-behror",
+      "overview": "Kotputli-Behror is in northeastern Rajasthan and includes the Neemrana heritage area. Its modern administrative boundaries should be distinguished from older Alwar and Jaipur district records.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Neemrana Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A historic fort-palace at Neemrana, listed by Rajasthan Tourism among its heritage destinations.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Neemrana Fort",
+          "description": "A historic fort-palace at Neemrana, listed by Rajasthan Tourism among its heritage destinations.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "nagaur",
+      "overview": "Nagaur is in central Rajasthan and is known for its historic fort, desert-edge settlements and regional fairs and crafts.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Nagaur Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A major fort listed in Rajasthan Tourism’s official forts directory.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Khimsar Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A fort heritage destination listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Nagaur Fort",
+          "description": "A major fort listed in Rajasthan Tourism’s official forts directory.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Khimsar Fort",
+          "description": "A fort heritage destination listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "pali",
+      "overview": "Pali lies in western Rajasthan and includes important Jain heritage sites such as Ranakpur, along with the Aravalli and Marwar landscapes.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Ranakpur Jain Temples",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A celebrated Jain temple complex in the Pali region listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Jawai Dam",
+          "kind": "other",
+          "built_period": null,
+          "description": "A water and landscape destination listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Ranakpur Jain Temples",
+          "description": "A celebrated Jain temple complex in the Pali region listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Jawai Dam",
+          "description": "A water and landscape destination listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "art",
+          "title": "Ranakpur temple craft",
+          "description": "The region’s Jain temple heritage reflects intricate stone carving and devotional architecture.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "phalodi",
+      "overview": "Phalodi is in western Rajasthan and is associated with desert settlements, pilgrimage routes and seasonal birdlife around Khichan.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Ramdevra Temple",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A major pilgrimage destination in the Phalodi region listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Khichan",
+          "kind": "other",
+          "built_period": null,
+          "description": "A village known for seasonal bird gatherings; district-specific details should be expanded with local/official records.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Ramdevra Temple",
+          "description": "A major pilgrimage destination in the Phalodi region listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Khichan",
+          "description": "A village known for seasonal bird gatherings; district-specific details should be expanded with local/official records.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "pratapgarh",
+      "overview": "Pratapgarh lies in southeastern Rajasthan and is known for forested landscapes, tribal cultural traditions and the Sita Mata sanctuary region.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Sita Mata Wildlife Sanctuary",
+          "kind": "other",
+          "built_period": null,
+          "description": "A protected natural area listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Devgarh",
+          "kind": "other",
+          "built_period": null,
+          "description": "A heritage settlement in the Pratapgarh region; additional archival detail is recommended before publishing a full historical narrative.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Sita Mata Wildlife Sanctuary",
+          "description": "A protected natural area listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Devgarh",
+          "description": "A heritage settlement in the Pratapgarh region; additional archival detail is recommended before publishing a full historical narrative.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "rajsamand",
+      "overview": "Rajsamand lies in the Mewar-Aravalli region and is known for Kumbhalgarh Fort, Rajsamand Lake and the wider heritage landscape of Mewar.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 2013,
+          "period_label": "2013",
+          "title": "Hill Forts of Rajasthan inscribed on the UNESCO World Heritage List",
+          "description": "The six-fort serial World Heritage property includes the fort associated with this district. The inscription recognises the historic fortified seats of Rajput princely states and their architecture.",
+          "class": "verified_fact",
+          "src": [
+            "unesco_hillforts"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Kumbhalgarh Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "Part of the UNESCO-listed Hill Forts of Rajasthan. UNESCO notes its location in the Aravalli hills and its coherent fortification plan.",
+          "class": "verified_fact",
+          "src": [
+            "rj_tourism_index",
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "name": "Rajsamand Lake",
+          "kind": "other",
+          "built_period": null,
+          "description": "A major historic lake in the Rajsamand region and listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Kumbhalgarh Fort",
+          "description": "Part of the UNESCO-listed Hill Forts of Rajasthan. UNESCO notes its location in the Aravalli hills and its coherent fortification plan.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index",
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "name": "Rajsamand Lake",
+          "description": "A major historic lake in the Rajsamand region and listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "salumbar",
+      "overview": "Salumbar is in southern Rajasthan and is associated with the lake and hill landscapes of the Mewar-Vagad region. Its district-specific history is still being expanded.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Jaisamand Lake",
+          "kind": "other",
+          "built_period": null,
+          "description": "A large lake and visitor destination associated with the Salumbar-Udaipur region; listed by Rajasthan Tourism as Jaisamand Lake.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Jaisamand Lake",
+          "description": "A large lake and visitor destination associated with the Salumbar-Udaipur region; listed by Rajasthan Tourism as Jaisamand Lake.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "sawai-madhopur",
+      "overview": "Sawai Madhopur is known for Ranthambore National Park and Ranthambore Fort, a UNESCO-listed component of the Hill Forts of Rajasthan.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 2013,
+          "period_label": "2013",
+          "title": "Hill Forts of Rajasthan inscribed on the UNESCO World Heritage List",
+          "description": "The six-fort serial World Heritage property includes the fort associated with this district. The inscription recognises the historic fortified seats of Rajput princely states and their architecture.",
+          "class": "verified_fact",
+          "src": [
+            "unesco_hillforts"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Ranthambore Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "Part of the UNESCO-listed Hill Forts of Rajasthan; UNESCO describes it as an example of a forest hill fort.",
+          "class": "verified_fact",
+          "src": [
+            "rj_tourism_index",
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "name": "Ranthambore National Park",
+          "kind": "other",
+          "built_period": null,
+          "description": "A major wildlife destination listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Ranthambore Fort",
+          "description": "Part of the UNESCO-listed Hill Forts of Rajasthan; UNESCO describes it as an example of a forest hill fort.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index",
+            "unesco_hillforts"
+          ]
+        },
+        {
+          "name": "Ranthambore National Park",
+          "description": "A major wildlife destination listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "sikar",
+      "overview": "Sikar is part of the Shekhawati region and is known for temples, forts, painted havelis and the Khatu Shyam Ji pilgrimage centre.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Khatu Shyam Ji Temple",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A major pilgrimage destination in the Sikar region listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Harshnath Temple",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A historic temple destination associated with the Sikar region.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Laxmangarh Fort",
+          "kind": "fort",
+          "built_period": null,
+          "description": "A fort listed in Rajasthan Tourism’s directory.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Khatu Shyam Ji Temple",
+          "description": "A major pilgrimage destination in the Sikar region listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Harshnath Temple",
+          "description": "A historic temple destination associated with the Sikar region.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Laxmangarh Fort",
+          "description": "A fort listed in Rajasthan Tourism’s directory.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "festival",
+          "title": "Khatu Shyam pilgrimage",
+          "description": "The Khatu Shyam Ji temple draws pilgrims and supports a major local religious-festival tradition.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "sirohi",
+      "overview": "Sirohi district includes Mount Abu, Rajasthan’s best-known hill station, and the Dilwara Jain temples, renowned for their marble architecture.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Mount Abu",
+          "kind": "other",
+          "built_period": null,
+          "description": "Rajasthan’s hill-station destination, listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Dilwara Jain Temples",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A renowned Jain temple complex at Mount Abu and a major heritage destination.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Mount Abu",
+          "description": "Rajasthan’s hill-station destination, listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Dilwara Jain Temples",
+          "description": "A renowned Jain temple complex at Mount Abu and a major heritage destination.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "tonk",
+      "overview": "Tonk is in eastern Rajasthan and is known for historic havelis, mosques, manuscripts and its distinctive Indo-Islamic architectural heritage.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Sunehri Kothi",
+          "kind": "building",
+          "built_period": null,
+          "description": "A historic building in Tonk listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Arabic and Persian Research Institute",
+          "kind": "building",
+          "built_period": null,
+          "description": "A research and manuscript institution listed among Tonk attractions by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Sunehri Kothi",
+          "description": "A historic building in Tonk listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Arabic and Persian Research Institute",
+          "description": "A research and manuscript institution listed among Tonk attractions by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "art",
+          "title": "Manuscript and literary heritage",
+          "description": "Tonk is known for collections and institutions connected with Arabic and Persian manuscripts and scholarship.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "rajasthan",
+      "slug": "udaipur",
+      "overview": "Udaipur, the historic centre of Mewar, is known for its lakes, palaces and hilltop landmarks, including the City Palace and Sajjangarh.",
+      "src": [
+        "rj_districts"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Udaipur City Palace",
+          "kind": "building",
+          "built_period": null,
+          "description": "A major palace complex overlooking Lake Pichola and listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Lake Pichola",
+          "kind": "other",
+          "built_period": null,
+          "description": "A historic lake central to Udaipur’s landscape and listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Sajjangarh (Monsoon Palace)",
+          "kind": "building",
+          "built_period": null,
+          "description": "A hilltop palace in Udaipur listed by Rajasthan Tourism.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Udaipur City Palace",
+          "description": "A major palace complex overlooking Lake Pichola and listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Lake Pichola",
+          "description": "A historic lake central to Udaipur’s landscape and listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        },
+        {
+          "name": "Sajjangarh (Monsoon Palace)",
+          "description": "A hilltop palace in Udaipur listed by Rajasthan Tourism.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "art",
+          "title": "Mewar miniature painting",
+          "description": "Udaipur is associated with the Mewar school of miniature painting and the courtly arts of the former Mewar state.",
+          "class": "interpretation",
+          "src": [
+            "rj_tourism_index"
+          ]
+        }
+      ],
+      "personalities": []
+    }
+  ]
+}

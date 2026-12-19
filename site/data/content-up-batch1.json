@@ -1,0 +1,1182 @@
+{
+  "sources": {
+    "pg_history": {
+      "title": "History",
+      "publisher": "District Pratapgarh, Government of Uttar Pradesh",
+      "url": "https://pratapgarh.nic.in/history/"
+    },
+    "pg_culture": {
+      "title": "Culture & Heritage",
+      "publisher": "District Pratapgarh, Government of Uttar Pradesh",
+      "url": "https://pratapgarh.nic.in/culture-heritage/"
+    },
+    "pg_wiki": {
+      "title": "Pratapgarh district, Uttar Pradesh",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Pratapgarh_district,_Uttar_Pradesh"
+    },
+    "pg_town": {
+      "title": "Pratapgarh, Uttar Pradesh",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Pratapgarh,_Uttar_Pradesh"
+    },
+    "pg_isd": {
+      "title": "District Level Information of Pratapgarh (Uttar Pradesh)",
+      "publisher": "IndiaStat",
+      "url": "https://www.indiastatdistricts.com/uttarpradesh/pratapgarh-district"
+    },
+    "pg_belha": {
+      "title": "Belha Devi Temple",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Belha_Devi_Temple"
+    },
+    "pg_akisan": {
+      "title": "Awadh Kisan Sabha and Peasant Mobilisation",
+      "publisher": "GKToday",
+      "url": "https://www.gktoday.in/awadh-kisan-sabha-and-peasant-mobilisation/"
+    },
+    "pg_ramchandra": {
+      "title": "Baba Ram Chandra",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Baba_Ram_Chandra"
+    },
+    "pg_babupatti": {
+      "title": "Babupatti",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Babupatti"
+    },
+    "pg_hrb": {
+      "title": "Harivansh Rai Bachchan",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Harivansh_Rai_Bachchan"
+    },
+    "pg_amla": {
+      "title": "Which Place Is Called Amla Capital Of India?",
+      "publisher": "MENAFN",
+      "url": "https://menafn.com/1111749638/Which-Place-Is-Called-Amla-Capital-Of-India-Know-This-Region-Famous-For-Indian-Gooseberry"
+    },
+    "pg_nativeplanet": {
+      "title": "Pratapgarh",
+      "publisher": "NativePlanet",
+      "url": "https://www.nativeplanet.com/pratapgarh"
+    },
+    "pg_mmt": {
+      "title": "Places to Visit in Pratapgarh",
+      "publisher": "MakeMyTrip",
+      "url": "https://www.makemytrip.com/tripideas/places/pratapgarh"
+    },
+    "bh_wiki": {
+      "title": "Bhadohi district",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Bhadohi_district"
+    },
+    "bh_dip": {
+      "title": "District Industrial Profile of Sant Ravidas Nagar (Bhadohi)",
+      "publisher": "MSME-DI Allahabad, Ministry of MSME, Government of India",
+      "url": "https://dcmsme.gov.in/dips/Distt.%20Industrial%20Profile%20of%20Bhadohi.pdf"
+    },
+    "bh_cgwb": {
+      "title": "Ground Water Brochure of Sant Ravidas Nagar District, U.P.",
+      "publisher": "Central Ground Water Board, Government of India",
+      "url": "https://cgwb.gov.in/old_website/District_Profile/UP/Sant%20Ravi%20Das%20Nagar.pdf"
+    },
+    "bh_zee": {
+      "title": "Bhadohi is now Sant Ravidas Nagar: Why has its name changed 5 times in 32 years?",
+      "publisher": "Zee News",
+      "url": "https://zeenews.india.com/india/bhadohi-is-now-sant-ravidas-nagar-why-has-its-name-changed-5-times-in-32-years-the-history-and-politics-behind-it-3074660.html"
+    },
+    "bh_maps": {
+      "title": "Sant Ravidas Nagar (Bhadohi) District Map",
+      "publisher": "Maps of India",
+      "url": "https://www.mapsofindia.com/maps/uttarpradesh/districts/santravinagar.htm"
+    },
+    "ag_nic": {
+      "title": "History",
+      "publisher": "District Agra, Government of Uttar Pradesh",
+      "url": "https://agra.nic.in/history/"
+    },
+    "ag_city": {
+      "title": "Agra",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Agra"
+    },
+    "ag_dist": {
+      "title": "Agra district",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Agra_district"
+    },
+    "ag_isd": {
+      "title": "District Level Information of Agra (Uttar Pradesh)",
+      "publisher": "IndiaStat",
+      "url": "https://www.indiastatdistricts.com/uttarpradesh/agra-district"
+    },
+    "ag_taj": {
+      "title": "Taj Mahal",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/252"
+    },
+    "ag_fort": {
+      "title": "Agra Fort",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/251"
+    },
+    "ag_pib": {
+      "title": "World Heritage Sites of India",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/apr/doc202241843001.pdf"
+    },
+    "ag_whs": {
+      "title": "List of World Heritage Sites in India",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India"
+    },
+    "ag_tajgov": {
+      "title": "All 3 UNESCO World Heritage Sites To See In Agra",
+      "publisher": "Taj Mahal official website, Government of India",
+      "url": "https://tajmahal.gov.in/uneso-world-heritage-site.aspx"
+    },
+    "ag_incred": {
+      "title": "Agra",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/agra"
+    },
+    "ag_mahotsav": {
+      "title": "Taj Mahotsav, Agra",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India",
+      "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/taj-mahotsav-agra"
+    },
+    "ag_smart": {
+      "title": "Facts & Figures",
+      "publisher": "Agra Smart City",
+      "url": "https://agrasmartcity.in/explore-agra/agra-profile/facts-figures/"
+    },
+    "ag_ghalib_e": {
+      "title": "Asadullah Khan Ghalib",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/history/asadullah-khan-ghalib"
+    },
+    "ag_ghalib_w": {
+      "title": "Mirza Ghalib",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Mirza_Ghalib"
+    },
+    "ag_millennium": {
+      "title": "A city of entrepreneurial excellence",
+      "publisher": "Millennium Post (IANS)",
+      "url": "https://www.millenniumpost.in/a-city-of-entrepreneurial-excellence-14570"
+    },
+    "ag_morung": {
+      "title": "Why no heritage city status to Agra?",
+      "publisher": "Morung Express",
+      "url": "https://morungexpress.com/why-no-heritage-city-status-to-agra"
+    },
+    "ag_fpj": {
+      "title": "Mirza Ghalib still homeless in his birth place",
+      "publisher": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/india/mirza-ghalib-still-homeless-in-his-birth-place"
+    }
+  },
+  "districts": [
+    {
+      "state_slug": "uttar-pradesh",
+      "slug": "pratapgarh",
+      "headquarters": "Pratapgarh (Bela Pratapgarh)",
+      "area_km2": 3730,
+      "population": 3209141,
+      "census_year": 2011,
+      "lat": 25.897,
+      "lng": 81.945,
+      "overview": "Pratapgarh is a district in the Prayagraj division of Uttar Pradesh, with its headquarters at Pratapgarh town, also called Bela Pratapgarh. The district was formed in 1858 and is named after a fort built by a local raja in the 17th century. The Sai river crosses it. It is known for the Belha Devi temple, for the Awadh Kisan Sabha farmers' organisation of 1920, for the poet Harivansh Rai Bachchan's ancestral village, and for amla (gooseberry) farming.",
+      "src": [
+        "pg_history",
+        "pg_wiki",
+        "pg_isd"
+      ],
+      "events": [
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Prehistoric (probably Neolithic)",
+          "title": "Neolithic remains found at Sarai Nahar in Kunda",
+          "description": "Archaeological exploration at Sarai Nahar in Kunda found human skeletons, animal bones and small stone tools, probably of the Neolithic age. The district's official history says it is the only site in the whole Ganga valley that has given a human skeleton of such an early age together with Stone Age tools.",
+          "class": "verified_fact",
+          "src": [
+            "pg_history"
+          ]
+        },
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Epic age (traditional belief)",
+          "title": "Local traditions link the district with the Ramayana and Mahabharata",
+          "description": "Travel guides repeat local belief that the Baba Bhayaharan Nath Dham Shiva linga was installed by Bhima after he killed the demon Bakasur, and that Lord Rama visited Ghushmeshwar Nath Dham. These are religious traditions, not proven history.",
+          "class": "legend",
+          "src": [
+            "pg_nativeplanet",
+            "pg_mmt"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1628,
+          "year_end": 1682,
+          "period_label": "1628 to 1682",
+          "title": "Raja Pratap Singh builds the fort that gives Pratapgarh its name",
+          "description": "Pratap Singh, a local raja who flourished between 1628 and 1682, made Rampur near the old town of Aror his headquarters and built a garh (fort) there, which he called Pratabgarh after himself. The area around the fort later became known as Pratapgarh. Some travel pages give the raja's name differently, so the official district account is followed here.",
+          "class": "verified_fact",
+          "src": [
+            "pg_history",
+            "pg_culture"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1858,
+          "year_end": 1858,
+          "period_label": "1858",
+          "title": "Pratapgarh district is constituted",
+          "description": "When the district was formed in 1858, its headquarters was set up at Bela, which came to be called Bela Pratapgarh. The name Bela was presumably taken from the Bela Bhawani temple on the bank of the Sai river.",
+          "class": "verified_fact",
+          "src": [
+            "pg_history"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1920,
+          "year_end": 1920,
+          "period_label": "October 1920",
+          "title": "Awadh Kisan Sabha is formed at Pratapgarh",
+          "description": "The Awadh Kisan Sabha was formed at Pratapgarh in October 1920 under Baba Ram Chandra, with Jawaharlal Nehru and others, to unite farmers against exploitation by taluqdars and landlords. One account says it opened more than 330 branches within a month.",
+          "class": "verified_fact",
+          "src": [
+            "pg_akisan",
+            "pg_ramchandra"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1929,
+          "year_end": 1929,
+          "period_label": "14 November 1929",
+          "title": "Mahatma Gandhi visits Pratapgarh",
+          "description": "Mahatma Gandhi visited the district on 14 November 1929 and addressed a crowd of about 5,000 people. Raja Awadhesh Singh of Kalakankar presented him with a purse of Rs 5,570.",
+          "class": "verified_fact",
+          "src": [
+            "pg_wiki"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Belha Devi Temple (Bela Bhawani)",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A temple of the goddess Belha, worshipped locally as Belha Mai, on the bank of the Sai river on the western side of the Prayagraj to Ayodhya road at Pratapgarh. The district's official history says the town name Bela was presumably taken from this temple.",
+          "class": "verified_fact",
+          "src": [
+            "pg_history",
+            "pg_culture",
+            "pg_belha"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Maa Barahi Devi Dham (Chauharjan Devi)",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A temple dedicated to the goddess Barahi in Pratapgarh district, also known as Chauharjan Devi.",
+          "class": "interpretation",
+          "src": [
+            "pg_wiki",
+            "pg_town"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Baba Bhayaharan Nath Dham",
+          "kind": "temple",
+          "built_period": null,
+          "description": "An old Shiva temple at Katra Gulab Singh on the bank of the Bakulahi river, listed among the district's main pilgrimage places by travel guides.",
+          "class": "interpretation",
+          "src": [
+            "pg_mmt",
+            "pg_nativeplanet"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Ghushmeshwar Nath Dham",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A Shiva temple at Ajhara in Lalganj, described by travel guides as an important religious site of the district.",
+          "class": "interpretation",
+          "src": [
+            "pg_mmt"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Kot (ruined Buddhist stupa)",
+          "kind": "archaeological_site",
+          "built_period": null,
+          "description": "A ruined mound called Kot on the left bank of the Sai river, which the district's official history describes as representing a Buddhist stupa. The date of the structure is not given.",
+          "class": "verified_fact",
+          "src": [
+            "pg_history"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Belha Devi Temple (Bela Bhawani)",
+          "description": "A temple of the goddess Belha, worshipped locally as Belha Mai, on the bank of the Sai river on the western side of the Prayagraj to Ayodhya road at Pratapgarh. The district's official history says the town name Bela was presumably taken from this temple.",
+          "best_time": "Navratri is the main festival at the temple",
+          "travel_info": "Pratapgarh is on the Prayagraj to Ayodhya road. The nearest airport is Prayagraj Airport, about 55 km from Pratapgarh town.",
+          "src": [
+            "pg_history",
+            "pg_culture",
+            "pg_belha"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Maa Barahi Devi Dham (Chauharjan Devi)",
+          "description": "A temple dedicated to the goddess Barahi in Pratapgarh district, also known as Chauharjan Devi.",
+          "best_time": null,
+          "travel_info": "Pratapgarh is on the Prayagraj to Ayodhya road. The nearest airport is Prayagraj Airport, about 55 km from Pratapgarh town.",
+          "src": [
+            "pg_wiki",
+            "pg_town"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Baba Bhayaharan Nath Dham",
+          "description": "An old Shiva temple at Katra Gulab Singh on the bank of the Bakulahi river, listed among the district's main pilgrimage places by travel guides.",
+          "best_time": null,
+          "travel_info": "Pratapgarh is on the Prayagraj to Ayodhya road. The nearest airport is Prayagraj Airport, about 55 km from Pratapgarh town.",
+          "src": [
+            "pg_mmt",
+            "pg_nativeplanet"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Ghushmeshwar Nath Dham",
+          "description": "A Shiva temple at Ajhara in Lalganj, described by travel guides as an important religious site of the district.",
+          "best_time": null,
+          "travel_info": "Pratapgarh is on the Prayagraj to Ayodhya road. The nearest airport is Prayagraj Airport, about 55 km from Pratapgarh town.",
+          "src": [
+            "pg_mmt"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Kot (ruined Buddhist stupa)",
+          "description": "A ruined mound called Kot on the left bank of the Sai river, which the district's official history describes as representing a Buddhist stupa. The date of the structure is not given.",
+          "best_time": null,
+          "travel_info": "Located on the left bank of the Sai river. Pratapgarh is on the Prayagraj to Ayodhya road. The nearest airport is Prayagraj Airport, about 55 km from Pratapgarh town.",
+          "src": [
+            "pg_history"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages",
+          "description": "At the 2011 Census, about 90.7% of people in the district gave Hindi as their first language, 6.0% Awadhi and 3.1% Urdu. Other compilations of the same census give slightly different shares.",
+          "class": "verified_fact",
+          "src": [
+            "pg_wiki",
+            "pg_isd"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Navratri at Belha Devi Temple",
+          "description": "Navratri is the main festival listed for the Belha Devi temple at Pratapgarh, where the goddess is worshipped as Belha Mai.",
+          "class": "interpretation",
+          "src": [
+            "pg_belha",
+            "pg_culture"
+          ]
+        },
+        {
+          "topic": "industry",
+          "title": "Agriculture and amla (gooseberry)",
+          "description": "The district's economy depends mainly on agriculture. Pratapgarh is popularly called the amla capital of India, and Uttar Pradesh is reported to supply about 60 percent of the country's amla, with Pratapgarh a main production centre.",
+          "class": "interpretation",
+          "src": [
+            "pg_isd",
+            "pg_amla"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Ganga river dolphins",
+          "description": "Wikipedia notes that Ganga river dolphins live in the district's rivers.",
+          "class": "interpretation",
+          "src": [
+            "pg_wiki"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Why the town is called Bela Pratapgarh",
+          "description": "The district headquarters has a double name: Pratapgarh from the 17th century fort, and Bela from the Bela Bhawani temple on the Sai river.",
+          "class": "verified_fact",
+          "src": [
+            "pg_history"
+          ]
+        }
+      ],
+      "personalities": [
+        {
+          "name": "Harivansh Rai Bachchan",
+          "category": "Hindi poet and writer",
+          "birth_year": 1907,
+          "death_year": 2003,
+          "summary": "Born at Babupatti in Pratapgarh district. He is best known for Madhushala and received the Padma Bhushan in 1976. He was the father of the actor Amitabh Bachchan.",
+          "class": "verified_fact",
+          "src": [
+            "pg_hrb",
+            "pg_babupatti"
+          ]
+        },
+        {
+          "name": "Baba Ram Chandra",
+          "category": "Peasant leader of Awadh",
+          "birth_year": null,
+          "death_year": 1950,
+          "summary": "Organised the farmers of Awadh against landlord abuses in the 1920s and 1930s. Kisan Sabha meetings in which he took part were held at Rure village in Pratapgarh in 1919 and 1920. His birth year is given as 1864 or 1875 in different sources.",
+          "class": "verified_fact",
+          "src": [
+            "pg_ramchandra",
+            "pg_akisan"
+          ]
+        },
+        {
+          "name": "Raja Pratap Singh",
+          "category": "Local raja, builder of the Pratapgarh fort",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "A raja of the locality who flourished between 1628 and 1682. He built a fort at Rampur near Aror and named it Pratapgarh after himself.",
+          "class": "verified_fact",
+          "src": [
+            "pg_history",
+            "pg_culture"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "uttar-pradesh",
+      "slug": "bhadohi",
+      "headquarters": "Gyanpur",
+      "area_km2": 1015,
+      "population": 1578213,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Bhadohi, also called Sant Ravidas Nagar, is the smallest district of Uttar Pradesh by area. It was created on 30 June 1994 from Varanasi district and lies between Prayagraj and Varanasi, with the Ganga along its south-western border. Its headquarters is Gyanpur. It is known as the Carpet City of India, and its handmade carpets carry a Geographical Indication tag.",
+      "src": [
+        "bh_wiki",
+        "bh_cgwb",
+        "bh_dip"
+      ],
+      "events": [
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Epic age (traditional belief)",
+          "title": "Tradition places the Pandavas at Semradhnath",
+          "description": "According to the Mahabharata, the Pandavas escaped from Lakshagrah through a tunnel and took shelter at a place called Semradhnath in this region. This is a religious tradition, not documented history.",
+          "class": "legend",
+          "src": [
+            "bh_wiki"
+          ]
+        },
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Epic age (traditional belief)",
+          "title": "Tradition places Sita and Lav-Kush at Sitamarhi",
+          "description": "Local belief holds that Sita lived in Maharshi Valmiki's ashram here after being abandoned, that Lav and Kush were born in it, and that Sita finally went into the lap of the earth. This is a religious tradition, not documented history.",
+          "class": "legend",
+          "src": [
+            "bh_wiki"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Early medieval to 15th century",
+          "title": "Bhar rulers, then Monas Rajputs",
+          "description": "The name Bhadohi is said to come from the Bhar rulers who had Bhadohi as their capital; ruined mounds and old tanks named after the Bhars are said to survive. By the 15th century the Bhars were overpowered by the Monas Rajputs under Sagar Rai. The Bhar origin of the name is a supposition.",
+          "class": "interpretation",
+          "src": [
+            "bh_wiki"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1556,
+          "year_end": 1605,
+          "period_label": "Akbar's reign (1556 to 1605)",
+          "title": "Bhadohi becomes a dastur of the Allahabad sarkar",
+          "description": "Under the Mughal emperor Akbar, Bhadohi was made a dastur (revenue division) and included in the sarkar of Allahabad.",
+          "class": "verified_fact",
+          "src": [
+            "bh_wiki"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "16th century (Akbar's reign)",
+          "title": "Carpet weaving begins in the Bhadohi and Mirzapur region",
+          "description": "Carpet weaving in the Bhadohi and Mirzapur region is traced back to the 16th century under Akbar. A local belief says Iranian master weavers stopped at Madhosingh village near Khamaria and set up looms there.",
+          "class": "interpretation",
+          "src": [
+            "bh_wiki"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1770,
+          "year_end": 1770,
+          "period_label": "c. 1750 to 1770",
+          "title": "The pargana passes to the Raja of Benares",
+          "description": "Around 1750, because of unpaid land revenue, Raja Pratap Singh of Pratapgarh handed the whole pargana to Balwant Singh of Benares. Balwant Singh later received it directly under a sanad from Nawab Shuja-ud-Daula of Awadh in 1770.",
+          "class": "verified_fact",
+          "src": [
+            "bh_wiki"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1911,
+          "year_end": 1911,
+          "period_label": "1911 to 1947",
+          "title": "Bhadohi comes under the princely state of Benares",
+          "description": "In 1911 Bhadohi came under Maharaja Prabhu Narayan Singh, the first Maharaja of the newly created princely state of Benares, and remained with Benares until 1947.",
+          "class": "verified_fact",
+          "src": [
+            "bh_wiki"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1994,
+          "year_end": 1994,
+          "period_label": "30 June 1994",
+          "title": "Bhadohi is created as a district",
+          "description": "Bhadohi was carved out of Varanasi district on 30 June 1994 as the 65th district of Uttar Pradesh.",
+          "class": "verified_fact",
+          "src": [
+            "bh_wiki",
+            "bh_dip"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2010,
+          "year_end": 2010,
+          "period_label": "2010",
+          "title": "Bhadohi carpets get a Geographical Indication tag",
+          "description": "In 2010 the carpets of the region received a Geographical Indication tag, so that carpets made in nine districts including Bhadohi can be sold as handmade carpet of Bhadohi.",
+          "class": "verified_fact",
+          "src": [
+            "bh_wiki"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Sita Samahit Sthal (Sitamarhi)",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A temple place where local tradition says Sita lived in Valmiki's ashram and finally went into the earth. The district's travel listings name Sitamarhi as its main historical and tourist place.",
+          "class": "legend",
+          "src": [
+            "bh_wiki",
+            "bh_maps"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Semradhnath Mahadev Dham",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A temple place where, according to the Mahabharata tradition recorded in the district profile, the Pandavas took shelter after escaping from Lakshagrah through a tunnel.",
+          "class": "legend",
+          "src": [
+            "bh_wiki"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Ghopaila Devi Temple, Gyanpur",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A temple of the goddess Ghopaila Devi at Gyanpur, the district headquarters, listed among the district's important temples.",
+          "class": "interpretation",
+          "src": [
+            "bh_wiki"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Baba Gangeshwarnath Dham",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A Shiva temple at Itahara Uparwar village, listed among the notable temples of the district.",
+          "class": "interpretation",
+          "src": [
+            "bh_wiki"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Bhoganw and Rampur Ghats",
+          "kind": "other",
+          "built_period": null,
+          "description": "Bhoganw and Rampur are named as the well-known ghats of the district.",
+          "class": "interpretation",
+          "src": [
+            "bh_wiki"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Sita Samahit Sthal (Sitamarhi)",
+          "description": "A temple place where local tradition says Sita lived in Valmiki's ashram and finally went into the earth. The district's travel listings name Sitamarhi as its main historical and tourist place.",
+          "best_time": null,
+          "travel_info": "Bhadohi lies between Prayagraj and Varanasi. The state capital Lucknow is about 234 km away.",
+          "src": [
+            "bh_wiki",
+            "bh_maps"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Semradhnath Mahadev Dham",
+          "description": "A temple place where, according to the Mahabharata tradition recorded in the district profile, the Pandavas took shelter after escaping from Lakshagrah through a tunnel.",
+          "best_time": null,
+          "travel_info": "Bhadohi lies between Prayagraj and Varanasi. The state capital Lucknow is about 234 km away.",
+          "src": [
+            "bh_wiki"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Ghopaila Devi Temple, Gyanpur",
+          "description": "A temple of the goddess Ghopaila Devi at Gyanpur, the district headquarters, listed among the district's important temples.",
+          "best_time": null,
+          "travel_info": "Bhadohi lies between Prayagraj and Varanasi. The state capital Lucknow is about 234 km away.",
+          "src": [
+            "bh_wiki"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Baba Gangeshwarnath Dham",
+          "description": "A Shiva temple at Itahara Uparwar village, listed among the notable temples of the district.",
+          "best_time": null,
+          "travel_info": "Bhadohi lies between Prayagraj and Varanasi. The state capital Lucknow is about 234 km away.",
+          "src": [
+            "bh_wiki"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Bhoganw and Rampur Ghats",
+          "description": "Bhoganw and Rampur are named as the well-known ghats of the district.",
+          "best_time": null,
+          "travel_info": "Bhadohi lies between Prayagraj and Varanasi. The state capital Lucknow is about 234 km away.",
+          "src": [
+            "bh_wiki"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [
+        {
+          "topic": "industry",
+          "title": "Hand-knotted carpet industry",
+          "description": "Bhadohi is known as the Carpet City of India and is described as the largest hand-knotted carpet weaving hub in South Asia. The industry mainly serves export markets, and many rural artisans work in it.",
+          "class": "verified_fact",
+          "src": [
+            "bh_dip",
+            "bh_wiki"
+          ]
+        },
+        {
+          "topic": "art",
+          "title": "Types of Bhadohi carpets",
+          "description": "Carpets made in Bhadohi include cotton dhurries, Chhapra Mir carpets, Abusan, Persian, Loribaft and Indo Gabbeh, as well as Nepalese style and shaggy carpets in different qualities.",
+          "class": "interpretation",
+          "src": [
+            "bh_wiki"
+          ]
+        },
+        {
+          "topic": "language",
+          "title": "Languages",
+          "description": "At the 2011 Census, about 66.4% of people gave Hindi as their first language, 18.3% Bhojpuri, 13.0% Awadhi and 2.2% Urdu. The mix varies by tehsil: Bhojpuri is much stronger in Aurai tehsil.",
+          "class": "verified_fact",
+          "src": [
+            "bh_wiki"
+          ]
+        },
+        {
+          "topic": "custom",
+          "title": "Sant Ravidas and the district name",
+          "description": "The district takes the name Sant Ravidas Nagar from the saint-poet Ravidas, also called Raidas, and the region is linked with him. He founded the Raidasi Sampradaya.",
+          "class": "interpretation",
+          "src": [
+            "bh_wiki"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Smallest district of Uttar Pradesh",
+          "description": "Bhadohi is the smallest district of Uttar Pradesh by area, which the official industrial profile puts at about 1,056 square km. The groundwater brochure of the Central Ground Water Board gives 1,015 square km.",
+          "class": "verified_fact",
+          "src": [
+            "bh_dip",
+            "bh_cgwb"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "A district with many names",
+          "description": "The district has been renamed several times between Bhadohi and Sant Ravidas Nagar. A news report in October 2026 said its name had changed five times in 32 years.",
+          "class": "verified_fact",
+          "src": [
+            "bh_zee",
+            "bh_wiki"
+          ]
+        }
+      ],
+      "personalities": [
+        {
+          "name": "Sant Ravidas (Raidas)",
+          "category": "Saint-poet and founder of the Raidasi Sampradaya",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "One of the twelve pupils of Saint Ramananda and a devotee of the formless (nirguna) Brahma. He treated Hindus and Muslims alike and founded the Raidasi Sampradaya. The district is named after him. His dates are not given in the sources used here.",
+          "class": "interpretation",
+          "src": [
+            "bh_wiki"
+          ]
+        },
+        {
+          "name": "Yashasvi Jaiswal",
+          "category": "Cricketer",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Listed among the notable people connected with Bhadohi district.",
+          "class": "interpretation",
+          "src": [
+            "bh_wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "uttar-pradesh",
+      "slug": "agra",
+      "headquarters": "Agra",
+      "area_km2": 4027,
+      "population": 4418797,
+      "census_year": 2011,
+      "lat": 27.18,
+      "lng": 78.02,
+      "overview": "Agra is a district and divisional centre of western Uttar Pradesh on the Yamuna river, about 230 km south-east of Delhi. It was the capital of the Mughal Empire under Babur, Humayun, Akbar, Jahangir and Shah Jahan, and was then called Akbarabad. It has three UNESCO World Heritage Sites: the Taj Mahal, Agra Fort and Fatehpur Sikri. It is also known for leather footwear, petha sweets and the Urdu poets who lived here.",
+      "src": [
+        "ag_city",
+        "ag_dist",
+        "ag_isd"
+      ],
+      "events": [
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Ancient (traditional belief)",
+          "title": "Agra's ancient identity in legend",
+          "description": "Accounts of Agra's history say an ancient city on the east bank of the Yamuna is lost in the legends of Krishna and the Mahabharata. The district website says it is generally accepted that Agra was an ancient city from Mahabharata times, even though Sikandar Lodi is credited with founding it in 1504.",
+          "class": "legend",
+          "src": [
+            "ag_nic",
+            "ag_city"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1504,
+          "year_end": 1505,
+          "period_label": "1504 to 1505",
+          "title": "Sikandar Lodi rebuilds Agra and makes it his seat of government",
+          "description": "Sultan Sikandar Lodi (reigned 1489 to 1517) rebuilt Agra in 1504 to 1505 and made it the seat of his government. The district website dates the founding of the city to 1504.",
+          "class": "verified_fact",
+          "src": [
+            "ag_nic",
+            "ag_city"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1526,
+          "year_end": 1526,
+          "period_label": "1526",
+          "title": "Babur defeats Ibrahim Lodi",
+          "description": "Ibrahim Lodi, who ruled his sultanate from Agra after 1517, was defeated and killed by the Mughal emperor Babur at the First Battle of Panipat in 1526. Agra then became the foremost city of the Mughal Empire.",
+          "class": "verified_fact",
+          "src": [
+            "ag_city"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1558,
+          "year_end": 1558,
+          "period_label": "1558",
+          "title": "Akbar founds the modern city on the right bank",
+          "description": "Agra has two histories. The older city lay on the east bank of the Yamuna, and the modern city was founded by Akbar in 1558 on the right bank of the river.",
+          "class": "verified_fact",
+          "src": [
+            "ag_city"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1565,
+          "year_end": 1575,
+          "period_label": "1565 to 1575",
+          "title": "Akbar builds Agra Fort",
+          "description": "Akbar built Agra Fort on the site of an earlier castle between about 1565 and 1575. His grandson Shah Jahan later added many of the marble buildings.",
+          "class": "verified_fact",
+          "src": [
+            "ag_fort",
+            "ag_pib"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1571,
+          "year_end": 1585,
+          "period_label": "c. 1571 to 1585",
+          "title": "Fatehpur Sikri serves as the Mughal capital",
+          "description": "Akbar built the city of Fatehpur Sikri near Agra, which served as the Mughal capital for about a decade until the capital moved to Lahore in 1585.",
+          "class": "verified_fact",
+          "src": [
+            "ag_whs",
+            "ag_pib"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1631,
+          "year_end": 1648,
+          "period_label": "1631 to 1648",
+          "title": "Shah Jahan builds the Taj Mahal",
+          "description": "Shah Jahan ordered the Taj Mahal in 1631 after the death of his wife Mumtaz Mahal. UNESCO gives 1631 to 1648 for its construction, while some accounts count work on the wider complex up to 1653.",
+          "class": "verified_fact",
+          "src": [
+            "ag_taj",
+            "ag_pib"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1658,
+          "year_end": 1658,
+          "period_label": "1658 (sources differ)",
+          "title": "The Mughal court leaves Agra",
+          "description": "Agra was the capital of the Mughal Empire until 1658, when Aurangzeb shifted the court to Delhi. The district website gives a different date and place for the shift, so the exact detail is uncertain.",
+          "class": "interpretation",
+          "src": [
+            "ag_city",
+            "ag_nic"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1823,
+          "year_end": 1823,
+          "period_label": "1823",
+          "title": "Agra College is established",
+          "description": "Agra College, one of the oldest colleges in India, was established in 1823.",
+          "class": "verified_fact",
+          "src": [
+            "ag_isd"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1983,
+          "year_end": 1983,
+          "period_label": "1983",
+          "title": "Taj Mahal and Agra Fort are listed by UNESCO",
+          "description": "The Taj Mahal and Agra Fort were inscribed on the UNESCO World Heritage List in 1983. Agra Fort was the first Indian site to be listed. Fatehpur Sikri followed in 1986.",
+          "class": "verified_fact",
+          "src": [
+            "ag_pib",
+            "ag_fort",
+            "ag_taj"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1992,
+          "year_end": 1992,
+          "period_label": "1992",
+          "title": "Taj Mahotsav begins",
+          "description": "The Taj Mahotsav, a ten-day arts and crafts festival held every February near the Taj Mahal, has been held since 1992.",
+          "class": "verified_fact",
+          "src": [
+            "ag_mahotsav"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Taj Mahal",
+          "kind": "building",
+          "built_period": "1631/32 to 1648 (some accounts give 1653 for the whole complex)",
+          "description": "A white marble mausoleum built on the right bank of the Yamuna by the Mughal emperor Shah Jahan in memory of his wife Mumtaz Mahal, who died in 1631. It stands in a garden of about 17 hectares. UNESCO inscribed it in 1983 as the jewel of Islamic art in India.",
+          "class": "verified_fact",
+          "src": [
+            "ag_taj",
+            "ag_pib"
+          ],
+          "lat": 27.17417,
+          "lng": 78.04222
+        },
+        {
+          "name": "Agra Fort",
+          "kind": "fort",
+          "built_period": "Begun 1565 under Akbar; later additions by Shah Jahan",
+          "description": "The Red Fort of Agra, begun by Akbar in 1565 on the site of an earlier castle, with many later buildings added by Shah Jahan. It holds palaces such as the Jahangiri Mahal and Khas Mahal, audience halls such as the Diwan-i-Khas, and two mosques. It is about 2.5 km from the Taj Mahal and was inscribed by UNESCO in 1983, the first Indian site to be listed.",
+          "class": "verified_fact",
+          "src": [
+            "ag_fort",
+            "ag_pib"
+          ],
+          "lat": 27.18333,
+          "lng": 78.03333
+        },
+        {
+          "name": "Fatehpur Sikri",
+          "kind": "archaeological_site",
+          "built_period": "From about 1571 under Akbar",
+          "description": "A planned city built by Akbar in the second half of the 16th century. It served as the Mughal capital for about a decade until the capital moved to Lahore in 1585. UNESCO inscribed it in 1986.",
+          "class": "verified_fact",
+          "src": [
+            "ag_whs",
+            "ag_pib",
+            "ag_tajgov"
+          ],
+          "lat": 27.09444,
+          "lng": 77.66417
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Taj Mahal",
+          "description": "A white marble mausoleum built on the right bank of the Yamuna by the Mughal emperor Shah Jahan in memory of his wife Mumtaz Mahal, who died in 1631. It stands in a garden of about 17 hectares. UNESCO inscribed it in 1983 as the jewel of Islamic art in India.",
+          "best_time": null,
+          "travel_info": "Agra is about 230 km south-east of Delhi. Nearest airport: Kheria Airport, Agra. Main railway stations: Agra Cantonment, Agra Fort, Raja Ki Mandi and Idgah.",
+          "src": [
+            "ag_taj",
+            "ag_pib"
+          ],
+          "lat": 27.17417,
+          "lng": 78.04222
+        },
+        {
+          "name": "Agra Fort",
+          "description": "The Red Fort of Agra, begun by Akbar in 1565 on the site of an earlier castle, with many later buildings added by Shah Jahan. It holds palaces such as the Jahangiri Mahal and Khas Mahal, audience halls such as the Diwan-i-Khas, and two mosques. It is about 2.5 km from the Taj Mahal and was inscribed by UNESCO in 1983, the first Indian site to be listed.",
+          "best_time": null,
+          "travel_info": "Agra is about 230 km south-east of Delhi. Nearest airport: Kheria Airport, Agra. Main railway stations: Agra Cantonment, Agra Fort, Raja Ki Mandi and Idgah.",
+          "src": [
+            "ag_fort",
+            "ag_pib"
+          ],
+          "lat": 27.18333,
+          "lng": 78.03333
+        },
+        {
+          "name": "Fatehpur Sikri",
+          "description": "A planned city built by Akbar in the second half of the 16th century. It served as the Mughal capital for about a decade until the capital moved to Lahore in 1585. UNESCO inscribed it in 1986.",
+          "best_time": null,
+          "travel_info": "Agra is about 230 km south-east of Delhi. Nearest airport: Kheria Airport, Agra. Main railway stations: Agra Cantonment, Agra Fort, Raja Ki Mandi and Idgah.",
+          "src": [
+            "ag_whs",
+            "ag_pib",
+            "ag_tajgov"
+          ],
+          "lat": 27.09444,
+          "lng": 77.66417
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages",
+          "description": "At the 2011 Census, about 97.4% of people gave Hindi as their first language and 1.3% Braj Bhasha. Braj Bhasha is the traditional language of the Braj region centred on Mathura and Agra.",
+          "class": "verified_fact",
+          "src": [
+            "ag_dist",
+            "ag_isd"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Taj Mahotsav",
+          "description": "Every February Agra hosts the Taj Mahotsav, a ten-day festival of arts, crafts, music and food near the eastern gate of the Taj Mahal. It has been held since 1992.",
+          "class": "verified_fact",
+          "src": [
+            "ag_mahotsav",
+            "ag_incred"
+          ]
+        },
+        {
+          "topic": "cuisine",
+          "title": "Petha",
+          "description": "Petha is a soft, translucent sweet closely identified with Agra and said to have started in Mughal kitchens. A popular story says the workers of the Taj Mahal ate it for energy in summer; that story is local legend.",
+          "class": "interpretation",
+          "src": [
+            "ag_smart",
+            "ag_millennium"
+          ]
+        },
+        {
+          "topic": "industry",
+          "title": "Leather footwear and other crafts",
+          "description": "Agra is known for iron foundries, glassware, leather shoes, petha and handicrafts. Raw materials for most of these industries are not available locally.",
+          "class": "interpretation",
+          "src": [
+            "ag_millennium",
+            "ag_incred"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Home of Urdu poets",
+          "description": "Agra nurtured three leading Urdu poets: Mirza Ghalib, Mir Taqi Mir and Nazir Akbarabadi.",
+          "class": "interpretation",
+          "src": [
+            "ag_morung"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Colours of the Taj Mahal",
+          "description": "Agra's city profile notes that the Taj Mahal looks pink in the morning, white during the day and golden in moonlight.",
+          "class": "interpretation",
+          "src": [
+            "ag_smart"
+          ]
+        }
+      ],
+      "personalities": [
+        {
+          "name": "Mirza Ghalib",
+          "category": "Urdu and Persian poet",
+          "birth_year": 1797,
+          "death_year": 1869,
+          "summary": "Born at Kala Mahal in Agra on 27 December 1797. He moved to Delhi, where his poetry flourished, and Emperor Bahadur Shah Zafar gave him the title Dabir-ul-Mulk in 1850. He died on 15 February 1869.",
+          "class": "verified_fact",
+          "src": [
+            "ag_ghalib_e",
+            "ag_ghalib_w",
+            "ag_smart"
+          ]
+        },
+        {
+          "name": "Nazir Akbarabadi",
+          "category": "Urdu poet of the people",
+          "birth_year": 1740,
+          "death_year": 1830,
+          "summary": "Known as Akbarabadi after Akbarabad, the Mughal-era name of Agra, where he spent most of his life. Some sources give slightly different dates.",
+          "class": "interpretation",
+          "src": [
+            "ag_fpj",
+            "ag_morung"
+          ]
+        },
+        {
+          "name": "Shah Jahan",
+          "category": "Mughal emperor who built the Taj Mahal",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Ordered the Taj Mahal after the death of Mumtaz Mahal in 1631 and added marble palaces to Agra Fort. He is credited with giving the city the name Akbarabad in honour of his grandfather Akbar.",
+          "class": "verified_fact",
+          "src": [
+            "ag_taj",
+            "ag_city"
+          ]
+        },
+        {
+          "name": "Akbar",
+          "category": "Mughal emperor",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Founded the modern city of Agra on the right bank of the Yamuna in 1558, began Agra Fort in 1565 and built Fatehpur Sikri.",
+          "class": "verified_fact",
+          "src": [
+            "ag_city",
+            "ag_fort"
+          ]
+        },
+        {
+          "name": "Sikandar Lodi",
+          "category": "Sultan of Delhi",
+          "birth_year": null,
+          "death_year": 1517,
+          "summary": "Reigned from 1489 to 1517. He rebuilt Agra in 1504 to 1505 and made it the seat of his government.",
+          "class": "verified_fact",
+          "src": [
+            "ag_city",
+            "ag_nic"
+          ]
+        }
+      ]
+    }
+  ]
+}

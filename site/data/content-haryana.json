@@ -1,0 +1,2350 @@
+{
+  "sources": {
+    "hr_districts": {
+      "title": "Districts of Haryana",
+      "publisher": "Government of Haryana",
+      "url": "https://www.haryana.gov.in/districts/"
+    },
+    "hr_tourism": {
+      "title": "Destinations and Haryana tourism information",
+      "publisher": "Haryana Tourism, Government of Haryana",
+      "url": "https://haryanatourism.gov.in/destinations/"
+    },
+    "hr_archaeology": {
+      "title": "Sites and Monuments",
+      "publisher": "Directorate of Archaeology & Museums, Government of Haryana",
+      "url": "https://www.archaeology.haryana.gov.in/sites-and-monuments"
+    },
+    "hr_stats": {
+      "title": "Statistical Abstract of Haryana 2024-25",
+      "publisher": "Department of Economic and Statistical Affairs, Government of Haryana",
+      "url": "https://cdnbbsr.s3waas.gov.in/s32b0f658cbffd284984fb11d90254081f/uploads/2026/03/sa.pdf"
+    },
+    "faridabad_about": {
+      "title": "About District",
+      "publisher": "District Faridabad, Government of Haryana",
+      "url": "https://faridabad.nic.in/about-district/"
+    },
+    "faridabad_history": {
+      "title": "History",
+      "publisher": "District Faridabad, Government of Haryana",
+      "url": "https://faridabad.nic.in/history/"
+    },
+    "faridabad_tourism": {
+      "title": "Tourism",
+      "publisher": "District Faridabad, Government of Haryana",
+      "url": "https://faridabad.nic.in/tourism/"
+    },
+    "faridabad_plan": {
+      "title": "District Faridabad Disaster Management Plan 2026",
+      "publisher": "District Administration Faridabad / Government of Haryana",
+      "url": "https://cdn.s3waas.gov.in/s305049e90fa4f5039a8cadc6acbb4b2cc/uploads/2026/02/17719107421418.pdf"
+    },
+    "hansi_about": {
+      "title": "About District Hansi",
+      "publisher": "District Hansi, Government of Haryana",
+      "url": "https://hansi.haryana.gov.in/about-district/"
+    },
+    "hansi_home": {
+      "title": "District Hansi official portal",
+      "publisher": "District Administration Hansi, Government of Haryana",
+      "url": "https://hansi.haryana.gov.in/"
+    },
+    "district_ambala": {
+      "title": "District Ambala official portal",
+      "publisher": "District Administration Ambala, Government of Haryana",
+      "url": "https://ambala.gov.in/"
+    },
+    "district_bhiwani": {
+      "title": "District Bhiwani official portal",
+      "publisher": "District Administration Bhiwani, Government of Haryana",
+      "url": "https://bhiwani.gov.in/"
+    },
+    "district_charkhi-dadri": {
+      "title": "District Charkhi Dadri official portal",
+      "publisher": "District Administration Charkhi Dadri, Government of Haryana",
+      "url": "https://charkhidadri.gov.in/"
+    },
+    "district_faridabad": {
+      "title": "District Faridabad official portal",
+      "publisher": "District Administration Faridabad, Government of Haryana",
+      "url": "https://faridabad.nic.in/"
+    },
+    "district_fatehabad": {
+      "title": "District Fatehabad official portal",
+      "publisher": "District Administration Fatehabad, Government of Haryana",
+      "url": "https://fatehabad.gov.in/"
+    },
+    "district_gurugram": {
+      "title": "District Gurugram official portal",
+      "publisher": "District Administration Gurugram, Government of Haryana",
+      "url": "https://gurugram.gov.in/"
+    },
+    "district_hansi": {
+      "title": "District Hansi official portal",
+      "publisher": "District Administration Hansi, Government of Haryana",
+      "url": "https://hansi.haryana.gov.in/"
+    },
+    "district_hisar": {
+      "title": "District Hisar official portal",
+      "publisher": "District Administration Hisar, Government of Haryana",
+      "url": "https://hisar.gov.in/"
+    },
+    "district_jhajjar": {
+      "title": "District Jhajjar official portal",
+      "publisher": "District Administration Jhajjar, Government of Haryana",
+      "url": "https://jhajjar.nic.in/"
+    },
+    "district_jind": {
+      "title": "District Jind official portal",
+      "publisher": "District Administration Jind, Government of Haryana",
+      "url": "https://jind.gov.in/"
+    },
+    "district_kaithal": {
+      "title": "District Kaithal official portal",
+      "publisher": "District Administration Kaithal, Government of Haryana",
+      "url": "https://kaithal.gov.in/"
+    },
+    "district_karnal": {
+      "title": "District Karnal official portal",
+      "publisher": "District Administration Karnal, Government of Haryana",
+      "url": "https://karnal.gov.in/"
+    },
+    "district_kurukshetra": {
+      "title": "District Kurukshetra official portal",
+      "publisher": "District Administration Kurukshetra, Government of Haryana",
+      "url": "https://kurukshetra.gov.in/"
+    },
+    "district_mahendragarh": {
+      "title": "District Mahendragarh official portal",
+      "publisher": "District Administration Mahendragarh, Government of Haryana",
+      "url": "https://mahendragarh.gov.in/"
+    },
+    "district_nuh": {
+      "title": "District Nuh official portal",
+      "publisher": "District Administration Nuh, Government of Haryana",
+      "url": "https://nuh.gov.in/"
+    },
+    "district_palwal": {
+      "title": "District Palwal official portal",
+      "publisher": "District Administration Palwal, Government of Haryana",
+      "url": "https://palwal.gov.in/"
+    },
+    "district_panchkula": {
+      "title": "District Panchkula official portal",
+      "publisher": "District Administration Panchkula, Government of Haryana",
+      "url": "https://panchkula.nic.in/"
+    },
+    "district_panipat": {
+      "title": "District Panipat official portal",
+      "publisher": "District Administration Panipat, Government of Haryana",
+      "url": "https://panipat.gov.in/"
+    },
+    "district_rewari": {
+      "title": "District Rewari official portal",
+      "publisher": "District Administration Rewari, Government of Haryana",
+      "url": "https://rewari.gov.in/"
+    },
+    "district_rohtak": {
+      "title": "District Rohtak official portal",
+      "publisher": "District Administration Rohtak, Government of Haryana",
+      "url": "https://rohtak.gov.in/"
+    },
+    "district_sirsa": {
+      "title": "District Sirsa official portal",
+      "publisher": "District Administration Sirsa, Government of Haryana",
+      "url": "https://sirsa.gov.in/"
+    },
+    "district_sonipat": {
+      "title": "District Sonipat official portal",
+      "publisher": "District Administration Sonipat, Government of Haryana",
+      "url": "https://sonipat.nic.in/"
+    },
+    "district_yamunanagar": {
+      "title": "District Yamunanagar official portal",
+      "publisher": "District Administration Yamunanagar, Government of Haryana",
+      "url": "https://yamunanagar.nic.in/"
+    },
+    "hr_list": {
+      "title": "List of districts of Haryana",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Haryana"
+    },
+    "hansi_wiki": {
+      "title": "Hansi district",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Hansi_district"
+    },
+    "pn_wiki": {
+      "title": "Panipat",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Panipat"
+    },
+    "pn_incred": {
+      "title": "Panipat",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India",
+      "url": "https://www.incredibleindia.gov.in/en/haryana/panipat"
+    },
+    "pn_kabuli": {
+      "title": "Babur's Kabuli Bagh Mosque bears scars of time",
+      "publisher": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/haryana/baburs-kabuli-bagh-mosque-bears-scars-of-time/"
+    },
+    "pn_salarganj": {
+      "title": "Encroachment, neglect threaten Panipat's historic Salarganj Gate",
+      "publisher": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/haryana/encroachment-neglect-threaten-panipats-historic-salarganj-gate/"
+    },
+    "pn_etched": {
+      "title": "Etched in stone memory of First Battle of Panipat slowly withering away",
+      "publisher": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/haryana/etched-in-stone-memory-of-first-battle-of-panipat-slowly-withering-away/"
+    },
+    "pn_shaurya": {
+      "title": "Shaurya Memorial to be built on 23 acres adjoining Kala Amb site",
+      "publisher": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/haryana/shaurya-memorial-to-be-built-on-23-acres-adjoining-kala-amb-site/"
+    },
+    "ku_tourism": {
+      "title": "Kurukshetra",
+      "publisher": "Haryana Tourism, Government of Haryana",
+      "url": "https://haryanatourism.gov.in/destinations/kurukshetra/"
+    },
+    "ku_incred": {
+      "title": "Kurukshetra",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India",
+      "url": "https://www.incredibleindia.gov.in/en/haryana/kurukshetra"
+    },
+    "ku_incred2": {
+      "title": "Kurukshetra: exploring the religious and heritage sites",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India",
+      "url": "https://www.incredibleindia.gov.in/en/haryana/kurukshetra/kurukshetra-exploring-the-religious-and-heritage-sites"
+    },
+    "ku_wiki": {
+      "title": "Kurukshetra",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Kurukshetra"
+    },
+    "ku_thanesar": {
+      "title": "Thanesar",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Thanesar"
+    },
+    "ku_brahma": {
+      "title": "Brahma Sarovar",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Brahma_Sarovar"
+    }
+  },
+  "districts": [
+    {
+      "state_slug": "haryana",
+      "slug": "ambala",
+      "headquarters": "Ambala",
+      "area_km2": 1574,
+      "population": 1136784,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Ambala is a district in the Ambala division of Haryana, with its headquarters at Ambala. It was established on 1 November 1966 and covers about 1,574 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,136,784.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_ambala",
+        "hr_list"
+      ],
+      "events": [],
+      "monuments": [],
+      "tourism": [
+        {
+          "name": "Badshahi Bagh Gurudwara",
+          "description": "Ambala has historic Sikh heritage sites; consult the district and tourism portal for current visitor details.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "district_ambala",
+            "hr_tourism"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Ambala.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Ambala.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "bhiwani",
+      "headquarters": "Bhiwani",
+      "area_km2": 3432,
+      "population": 1126833,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Bhiwani is a district in the Rohtak division of Haryana, with its headquarters at Bhiwani. It was established on 22 December 1972 and covers about 3,432 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,126,833.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_bhiwani",
+        "hr_list"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1972,
+          "year_end": 1972,
+          "period_label": "1972",
+          "title": "Bhiwani district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Bhiwani among the districts created in 1972. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        }
+      ],
+      "monuments": [],
+      "tourism": [
+        {
+          "name": "Tosham Hill",
+          "description": "Tosham hill area is a notable geological and heritage landscape in Bhiwani district.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "district_bhiwani",
+            "hr_tourism"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Bhiwani.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Bhiwani.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "charkhi-dadri",
+      "headquarters": "Charkhi Dadri",
+      "area_km2": 1370,
+      "population": 502276,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Charkhi Dadri is a district in the Rohtak division of Haryana, with its headquarters at Charkhi Dadri. It was established on 1 December 2016 and covers about 1,370 square km. At the 2011 Census, adjusted to present boundaries, its population was about 502,276.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_charkhi-dadri",
+        "hr_list"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 2016,
+          "year_end": 2016,
+          "period_label": "2016",
+          "title": "Charkhi Dadri district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Charkhi Dadri among the districts created in 2016. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        }
+      ],
+      "monuments": [],
+      "tourism": [
+        {
+          "name": "Charkhi Dadri town heritage",
+          "description": "The district portal is the primary source for local heritage and visitor information; detailed site-level data should be added after verification.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "district_charkhi-dadri",
+            "hr_tourism"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Charkhi Dadri.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Charkhi Dadri.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "faridabad",
+      "headquarters": "Faridabad",
+      "area_km2": 742,
+      "population": 1798954,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Faridabad is in south-eastern Haryana in the National Capital Region, adjoining Delhi and bordering Uttar Pradesh across the Yamuna. The district was formed in 1979 from the erstwhile Gurgaon district. The district administration describes its landscape as a mix of Yamuna floodplain (Khadar), older alluvial upland (Bangar) and Aravalli offshoots. Its modern growth is strongly associated with post-Partition rehabilitation and industrial development. Surajkund, Badkhal Lake, Baba Farid’s tomb and Raja Nahar Singh Palace are among the places highlighted by official tourism material. Census-era statistics and current administrative figures must be labelled by their reference year.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_faridabad",
+        "faridabad_about",
+        "faridabad_history",
+        "faridabad_tourism",
+        "faridabad_plan",
+        "hr_archaeology",
+        "hr_list"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1979,
+          "year_end": 1979,
+          "period_label": "1979",
+          "title": "Faridabad district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Faridabad among the districts created in 1979. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1607,
+          "year_end": 1607,
+          "period_label": "1607 CE",
+          "title": "Foundation of Faridabad town",
+          "description": "The district administration’s history page attributes the foundation of Faridabad in 1607 to Sheikh Farid, treasurer of Mughal emperor Jahangir, with the stated purpose of protecting the highway. It says a fort, tank and mosque were built.",
+          "class": "verified_fact",
+          "src": [
+            "faridabad_history",
+            "faridabad_about"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1947,
+          "year_end": 1950,
+          "period_label": "After Partition (late 1940s–1950)",
+          "title": "Refugee rehabilitation and industrial growth",
+          "description": "Official district history describes Faridabad’s post-Partition role in rehabilitating displaced people from areas that became Pakistan. Industrial development and the township’s proximity to Delhi helped shape the modern city.",
+          "class": "verified_fact",
+          "src": [
+            "faridabad_history",
+            "faridabad_tourism"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1979,
+          "year_end": 1979,
+          "period_label": "15 August 1979",
+          "title": "Faridabad becomes a separate district",
+          "description": "Faridabad district was carved out of the erstwhile Gurgaon district and came into existence in 1979. Government statistical publications record 2 August 1979; the district portal marks 15 August 1979 as its district formation date. The differing dates are retained as source-specific descriptions rather than silently reconciled.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats",
+            "faridabad_about"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Baba Farid Tomb",
+          "kind": "other",
+          "built_period": null,
+          "description": "A memorial associated with Sheikh Farid, to whom the founding of Faridabad town is attributed in official district history and tourism material.",
+          "class": "verified_fact",
+          "src": [
+            "faridabad_tourism",
+            "faridabad_history"
+          ]
+        },
+        {
+          "name": "Raja Nahar Singh Palace, Ballabgarh",
+          "kind": "building",
+          "built_period": "18th–19th century historical association; verify precise construction chronology from specialist records",
+          "description": "A palace associated with the Ballabgarh ruling family and Raja Nahar Singh, highlighted as a tourist attraction in Faridabad district. The exact construction chronology is not asserted here.",
+          "class": "verified_fact",
+          "src": [
+            "faridabad_tourism",
+            "faridabad_about"
+          ]
+        },
+        {
+          "name": "Surajkund",
+          "kind": "other",
+          "built_period": "Traditional historic reservoir; precise date not asserted",
+          "description": "A historic reservoir near Faridabad that is the venue for the Surajkund International Crafts Mela. Haryana Tourism identifies the fair as a major showcase for crafts and cultural traditions from across India.",
+          "class": "verified_fact",
+          "src": [
+            "faridabad_tourism",
+            "hr_tourism"
+          ]
+        },
+        {
+          "name": "Badkhal Lake",
+          "kind": "other",
+          "built_period": null,
+          "description": "A lake in Faridabad district identified by official tourism material as a place of interest. Current water conditions and visitor facilities should be checked before travel.",
+          "class": "verified_fact",
+          "src": [
+            "faridabad_tourism",
+            "faridabad_about"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Surajkund",
+          "description": "Historic reservoir and venue of the annual Surajkund International Crafts Mela; district tourism pages identify it as a major attraction.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "district_faridabad",
+            "hr_tourism"
+          ]
+        },
+        {
+          "name": "Surajkund International Crafts Mela",
+          "description": "An annual crafts fair held near Surajkund, showcasing crafts and cultural products from different parts of India. Event dates and programme change by year.",
+          "best_time": "During the officially announced annual fair dates",
+          "travel_info": "Near Faridabad in the Delhi NCR. Check the official fair announcement and district traffic advisories for the current edition.",
+          "src": [
+            "faridabad_tourism",
+            "hr_tourism"
+          ]
+        },
+        {
+          "name": "Badkhal Lake",
+          "description": "A district tourism landmark in the Aravalli-influenced landscape of Faridabad. The official district tourism page lists it among places of interest.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "faridabad_tourism"
+          ]
+        },
+        {
+          "name": "Raja Nahar Singh Palace",
+          "description": "A heritage palace associated with Ballabgarh and Raja Nahar Singh, listed among Faridabad’s tourist attractions.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "faridabad_tourism"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Faridabad.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Faridabad.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "art",
+          "title": "Surajkund crafts tradition",
+          "description": "The Surajkund International Crafts Mela provides a major public platform for artisans and craft traditions from across India. It is a cultural event hosted in Faridabad, rather than a claim that every craft represented originated in the district.",
+          "class": "verified_fact",
+          "src": [
+            "faridabad_tourism",
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "industry",
+          "title": "Industrial development",
+          "description": "Faridabad is a major industrial centre in Haryana. The district administration describes post-Partition rehabilitation, access to Delhi markets, labour availability and industrial investment as important factors in the growth of its manufacturing base.",
+          "class": "verified_fact",
+          "src": [
+            "faridabad_about",
+            "faridabad_history",
+            "faridabad_plan"
+          ]
+        },
+        {
+          "topic": "custom",
+          "title": "Urban and multi-community culture",
+          "description": "Faridabad’s post-Partition settlement history and its location in the Delhi NCR have contributed to a diverse urban population. This is a broad historical description; specific community customs require separate sourcing.",
+          "class": "verified_fact",
+          "src": [
+            "faridabad_history"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "fatehabad",
+      "headquarters": "Fatehabad",
+      "area_km2": 2538,
+      "population": 941522,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Fatehabad is a district in the Hisar division of Haryana, with its headquarters at Fatehabad. It was established on 15 July 1997 and covers about 2,538 square km. At the 2011 Census, adjusted to present boundaries, its population was about 941,522.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_fatehabad",
+        "hr_archaeology",
+        "hr_list"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1997,
+          "year_end": 1997,
+          "period_label": "1997",
+          "title": "Fatehabad district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Fatehabad among the districts created in 1997. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Archaeological site of Kunal",
+          "kind": "archaeological_site",
+          "built_period": null,
+          "description": "Kunal is an archaeological site in Fatehabad district, listed by the Haryana Directorate of Archaeology and Museums.",
+          "class": "verified_fact",
+          "src": [
+            "hr_archaeology"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Archaeological site of Kunal",
+          "description": "Kunal is an archaeological site in Fatehabad district, listed by the Haryana Directorate of Archaeology and Museums.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "hr_archaeology",
+            "district_fatehabad"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Fatehabad.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Fatehabad.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "gurugram",
+      "headquarters": "Gurugram",
+      "area_km2": 1253,
+      "population": 1514085,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Gurugram is a district in the Gurugram division of Haryana, with its headquarters at Gurugram. It was established on 1 November 1966 and covers about 1,253 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,514,085.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_gurugram",
+        "hr_archaeology",
+        "hr_list"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Shish Mahal, Farrukhnagar",
+          "kind": "building",
+          "built_period": null,
+          "description": "A listed heritage building at Farrukhnagar, recorded by the Haryana Directorate of Archaeology and Museums.",
+          "class": "verified_fact",
+          "src": [
+            "hr_archaeology"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Shish Mahal, Farrukhnagar",
+          "description": "A listed heritage building at Farrukhnagar, recorded by the Haryana Directorate of Archaeology and Museums.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "hr_archaeology",
+            "district_gurugram"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Gurugram.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Gurugram.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "hansi",
+      "headquarters": "Hansi",
+      "area_km2": 1350,
+      "population": null,
+      "census_year": null,
+      "lat": null,
+      "lng": null,
+      "overview": "Hansi is Haryana's newest district, created in December 2025 from part of Hisar district. It lies in the Hisar division with its headquarters at Hansi, and its tehsils are Hansi, Narnaund and Bass. The district covers about 1,350 square km. Sources differ on the exact date of creation (16, 19 or 22 December 2025). A separate 2011 Census population for the new boundary is not available here.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_hansi",
+        "hansi_about",
+        "hansi_home",
+        "hr_stats",
+        "hr_list",
+        "hansi_wiki"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 2025,
+          "year_end": 2025,
+          "period_label": "2025",
+          "title": "Hansi district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Hansi among the districts created in 2025. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2025,
+          "year_end": 2025,
+          "period_label": "19–22 December 2025",
+          "title": "Hansi notified as Haryana’s 23rd district",
+          "description": "Hansi was formed by a Haryana Government notification dated 19 December 2025, comprising the Hansi and Narnaund subdivisions formerly in Hisar district. The official Hansi district portal identifies it as Haryana’s 23rd district.",
+          "class": "verified_fact",
+          "src": [
+            "hansi_about",
+            "hansi_home",
+            "hr_stats"
+          ]
+        }
+      ],
+      "monuments": [],
+      "tourism": [
+        {
+          "name": "Asigarh Fort",
+          "description": "Hansi is historically associated with Asigarh Fort and is described on the official district portal as an ancient fortified town.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "district_hansi",
+            "hr_tourism"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Hansi.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Hansi.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "hisar",
+      "headquarters": "Hisar",
+      "area_km2": 2633,
+      "population": null,
+      "census_year": null,
+      "lat": null,
+      "lng": null,
+      "overview": "Hisar is a district in the Hisar division of Haryana, with its headquarters at Hisar. It was established on 1 November 1966 and covers about 2,633 square km.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_hisar",
+        "hr_archaeology",
+        "hr_list"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Jahaj Kothi",
+          "kind": "building",
+          "built_period": null,
+          "description": "A historic building in Hisar listed by the Haryana Directorate of Archaeology and Museums.",
+          "class": "verified_fact",
+          "src": [
+            "hr_archaeology"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Jahaj Kothi",
+          "description": "A historic building in Hisar listed by the Haryana Directorate of Archaeology and Museums.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "hr_archaeology",
+            "district_hisar"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Hisar.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Hisar.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "jhajjar",
+      "headquarters": "Jhajjar",
+      "area_km2": 1834,
+      "population": 956907,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Jhajjar is a district in the Rohtak division of Haryana, with its headquarters at Jhajjar. It was established on 15 July 1997 and covers about 1,834 square km. At the 2011 Census, adjusted to present boundaries, its population was about 956,907.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_jhajjar",
+        "hr_list"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1997,
+          "year_end": 1997,
+          "period_label": "1997",
+          "title": "Jhajjar district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Jhajjar among the districts created in 1997. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        }
+      ],
+      "monuments": [],
+      "tourism": [
+        {
+          "name": "Beri Bhimeshwari Devi Temple",
+          "description": "A major religious site in Beri, Jhajjar district.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "district_jhajjar",
+            "hr_tourism"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Jhajjar.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Jhajjar.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "jind",
+      "headquarters": "Jind",
+      "area_km2": 2702,
+      "population": 1332042,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Jind is a district in the Hisar division of Haryana, with its headquarters at Jind. It was established on 1 November 1966 and covers about 2,702 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,332,042.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_jind",
+        "hr_list"
+      ],
+      "events": [],
+      "monuments": [],
+      "tourism": [
+        {
+          "name": "Rani Talab",
+          "description": "A prominent historic/religious site in Jind town; verify local access details before travel.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "district_jind",
+            "hr_tourism"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Jind.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Jind.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "kaithal",
+      "headquarters": "Kaithal",
+      "area_km2": 2317,
+      "population": 1072861,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Kaithal is a district in the Karnal division of Haryana, with its headquarters at Kaithal. It was established on 1 November 1989 and covers about 2,317 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,072,861.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_kaithal",
+        "hr_archaeology",
+        "hr_list"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1989,
+          "year_end": 1989,
+          "period_label": "1989",
+          "title": "Kaithal district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Kaithal among the districts created in 1989. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Tomb of Sheikh Tayyab",
+          "kind": "building",
+          "built_period": null,
+          "description": "A historic tomb in Kaithal listed by the Haryana Directorate of Archaeology and Museums.",
+          "class": "verified_fact",
+          "src": [
+            "hr_archaeology"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Tomb of Sheikh Tayyab",
+          "description": "A historic tomb in Kaithal listed by the Haryana Directorate of Archaeology and Museums.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "hr_archaeology",
+            "district_kaithal"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Kaithal.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Kaithal.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "karnal",
+      "headquarters": "Karnal",
+      "area_km2": 2520,
+      "population": 1506323,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Karnal is a district in the Karnal division of Haryana, with its headquarters at Karnal. It was established on 1 November 1966 and covers about 2,520 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,506,323.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_karnal",
+        "hr_archaeology",
+        "hr_list"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Old Badshahi Bridge, Uchani",
+          "kind": "building",
+          "built_period": null,
+          "description": "A historic bridge at village Uchani, listed by the Haryana Directorate of Archaeology and Museums.",
+          "class": "verified_fact",
+          "src": [
+            "hr_archaeology"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Old Badshahi Bridge, Uchani",
+          "description": "A historic bridge at village Uchani, listed by the Haryana Directorate of Archaeology and Museums.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "hr_archaeology",
+            "district_karnal"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Karnal.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Karnal.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "kurukshetra",
+      "headquarters": "Kurukshetra",
+      "area_km2": 1530,
+      "population": 964231,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Kurukshetra is a district in the Ambala division of Haryana. It was established on 23 January 1973 and covers about 1,530 square km. Tradition names it as the land of the Mahabharata war and of the Bhagavad Gita, and its pilgrimage tanks such as Brahma Sarovar and Sannihit Sarovar draw visitors from across India. Thanesar, in the district, was the capital of King Harshavardhana.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_kurukshetra",
+        "hr_archaeology",
+        "hr_list",
+        "ku_tourism",
+        "ku_incred",
+        "ku_wiki"
+      ],
+      "events": [
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Epic age (traditional belief)",
+          "title": "Kurukshetra in the Mahabharata tradition",
+          "description": "Kurukshetra is known as the legendary site of the Mahabharata war. According to tradition, Lord Krishna taught the Bhagavad Gita to Arjuna here. These are religious traditions, not proven history.",
+          "class": "legend",
+          "src": [
+            "ku_incred",
+            "ku_tourism"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "7th century CE (reign of Harshavardhana)",
+          "title": "Thanesar becomes Harshavardhana's capital",
+          "description": "Harshavardhana ruled a large empire over much of North India from Thanesar, now in Kurukshetra district. Thanesar reached the peak of its progress under him, and the Chinese scholar Xuanzang visited it.",
+          "class": "verified_fact",
+          "src": [
+            "ku_thanesar",
+            "ku_wiki"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "17th century (Mughal era)",
+          "title": "Sheikh Chilli's Tomb is built at Thanesar",
+          "description": "A tomb and madrasa complex was built in the Mughal era in memory of the Sufi saint Sheikh Chehli (Chilli), believed to be the spiritual teacher of the Mughal prince Dara Shikoh. It is now maintained by the Archaeological Survey of India.",
+          "class": "verified_fact",
+          "src": [
+            "ku_wiki",
+            "ku_incred2"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1973,
+          "year_end": 1973,
+          "period_label": "1973",
+          "title": "Kurukshetra district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Kurukshetra among the districts created in 1973. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Brahma Sarovar",
+          "kind": "other",
+          "built_period": null,
+          "description": "A large sacred water tank believed to have been created by Lord Brahma. A bronze chariot of Krishna and Arjuna stands at its centre. It is especially busy during solar eclipses and during Gita Jayanti, when thousands of lamps float on the water.",
+          "class": "verified_fact",
+          "src": [
+            "ku_tourism",
+            "ku_incred",
+            "ku_brahma"
+          ]
+        },
+        {
+          "name": "Jyotisar",
+          "kind": "other",
+          "built_period": null,
+          "description": "Believed to be the place where Krishna delivered the Bhagavad Gita to Arjuna. A light and sound show narrates episodes of the Mahabharata here.",
+          "class": "legend",
+          "src": [
+            "ku_tourism",
+            "ku_incred"
+          ]
+        },
+        {
+          "name": "Sannihit Sarovar",
+          "kind": "other",
+          "built_period": null,
+          "description": "A sacred tank where, according to belief, the whole range of holy tirthas assembles.",
+          "class": "legend",
+          "src": [
+            "ku_tourism"
+          ]
+        },
+        {
+          "name": "Sheikh Chilli's Tomb",
+          "kind": "building",
+          "built_period": "17th century (Mughal era)",
+          "description": "A Mughal-era tomb complex with an octagonal tomb of buff sandstone topped by a marble dome, a second tomb of red sandstone, a madrasa, a garden and a small archaeological museum. It is maintained by the Archaeological Survey of India.",
+          "class": "verified_fact",
+          "src": [
+            "ku_incred2",
+            "ku_wiki"
+          ]
+        },
+        {
+          "name": "Harsha ka Tila",
+          "kind": "archaeological_site",
+          "built_period": null,
+          "description": "A mound at Thanesar believed to be the site from which Harshavardhana ruled. Thanesar stands on three mounds of archaeological debris, and Sheikh Chilli's Tomb lies in this area.",
+          "class": "interpretation",
+          "src": [
+            "ku_thanesar",
+            "ku_wiki"
+          ]
+        },
+        {
+          "name": "Kurukshetra Panorama and Science Centre",
+          "kind": "museum",
+          "built_period": null,
+          "description": "A museum that shows the Mahabharata war in a large panorama with dioramas and models, along with science exhibits.",
+          "class": "verified_fact",
+          "src": [
+            "ku_wiki",
+            "ku_tourism"
+          ]
+        },
+        {
+          "name": "Dharohar Museum",
+          "kind": "museum",
+          "built_period": null,
+          "description": "A museum on the traditions and culture of Haryana, located in Kurukshetra University.",
+          "class": "verified_fact",
+          "src": [
+            "ku_wiki",
+            "ku_tourism"
+          ]
+        },
+        {
+          "name": "Prachi Shiv Temple, Pehowa",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A heritage temple at Pehowa listed by the Haryana Directorate of Archaeology and Museums.",
+          "class": "verified_fact",
+          "src": [
+            "hr_archaeology"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Brahma Sarovar",
+          "description": "A large sacred water tank believed to have been created by Lord Brahma. A bronze chariot of Krishna and Arjuna stands at its centre. It is especially busy during solar eclipses and during Gita Jayanti, when thousands of lamps float on the water.",
+          "best_time": null,
+          "travel_info": "Kurukshetra is in northern Haryana on the Delhi to Ambala corridor.",
+          "src": [
+            "ku_tourism",
+            "ku_incred",
+            "ku_brahma"
+          ]
+        },
+        {
+          "name": "Jyotisar",
+          "description": "Believed to be the place where Krishna delivered the Bhagavad Gita to Arjuna. A light and sound show narrates episodes of the Mahabharata here.",
+          "best_time": null,
+          "travel_info": "Kurukshetra is in northern Haryana on the Delhi to Ambala corridor.",
+          "src": [
+            "ku_tourism",
+            "ku_incred"
+          ]
+        },
+        {
+          "name": "Sannihit Sarovar",
+          "description": "A sacred tank where, according to belief, the whole range of holy tirthas assembles.",
+          "best_time": null,
+          "travel_info": "Kurukshetra is in northern Haryana on the Delhi to Ambala corridor.",
+          "src": [
+            "ku_tourism"
+          ]
+        },
+        {
+          "name": "Sheikh Chilli's Tomb",
+          "description": "A Mughal-era tomb complex with an octagonal tomb of buff sandstone topped by a marble dome, a second tomb of red sandstone, a madrasa, a garden and a small archaeological museum. It is maintained by the Archaeological Survey of India.",
+          "best_time": null,
+          "travel_info": "Kurukshetra is in northern Haryana on the Delhi to Ambala corridor.",
+          "src": [
+            "ku_incred2",
+            "ku_wiki"
+          ]
+        },
+        {
+          "name": "Harsha ka Tila",
+          "description": "A mound at Thanesar believed to be the site from which Harshavardhana ruled. Thanesar stands on three mounds of archaeological debris, and Sheikh Chilli's Tomb lies in this area.",
+          "best_time": null,
+          "travel_info": "Kurukshetra is in northern Haryana on the Delhi to Ambala corridor.",
+          "src": [
+            "ku_thanesar",
+            "ku_wiki"
+          ]
+        },
+        {
+          "name": "Kurukshetra Panorama and Science Centre",
+          "description": "A museum that shows the Mahabharata war in a large panorama with dioramas and models, along with science exhibits.",
+          "best_time": null,
+          "travel_info": "Kurukshetra is in northern Haryana on the Delhi to Ambala corridor.",
+          "src": [
+            "ku_wiki",
+            "ku_tourism"
+          ]
+        },
+        {
+          "name": "Dharohar Museum",
+          "description": "A museum on the traditions and culture of Haryana, located in Kurukshetra University.",
+          "best_time": null,
+          "travel_info": "Kurukshetra is in northern Haryana on the Delhi to Ambala corridor.",
+          "src": [
+            "ku_wiki",
+            "ku_tourism"
+          ]
+        },
+        {
+          "name": "Prachi Shiv Temple, Pehowa",
+          "description": "A heritage temple at Pehowa listed by the Haryana Directorate of Archaeology and Museums.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "hr_archaeology",
+            "district_kurukshetra"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Kurukshetra.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Kurukshetra.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Gita Jayanti at Brahma Sarovar",
+          "description": "During Gita Jayanti, Brahma Sarovar is lit by thousands of floating lamps, which draws large numbers of visitors.",
+          "class": "verified_fact",
+          "src": [
+            "ku_incred",
+            "ku_tourism"
+          ]
+        }
+      ],
+      "personalities": [
+        {
+          "name": "Harshavardhana",
+          "category": "King of Thanesar and ruler of North India",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Ruled from Thanesar and consolidated a vast empire in North India after the Later Guptas. The Chinese scholar Xuanzang visited his kingdom.",
+          "class": "verified_fact",
+          "src": [
+            "ku_thanesar",
+            "ku_wiki"
+          ]
+        },
+        {
+          "name": "Sheikh Chilli (Sheikh Chehli)",
+          "category": "Sufi saint",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "A Sufi saint, named Abdu'r-Rahim or Abd-ul-Razak, who is popularly known as Sheikh Chehli or Chilli. He is believed to have been the spiritual teacher of the Mughal prince Dara Shikoh. His tomb stands at Thanesar.",
+          "class": "interpretation",
+          "src": [
+            "ku_wiki",
+            "ku_incred2"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "mahendragarh",
+      "headquarters": "Narnaul",
+      "area_km2": 1859,
+      "population": 921680,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Mahendragarh is a district in the Gurugram division of Haryana, with its headquarters at Narnaul. It was established on 1 November 1966 and covers about 1,859 square km. At the 2011 Census, adjusted to present boundaries, its population was about 921,680.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_mahendragarh",
+        "hr_archaeology",
+        "hr_list"
+      ],
+      "events": [],
+      "monuments": [
+        {
+          "name": "Chor Gumbad, Narnaul",
+          "kind": "building",
+          "built_period": null,
+          "description": "A historic monument at Narnaul listed by the Haryana Directorate of Archaeology and Museums.",
+          "class": "verified_fact",
+          "src": [
+            "hr_archaeology"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Chor Gumbad, Narnaul",
+          "description": "A historic monument at Narnaul listed by the Haryana Directorate of Archaeology and Museums.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "hr_archaeology",
+            "district_mahendragarh"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Mahendragarh.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Mahendragarh.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "nuh",
+      "headquarters": "Nuh",
+      "area_km2": 1874,
+      "population": 1089406,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Nuh is a district in the Faridabad division of Haryana, with its headquarters at Nuh. It was established on 4 April 2005 and covers about 1,874 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,089,406.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_nuh",
+        "hr_archaeology",
+        "hr_list"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 2005,
+          "year_end": 2005,
+          "period_label": "2005",
+          "title": "Nuh district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Nuh among the districts created in 2005. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Dehra Mandir, Bhond",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A listed heritage temple at village Bhond in the Firozpur Jhirka area, recorded by the Haryana Directorate of Archaeology and Museums.",
+          "class": "verified_fact",
+          "src": [
+            "hr_archaeology"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Dehra Mandir, Bhond",
+          "description": "A listed heritage temple at village Bhond in the Firozpur Jhirka area, recorded by the Haryana Directorate of Archaeology and Museums.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "hr_archaeology",
+            "district_nuh"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Nuh.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Nuh.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "palwal",
+      "headquarters": "Palwal",
+      "area_km2": 1359,
+      "population": 1040493,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Palwal is a district in the Faridabad division of Haryana, with its headquarters at Palwal. It was established on 15 August 2008 and covers about 1,359 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,040,493.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_palwal",
+        "hr_list"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 2008,
+          "year_end": 2008,
+          "period_label": "2008",
+          "title": "Palwal district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Palwal among the districts created in 2008. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        }
+      ],
+      "monuments": [],
+      "tourism": [
+        {
+          "name": "Dauji Temple",
+          "description": "A notable religious site in Palwal town; detailed historical claims should be checked against district records.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "district_palwal",
+            "hr_tourism"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Palwal.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Palwal.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "panchkula",
+      "headquarters": "Panchkula",
+      "area_km2": 898,
+      "population": 558890,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Panchkula is a district in the Ambala division of Haryana, with its headquarters at Panchkula. It was established on 15 August 1995 and covers about 898 square km. At the 2011 Census, adjusted to present boundaries, its population was about 558,890.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_panchkula",
+        "hr_archaeology",
+        "hr_list"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1995,
+          "year_end": 1995,
+          "period_label": "1995",
+          "title": "Panchkula district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Panchkula among the districts created in 1995. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Bhima Devi Temple, Pinjore",
+          "kind": "archaeological_site",
+          "built_period": null,
+          "description": "Ancient temple complex at Pinjore, recorded in the Haryana Directorate of Archaeology and Museums heritage-site list.",
+          "class": "verified_fact",
+          "src": [
+            "hr_archaeology"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Bhima Devi Temple, Pinjore",
+          "description": "Ancient temple complex at Pinjore, recorded in the Haryana Directorate of Archaeology and Museums heritage-site list.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "hr_archaeology",
+            "district_panchkula"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Panchkula.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Panchkula.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "panipat",
+      "headquarters": "Panipat",
+      "area_km2": 1268,
+      "population": 1202811,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Panipat is a district in the Karnal division of Haryana, about 95 km north of Delhi on the Grand Trunk Road corridor (NH-44). It was established on 1 November 1989 and covers about 1,268 square km. It is known for three decisive battles fought here in 1526, 1556 and 1761, and as a handloom and textile city, often called the City of Weavers.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_panipat",
+        "hr_list",
+        "pn_wiki",
+        "pn_incred"
+      ],
+      "events": [
+        {
+          "era": "medieval",
+          "year_start": 1526,
+          "year_end": 1526,
+          "period_label": "21 April 1526",
+          "title": "First Battle of Panipat: Babur defeats Ibrahim Lodi",
+          "description": "On 21 April 1526 Babur, who came from Kabul, defeated the much larger army of Ibrahim Lodi, the last Sultan of Delhi, who was killed in the battle. Babur's field artillery gave him the edge. The battle ended Lodi rule and laid the foundation of the Mughal Empire.",
+          "class": "verified_fact",
+          "src": [
+            "pn_incred",
+            "pn_etched",
+            "pn_wiki"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1556,
+          "year_end": 1556,
+          "period_label": "5 November 1556",
+          "title": "Second Battle of Panipat: Akbar's army defeats Hemu",
+          "description": "On 5 November 1556 the forces of the young Akbar, led by his regent Bairam Khan, fought Hemchandra Vikramaditya, known as Hemu, who had held Delhi. An arrow struck Hemu in the eye and his army retreated. He was captured and executed after the defeat. The battle restored Mughal power.",
+          "class": "verified_fact",
+          "src": [
+            "pn_kabuli",
+            "pn_etched",
+            "pn_incred"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1761,
+          "year_end": 1761,
+          "period_label": "14 January 1761",
+          "title": "Third Battle of Panipat: Marathas fight Ahmad Shah Abdali",
+          "description": "On 14 January 1761 the Maratha Empire, led by Sadashivrao Bhau, fought the Afghan king Ahmad Shah Abdali at Panipat. The Marathas suffered a crushing defeat, and reports say more than 70,000 Maratha warriors died. The battle changed the political balance of northern India.",
+          "class": "verified_fact",
+          "src": [
+            "pn_kabuli",
+            "pn_shaurya",
+            "pn_incred"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1989,
+          "year_end": 1989,
+          "period_label": "1989",
+          "title": "Panipat district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Panipat among the districts created in 1989. This records the administrative formation date, not the beginning of settlement in the area. According to Wikipedia, the district was carved out of Karnal on 1 November 1989, merged back into Karnal on 24 July 1991 and became a separate district again on 1 January 1992.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats",
+            "pn_wiki"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Kala Amb",
+          "kind": "other",
+          "built_period": "Memorial to the battle of 1761",
+          "description": "A war memorial marking the Third Battle of Panipat between the Marathas and Ahmad Shah Abdali in 1761. The state plans a larger Shaurya Memorial on 23 acres next to the site.",
+          "class": "verified_fact",
+          "src": [
+            "pn_etched",
+            "pn_shaurya"
+          ]
+        },
+        {
+          "name": "Hemu's Samadhi Sthal",
+          "kind": "other",
+          "built_period": "Memorial to the battle of 1556",
+          "description": "A memorial to Hemu, who fought Akbar's forces in the Second Battle of Panipat in 1556 and was executed after his defeat.",
+          "class": "verified_fact",
+          "src": [
+            "pn_incred"
+          ]
+        },
+        {
+          "name": "Tomb of Ibrahim Lodi",
+          "kind": "building",
+          "built_period": "Burial place linked to the battle of 1526",
+          "description": "The tomb of Ibrahim Khan Lodi, the last ruler of the Delhi Sultanate, who was killed in the First Battle of Panipat, stands in the Tehsil Camp area of Panipat.",
+          "class": "verified_fact",
+          "src": [
+            "pn_etched"
+          ]
+        },
+        {
+          "name": "Kabuli Bagh Mosque",
+          "kind": "mosque",
+          "built_period": null,
+          "description": "A mosque associated with Babur, who won the First Battle of Panipat in 1526. It is one of the old monuments of the city and shows the effects of age.",
+          "class": "interpretation",
+          "src": [
+            "pn_kabuli",
+            "pn_etched"
+          ]
+        },
+        {
+          "name": "Salarganj Gate (Faiz Gate)",
+          "kind": "building",
+          "built_period": null,
+          "description": "An old city gate that is a protected monument of the Archaeological Survey of India. It has been heavily encroached upon by fruit and vegetable vendors.",
+          "class": "verified_fact",
+          "src": [
+            "pn_salarganj",
+            "pn_etched"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Kala Amb",
+          "description": "A war memorial marking the Third Battle of Panipat between the Marathas and Ahmad Shah Abdali in 1761. The state plans a larger Shaurya Memorial on 23 acres next to the site.",
+          "best_time": null,
+          "travel_info": "Panipat is about 95 km north of Delhi and 169 km south of Chandigarh on NH-44.",
+          "src": [
+            "pn_etched",
+            "pn_shaurya"
+          ]
+        },
+        {
+          "name": "Hemu's Samadhi Sthal",
+          "description": "A memorial to Hemu, who fought Akbar's forces in the Second Battle of Panipat in 1556 and was executed after his defeat.",
+          "best_time": null,
+          "travel_info": "Panipat is about 95 km north of Delhi and 169 km south of Chandigarh on NH-44.",
+          "src": [
+            "pn_incred"
+          ]
+        },
+        {
+          "name": "Tomb of Ibrahim Lodi",
+          "description": "The tomb of Ibrahim Khan Lodi, the last ruler of the Delhi Sultanate, who was killed in the First Battle of Panipat, stands in the Tehsil Camp area of Panipat.",
+          "best_time": null,
+          "travel_info": "Panipat is about 95 km north of Delhi and 169 km south of Chandigarh on NH-44.",
+          "src": [
+            "pn_etched"
+          ]
+        },
+        {
+          "name": "Kabuli Bagh Mosque",
+          "description": "A mosque associated with Babur, who won the First Battle of Panipat in 1526. It is one of the old monuments of the city and shows the effects of age.",
+          "best_time": null,
+          "travel_info": "Panipat is about 95 km north of Delhi and 169 km south of Chandigarh on NH-44.",
+          "src": [
+            "pn_kabuli",
+            "pn_etched"
+          ]
+        },
+        {
+          "name": "Salarganj Gate (Faiz Gate)",
+          "description": "An old city gate that is a protected monument of the Archaeological Survey of India. It has been heavily encroached upon by fruit and vegetable vendors.",
+          "best_time": null,
+          "travel_info": "Panipat is about 95 km north of Delhi and 169 km south of Chandigarh on NH-44.",
+          "src": [
+            "pn_salarganj",
+            "pn_etched"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Panipat.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Panipat.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "industry",
+          "title": "City of Weavers: handloom and textiles",
+          "description": "Panipat is globally known as the Handloom City or City of Weavers and is a major textile centre.",
+          "class": "verified_fact",
+          "src": [
+            "pn_incred",
+            "pn_salarganj"
+          ]
+        }
+      ],
+      "personalities": [
+        {
+          "name": "Babur",
+          "category": "Founder of the Mughal Empire",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Defeated Ibrahim Lodi at the First Battle of Panipat on 21 April 1526, which led to the founding of Mughal rule in northern India.",
+          "class": "verified_fact",
+          "src": [
+            "pn_incred",
+            "pn_wiki"
+          ]
+        },
+        {
+          "name": "Ibrahim Lodi",
+          "category": "Last Sultan of Delhi",
+          "birth_year": null,
+          "death_year": 1526,
+          "summary": "The last ruler of the Delhi Sultanate. He was killed in the First Battle of Panipat in 1526.",
+          "class": "verified_fact",
+          "src": [
+            "pn_etched",
+            "pn_incred"
+          ]
+        },
+        {
+          "name": "Hemu (Hemchandra Vikramaditya)",
+          "category": "Ruler of Delhi in 1556",
+          "birth_year": null,
+          "death_year": 1556,
+          "summary": "Fought Akbar's army at the Second Battle of Panipat and was executed after his defeat in 1556. A memorial in Panipat honours him.",
+          "class": "verified_fact",
+          "src": [
+            "pn_kabuli",
+            "pn_incred"
+          ]
+        },
+        {
+          "name": "Sadashivrao Bhau",
+          "category": "Maratha commander",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Led the Maratha forces at the Third Battle of Panipat on 14 January 1761.",
+          "class": "verified_fact",
+          "src": [
+            "pn_kabuli",
+            "pn_shaurya"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "rewari",
+      "headquarters": "Rewari",
+      "area_km2": 1582,
+      "population": 896129,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Rewari is a district in the Gurugram division of Haryana, with its headquarters at Rewari. It was established on 1 November 1989 and covers about 1,582 square km. At the 2011 Census, adjusted to present boundaries, its population was about 896,129.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_rewari",
+        "hr_list"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1989,
+          "year_end": 1989,
+          "period_label": "1989",
+          "title": "Rewari district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Rewari among the districts created in 1989. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        }
+      ],
+      "monuments": [],
+      "tourism": [
+        {
+          "name": "Rewari Heritage Steam Locomotive Museum",
+          "description": "A railway heritage attraction preserving historic steam locomotives.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "district_rewari",
+            "hr_tourism"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Rewari.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Rewari.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "rohtak",
+      "headquarters": "Rohtak",
+      "area_km2": 1745,
+      "population": 1058683,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Rohtak is a district in the Rohtak division of Haryana, with its headquarters at Rohtak. It was established on 1 November 1966 and covers about 1,745 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,058,683.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_rohtak",
+        "hr_list"
+      ],
+      "events": [],
+      "monuments": [],
+      "tourism": [
+        {
+          "name": "Tilyar Lake",
+          "description": "A popular recreation and tourism site in Rohtak.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "district_rohtak",
+            "hr_tourism"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Rohtak.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Rohtak.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "sirsa",
+      "headquarters": "Sirsa",
+      "area_km2": 4277,
+      "population": 1295114,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Sirsa is a district in the Hisar division of Haryana, with its headquarters at Sirsa. It was established on 1 September 1975 and covers about 4,277 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,295,114.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_sirsa",
+        "hr_list"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1975,
+          "year_end": 1975,
+          "period_label": "1975",
+          "title": "Sirsa district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Sirsa among the districts created in 1975. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        }
+      ],
+      "monuments": [],
+      "tourism": [
+        {
+          "name": "Dera Sacha Sauda area",
+          "description": "A prominent local landmark; visitor access and relevance should be confirmed from official sources.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "district_sirsa",
+            "hr_tourism"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Sirsa.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Sirsa.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "sonipat",
+      "headquarters": "Sonipat",
+      "area_km2": 2122,
+      "population": 1480080,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Sonipat is a district in the Rohtak division of Haryana, with its headquarters at Sonipat. It was established on 22 December 1972 and covers about 2,122 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,480,080.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_sonipat",
+        "hr_list"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1972,
+          "year_end": 1972,
+          "period_label": "1972",
+          "title": "Sonipat district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Sonipat among the districts created in 1972. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        }
+      ],
+      "monuments": [],
+      "tourism": [
+        {
+          "name": "Khwaja Khizr Tomb",
+          "description": "A listed historic tomb in Sonipat district.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "district_sonipat",
+            "hr_tourism"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Sonipat.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Sonipat.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    },
+    {
+      "state_slug": "haryana",
+      "slug": "yamunanagar",
+      "headquarters": "Yamunanagar",
+      "area_km2": 1768,
+      "population": 1214162,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Yamunanagar is a district in the Ambala division of Haryana, with its headquarters at Yamunanagar. It was established on 1 November 1989 and covers about 1,768 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,214,162.",
+      "src": [
+        "hr_districts",
+        "hr_tourism",
+        "district_yamunanagar",
+        "hr_archaeology",
+        "hr_list"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1989,
+          "year_end": 1989,
+          "period_label": "1989",
+          "title": "Yamunanagar district constituted",
+          "description": "The Government of Haryana Statistical Abstract 2024-25 lists Yamunanagar among the districts created in 1989. This records the administrative formation date, not the beginning of settlement in the area.",
+          "class": "verified_fact",
+          "src": [
+            "hr_stats"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Buddhist Stupa, Chaneti",
+          "kind": "archaeological_site",
+          "built_period": null,
+          "description": "An archaeological Buddhist site at Chaneti in Yamunanagar district, listed by the Haryana Directorate of Archaeology and Museums.",
+          "class": "verified_fact",
+          "src": [
+            "hr_archaeology"
+          ]
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Buddhist Stupa, Chaneti",
+          "description": "An archaeological Buddhist site at Chaneti in Yamunanagar district, listed by the Haryana Directorate of Archaeology and Museums.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "hr_archaeology",
+            "district_yamunanagar"
+          ]
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages and local speech",
+          "description": "Hindi is widely used across Haryana; Haryanvi varieties are an important part of the state’s oral culture. This is state-level context and should not be read as a district-specific language census for Yamunanagar.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Festivals and seasonal traditions",
+          "description": "Haryana’s public cultural calendar includes seasonal and religious festivals such as Teej and harvest-linked celebrations. Local observances and customs vary by community and locality within Yamunanagar.",
+          "class": "verified_fact",
+          "src": [
+            "hr_tourism"
+          ]
+        }
+      ],
+      "personalities": []
+    }
+  ]
+}
