@@ -79,6 +79,6 @@ export default function TrustPopup() {
         </button>
       </div>
     </div>,
-    document.documentElement
+    document.body
   );
 }

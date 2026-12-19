@@ -19,17 +19,36 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-/* Dark mode: flips the whole page, then flips photos and the always-dark pages back. */
-html.dark { background-color: #0c1422; }
-html.dark body { filter: invert(1) hue-rotate(180deg); }
-html.dark body img, html.dark body video { filter: invert(1) hue-rotate(180deg); }
-html.dark body .keep-dark { filter: invert(1) hue-rotate(180deg); }
 
 /* Print / Save as PDF */
 @media print {
   .no-print { display: none !important; }
-  html.dark { background-color: #fff !important; }
-  html.dark body, html.dark body img, html.dark body video, html.dark body .keep-dark { filter: none !important; }
   main { background: #fff !important; }
   section { break-inside: avoid; }
+}
+
+/* Dark mode: simple colour changes (no filters, so even long pages stay fast). Screen only. */
+@media screen {
+  html.dark { background-color:#0c1422; color-scheme:dark; }
+  html.dark body { background-color:#0f1a2e; }
+  html.dark .bg-\[\#F3EBDD\]:not(.keep-dark *) { background-color:#0f1a2e; }
+  html.dark .bg-white:not(.keep-dark *) { background-color:#1a2740; }
+  html.dark .text-\[\#0B1F3A\]:not(.keep-dark *) { color:#F3EBDD; }
+  html.dark .text-\[\#0B1F3A\]\/80:not(.keep-dark *) { color:rgba(243,235,221,.8); }
+  html.dark .text-\[\#0B1F3A\]\/70:not(.keep-dark *) { color:rgba(243,235,221,.7); }
+  html.dark .text-\[\#0B1F3A\]\/60:not(.keep-dark *) { color:rgba(243,235,221,.6); }
+  html.dark .border-\[\#0B1F3A\]:not(.keep-dark *) { border-color:#F3EBDD; }
+  html.dark .border-\[\#0B1F3A\]\/30:not(.keep-dark *) { border-color:rgba(243,235,221,.3); }
+  html.dark .text-\[\#8a6d1f\]:not(.keep-dark *) { color:#d8b565; }
+  html.dark .text-red-700:not(.keep-dark *) { color:#ff9d9d; }
+  html.dark .border-red-600:not(.keep-dark *) { border-color:#ff7b7b; }
+  html.dark .bg-red-100:not(.keep-dark *) { background-color:#4a1f26; }
+  html.dark .bg-green-100:not(.keep-dark *) { background-color:#16382a; }
+  html.dark .text-green-800:not(.keep-dark *) { color:#9be3b0; }
+  html.dark .text-green-700:not(.keep-dark *) { color:#9be3b0; }
+  html.dark .bg-\[\#0B1F3A\]:not(.keep-dark *) { background-color:#22345a; }
+  html.dark .bg-\[\#C9A24B\].text-\[\#0B1F3A\]:not(.keep-dark *) { color:#0B1F3A; }
+  html.dark input:not(.keep-dark *), html.dark textarea:not(.keep-dark *), html.dark select:not(.keep-dark *) { color:#F3EBDD; }
+  html.dark input::placeholder:not(.keep-dark *), html.dark textarea::placeholder:not(.keep-dark *) { color:rgba(243,235,221,.5); }
+  html.dark option:not(.keep-dark *) { background-color:#1a2740; color:#F3EBDD; }
 }

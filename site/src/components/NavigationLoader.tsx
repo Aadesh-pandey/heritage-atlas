@@ -64,7 +64,7 @@ export default function NavigationLoader() {
 
   if (!mounted || !loading) return null;
 
-  // Drawn on the <html> element so it stays centred even when dark mode is on.
+  // Drawn on top of the page.
   return createPortal(
     <div
       role="status"
@@ -78,6 +78,6 @@ export default function NavigationLoader() {
         <p className="mt-1 text-sm">We are redirecting you to the next page.</p>
       </div>
     </div>,
-    document.documentElement
+    document.body
   );
 }
