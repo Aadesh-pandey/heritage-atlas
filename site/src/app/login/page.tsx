@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Compass } from "lucide-react";
@@ -21,6 +21,12 @@ export default function LoginPage() {
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const [next, setNext] = useState("/explore");
+
+  useEffect(() => {
+    const n = new URLSearchParams(window.location.search).get("next");
+    if (n && n.startsWith("/") && !n.startsWith("//")) setNext(n);
+  }, []);
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
@@ -31,14 +37,14 @@ export default function LoginPage() {
       const { error } = await supabase.auth.signInWithPassword({ email, password });
       if (error) setMsg({ ok: false, text: error.message });
       else {
-        router.push("/explore");
+        router.push(next);
         router.refresh();
       }
     } else if (mode === "register") {
       const { error } = await supabase.auth.signUp({
         email,
         password,
-        options: { emailRedirectTo: `${site}/auth/callback` },
+        options: { emailRedirectTo: `${site}/auth/callback?next=${encodeURIComponent(next)}` },
       });
       setMsg(error ? { ok: false, text: error.message } : { ok: true, text: "Check your inbox and click the verification link." });
     } else {
@@ -53,7 +59,7 @@ export default function LoginPage() {
   const google = () =>
     supabase.auth.signInWithOAuth({
       provider: "google",
-      options: { redirectTo: `${window.location.origin}/auth/callback` },
+      options: { redirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(next)}` },
     });
 
   const field = "w-full rounded-lg border border-[#C9A24B]/40 bg-white px-4 py-2.5 outline-none focus:border-[#C9A24B]";
@@ -69,6 +75,11 @@ export default function LoginPage() {
           <p className="text-sm italic text-[#0B1F3A]/70">Discover Your Roots. Explore Your History.</p>
         </div>
         <h2 className="mb-4 font-serif text-xl text-[#0B1F3A]">{TITLES[mode]}</h2>
+        {next.startsWith("/dashboard") && (
+          <p className="mb-3 rounded-lg bg-white p-3 text-sm text-[#0B1F3A]">
+            Log in to use My space: save favourite places, bookmark events and see what you explored recently. You can explore the rest of the website without logging in.
+          </p>
+        )}
         <form onSubmit={submit} className="space-y-3">
           <input type="email" required placeholder="Email" value={email} onChange={(e) => setEmail(e.target.value)} className={field} />
           {mode !== "forgot" && (
@@ -89,6 +100,9 @@ export default function LoginPage() {
             By continuing you agree to our <Link href="/privacy" className="underline">Privacy Policy</Link>.
           </p>
         )}
+        <p className="mt-3 text-center text-sm text-[#0B1F3A]">
+          <Link href="/explore" className="underline">Continue without logging in</Link>
+        </p>
         <div className="mt-5 flex justify-between text-sm text-[#0B1F3A]/80">
           <button onClick={switchTo(mode === "login" ? "register" : "login")} className="underline">
             {mode === "login" ? "New here? Sign up" : "Back to log in"}

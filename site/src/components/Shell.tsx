@@ -26,11 +26,13 @@ export default async function Shell({ crumbs, query, children }: { crumbs: Crumb
         <div className="flex flex-wrap items-center gap-2">
           <ThemeToggle />
           <LangToggle lang={lang} />
-          <Link href="/dashboard" className="rounded-lg border border-[#F3EBDD]/40 px-3 py-1.5 text-sm">{tr("My space")}</Link>
+          <Link href={user ? "/dashboard" : "/login?next=/dashboard"} className="rounded-lg border border-[#F3EBDD]/40 px-3 py-1.5 text-sm">{tr("My space")}</Link>
           {isAdmin && <Link href="/admin" className="rounded-lg bg-[#C9A24B] px-3 py-1.5 text-sm font-medium text-[#0B1F3A]">{tr("Admin")}</Link>}
-          <form action="/auth/signout" method="post">
-            <button className="rounded-lg border border-[#C9A24B] px-3 py-1.5 text-sm text-[#C9A24B]">{tr("Log out")}</button>
-          </form>
+          {user && (
+            <form action="/auth/signout" method="post">
+              <button className="rounded-lg border border-[#C9A24B] px-3 py-1.5 text-sm text-[#C9A24B]">{tr("Log out")}</button>
+            </form>
+          )}
         </div>
       </header>
       <div className="mx-auto max-w-3xl p-4">

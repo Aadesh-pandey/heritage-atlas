@@ -4,7 +4,9 @@ import Shell from "@/components/Shell";
 import MapLoader from "@/components/MapLoader";
 import type { Point } from "@/components/MapView";
 import { createClient } from "@/lib/supabase/server";
+import type { Metadata } from "next";
 import { submitCorrection } from "@/app/explore/actions";
+import { siteUrl, trim } from "@/lib/seo";
 import FavouriteButton from "@/components/FavouriteButton";
 import BookmarkButton from "@/components/BookmarkButton";
 import TrackView from "@/components/TrackView";
@@ -62,6 +64,28 @@ function Section({ title, empty, emptyText, children }: { title: string; empty: 
       {empty ? <p className="text-sm italic opacity-60">{emptyText ?? UNAVAILABLE}</p> : <div className="space-y-4">{children}</div>}
     </section>
   );
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ country: string; state: string; district: string }> }): Promise<Metadata> {
+  const { country, state, district } = await params;
+  const supabase = await createClient();
+  const { data: c } = await supabase.from("countries").select("id,name").eq("iso2", country.toUpperCase()).maybeSingle();
+  if (!c) return { title: "Heritage Atlas" };
+  const { data: s } = await supabase.from("states").select("id,name").eq("country_id", c.id).eq("slug", state).maybeSingle();
+  if (!s) return { title: "Heritage Atlas" };
+  const { data: d } = await supabase.from("districts").select("name,overview").eq("state_id", s.id).eq("slug", district).maybeSingle();
+  if (!d) return { title: "Heritage Atlas" };
+  const title = `${d.name}, ${s.name} | History, Culture and Heritage | Heritage Atlas`;
+  const description = trim(d.overview ?? `Explore the history, culture, monuments and heritage of ${d.name}, ${s.name}, ${c.name}.`);
+  const url = `${siteUrl()}/explore/${country}/${state}/${district}`;
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    robots: { index: Boolean(d.overview), follow: true }, // pages with no information yet are kept out of search results
+    openGraph: { title, description, url, siteName: "Heritage Atlas", type: "article" },
+    twitter: { card: "summary_large_image", title, description },
+  };
 }
 
 export default async function DistrictPage({
@@ -333,12 +357,19 @@ export default async function DistrictPage({
         {correction === "sent" && <p className="mb-2 text-sm text-green-800">Thank you. Our team will review it.</p>}
         {correction === "short" && <p className="mb-2 text-sm text-red-700">Please write at least 10 characters.</p>}
         {correction === "error" && <p className="mb-2 text-sm text-red-700">Could not send. Please try again.</p>}
+        {!user ? (
+          <p className="text-sm">
+            <Link href={`/login?next=${encodeURIComponent(`/explore/${country}/${state}/${district}`)}`} className="underline">Log in</Link> to send a correction, or email{" "}
+            <a href="mailto:heritageatlas800@gmail.com" className="underline">heritageatlas800@gmail.com</a>.
+          </p>
+        ) : (
         <form action={submitCorrection.bind(null, "district", d.id, `/explore/${country}/${state}/${district}`)} className="space-y-2">
           <textarea name="message" rows={3} required minLength={10} maxLength={2000}
             placeholder="What is wrong or missing? A source link helps."
             className="w-full rounded-lg border border-[#C9A24B]/40 px-3 py-2 text-sm" />
           <button className="rounded-lg bg-[#0B1F3A] px-4 py-2 text-sm text-[#F3EBDD]">{tr("Send")}</button>
         </form>
+        )}
       </section>
       <Link href="/explore" className="no-print mt-4 inline-block text-sm underline">{tr("Change location")}</Link>
     </Shell>

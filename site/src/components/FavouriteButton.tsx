@@ -11,7 +11,7 @@ export default function FavouriteButton({ districtId, initial, saveLabel = "Save
     setBusy(true);
     const supabase = createClient();
     const { data: { user } } = await supabase.auth.getUser();
-    if (!user) { window.location.href = "/login"; return; }
+    if (!user) { window.location.href = "/login?next=" + encodeURIComponent(window.location.pathname); return; }
     const { error } = on
       ? await supabase.from("favourites").delete().eq("user_id", user.id).eq("district_id", districtId)
       : await supabase.from("favourites").insert({ user_id: user.id, district_id: districtId });

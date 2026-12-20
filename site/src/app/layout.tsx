@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import NavigationLoader from "@/components/NavigationLoader";
+import { siteUrl } from "@/lib/seo";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,8 +15,16 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Heritage Atlas",
-  description: "Discover Your Roots. Explore Your History.",
+  metadataBase: new URL(siteUrl()),
+  title: "Heritage Atlas | Discover Your Roots. Explore Your History.",
+  description: "Explore the history, culture, monuments and heritage of countries, states and districts. Every fact comes with its sources.",
+  openGraph: {
+    title: "Heritage Atlas",
+    description: "Discover Your Roots. Explore Your History.",
+    siteName: "Heritage Atlas",
+    type: "website",
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({

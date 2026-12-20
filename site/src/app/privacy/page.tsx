@@ -14,6 +14,7 @@ export default function Privacy() {
       </p>
 
       <h2 className={h2}>1. What we collect</h2>
+      <p>You can use most of Heritage Atlas without an account. The details below apply if you choose to log in or send us a message.</p>
       <ul className="list-disc space-y-1 pl-5">
         <li><strong>Account details:</strong> your email address, a password (kept only as a secure hash by our sign-in provider, so we cannot read it) and a display name. If you choose Google sign-in, Google shares your name and email address with us.</li>
         <li><strong>Your activity while logged in:</strong> the districts you save as favourites, the events you bookmark and the districts you recently viewed.</li>
