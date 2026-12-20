@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Compass } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
@@ -82,6 +83,11 @@ export default function LoginPage() {
           <button onClick={google} className="mt-3 w-full rounded-lg border border-[#0B1F3A]/30 py-2.5 text-[#0B1F3A] transition hover:bg-white">
             Continue with Google
           </button>
+        )}
+        {mode !== "forgot" && (
+          <p className="mt-3 text-center text-xs text-[#0B1F3A]/70">
+            By continuing you agree to our <Link href="/privacy" className="underline">Privacy Policy</Link>.
+          </p>
         )}
         <div className="mt-5 flex justify-between text-sm text-[#0B1F3A]/80">
           <button onClick={switchTo(mode === "login" ? "register" : "login")} className="underline">

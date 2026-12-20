@@ -1,0 +1,1212 @@
+{
+  "sources": {
+    "ay_dist": {
+      "title": "Ayodhya district",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Ayodhya_district"
+    },
+    "ay_city": {
+      "title": "Ayodhya",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Ayodhya"
+    },
+    "ay_div": {
+      "title": "Ayodhya division",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Ayodhya_division"
+    },
+    "ay_gk": {
+      "title": "Ayodhya",
+      "publisher": "GKToday",
+      "url": "https://www.gktoday.in/ayodhya"
+    },
+    "ay_pib": {
+      "title": "Shri Ram Janmabhoomi Mandir, Ayodhya (documentation note)",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251125705201.pdf"
+    },
+    "ay_ram": {
+      "title": "Ram Mandir",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Ram_Mandir"
+    },
+    "ay_fzhist": {
+      "title": "History of Faizabad",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Faizabad"
+    },
+    "ay_fz": {
+      "title": "Faizabad",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Faizabad"
+    },
+    "ay_gulab": {
+      "title": "Gulab Bari",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Gulab_Bari"
+    },
+    "ay_asianage": {
+      "title": "Bahu Begum & the poignant ruins of Awadh's first capital, Faizabad",
+      "publisher": "The Asian Age",
+      "url": "https://www.asianage.com/india/all-india/271119/bahu-begum-the-poignant-ruins-of-awadhs-first-capital-faizabad.html"
+    },
+    "ay_cantt": {
+      "title": "Ayodhya Cantonment",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Ayodhya_Cantonment"
+    },
+    "ay_kiddle": {
+      "title": "Ayodhya",
+      "publisher": "Kiddle (Wikipedia-based encyclopedia)",
+      "url": "https://kids.kiddle.co/Ayodhya"
+    },
+    "lk_dist": {
+      "title": "Lucknow district",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Lucknow_district"
+    },
+    "lk_city": {
+      "title": "Lucknow",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Lucknow"
+    },
+    "lk_isd": {
+      "title": "District Level Information of Lucknow (Uttar Pradesh)",
+      "publisher": "IndiaStat",
+      "url": "https://www.indiastatdistricts.com/uttarpradesh/lucknow-district"
+    },
+    "lk_nic": {
+      "title": "Nawabs of Lucknow",
+      "publisher": "District Lucknow, Government of Uttar Pradesh",
+      "url": "https://lucknow.nic.in/?p=24338"
+    },
+    "lk_oudh": {
+      "title": "Oudh State",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Oudh_State"
+    },
+    "lk_lex": {
+      "title": "Lucknow",
+      "publisher": "Lex (Den Store Danske)",
+      "url": "https://lex.dk/Lucknow"
+    },
+    "lk_nga": {
+      "title": "Footsteps of the Raj",
+      "publisher": "National Gallery of Art, Washington",
+      "url": "https://nga.gov/features/slideshows/footsteps-of-the-raj.html"
+    },
+    "lk_kiddle": {
+      "title": "Lucknow",
+      "publisher": "Kiddle (Wikipedia-based encyclopedia)",
+      "url": "https://kids.kiddle.co/Lucknow"
+    },
+    "mt_dist": {
+      "title": "Mathura district",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Mathura_district"
+    },
+    "mt_city": {
+      "title": "Mathura",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Mathura"
+    },
+    "mt_isd": {
+      "title": "District Level Information of Mathura (Uttar Pradesh)",
+      "publisher": "IndiaStat",
+      "url": "https://www.indiastatdistricts.com/uttarpradesh/mathura-district"
+    },
+    "mt_vrin": {
+      "title": "Vrindavan",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Vrindavan"
+    },
+    "mt_kiddle": {
+      "title": "Mathura",
+      "publisher": "Kiddle (Wikipedia-based encyclopedia)",
+      "url": "https://kids.kiddle.co/Mathura"
+    }
+  },
+  "districts": [
+    {
+      "state_slug": "uttar-pradesh",
+      "slug": "ayodhya",
+      "headquarters": "Ayodhya",
+      "area_km2": 2522,
+      "population": 2470996,
+      "census_year": 2011,
+      "lat": 26.783,
+      "lng": 82.133,
+      "overview": "Ayodhya is a district in the Ayodhya division of Uttar Pradesh, with its headquarters at Ayodhya. It was officially renamed from Faizabad in November 2018. The city of Ayodhya, known in ancient texts as Saketa, is traditionally the capital of Kosala and the city of Lord Ram. Faizabad was the first capital of the Nawabs of Awadh, and the Ram Mandir was consecrated here on 22 January 2024.",
+      "src": [
+        "ay_dist",
+        "ay_city",
+        "ay_div"
+      ],
+      "events": [
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Epic age (traditional belief)",
+          "title": "Ayodhya in the Ramayana",
+          "description": "In the Ramayana, Ayodhya is the capital of the ancient Kosala kingdom and the city of Lord Rama. This is a religious and literary tradition, not proven history.",
+          "class": "legend",
+          "src": [
+            "ay_city"
+          ]
+        },
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "c. 6th to 5th century BCE",
+          "title": "Saketa as a trading city of Kosala",
+          "description": "Early Buddhist and Jain texts mention Saketa, the older name of Ayodhya, as an important city of the Kosala kingdom, ruled at that time by Prasenajit. The texts describe it as a prosperous trading town and say that Gautama Buddha and Mahavira stayed here.",
+          "class": "interpretation",
+          "src": [
+            "ay_gk",
+            "ay_city"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1722,
+          "year_end": 1722,
+          "period_label": "1722",
+          "title": "Saadat Khan is given charge of Awadh; Faizabad becomes the Nawabs' first capital",
+          "description": "Until about 1719 Awadh was a province of the Mughal Empire governed by a governor chosen by the emperor. In 1722 the Mughal court gave Saadat Khan the charge of Awadh, and as Mughal power weakened, Awadh became almost independent. Faizabad was the first capital of the Awadh kingdom of the Nawabs.",
+          "class": "verified_fact",
+          "src": [
+            "ay_asianage",
+            "ay_fzhist",
+            "ay_kiddle"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1754,
+          "year_end": 1775,
+          "period_label": "1754 to 1775",
+          "title": "Faizabad becomes the capital of the Nawabs of Awadh",
+          "description": "Nawab Safdarjung made Faizabad a military headquarters, and his successor Shuja-ud-Daula developed it as a full capital city. He and his wife Bahu Begum built many gardens, palaces and tombs. The city reached a prosperity it never saw again.",
+          "class": "verified_fact",
+          "src": [
+            "ay_fzhist",
+            "ay_fz"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1775,
+          "year_end": 1775,
+          "period_label": "1775",
+          "title": "Asaf-ud-Daula moves the capital to Lucknow",
+          "description": "After Shuja-ud-Daula died, his son Asaf-ud-Daula, the fourth Nawab, moved the capital of Awadh from Faizabad to Lucknow in 1775. Faizabad declined, though Bahu Begum and the Nawab's grandmother continued to live there.",
+          "class": "verified_fact",
+          "src": [
+            "ay_fzhist",
+            "ay_fz"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1858,
+          "year_end": 1858,
+          "period_label": "1858",
+          "title": "Faizabad cantonment is established",
+          "description": "The British Indian Army established a cantonment at Faizabad in 1858, which is now the Ayodhya Cantonment.",
+          "class": "verified_fact",
+          "src": [
+            "ay_cantt"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1927,
+          "year_end": 1927,
+          "period_label": "19 December 1927",
+          "title": "Ashfaqulla Khan is hanged at Faizabad jail",
+          "description": "The revolutionary Ashfaqulla Khan was hanged in Faizabad jail on 19 December 1927 for his part in the Kakori train robbery of 9 August 1925.",
+          "class": "verified_fact",
+          "src": [
+            "ay_fz"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1975,
+          "year_end": 1975,
+          "period_label": "1975",
+          "title": "Avadh University is established",
+          "description": "Avadh University, later renamed Dr. Ram Manohar Lohia Avadh University, was established at Faizabad in 1975.",
+          "class": "verified_fact",
+          "src": [
+            "ay_dist"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2018,
+          "year_end": 2018,
+          "period_label": "November 2018",
+          "title": "Faizabad district and division are renamed Ayodhya",
+          "description": "In November 2018 the Uttar Pradesh government renamed the Faizabad district Ayodhya and approved renaming Faizabad division as Ayodhya division.",
+          "class": "verified_fact",
+          "src": [
+            "ay_dist",
+            "ay_div"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2019,
+          "year_end": 2019,
+          "period_label": "9 November 2019",
+          "title": "Supreme Court delivers its verdict on the Ayodhya land dispute",
+          "description": "On 9 November 2019 a five-judge bench of the Supreme Court of India unanimously ruled that the 2.77-acre disputed site be handed over to a government-formed trust to build a Ram temple, and ordered that a suitable 5-acre plot in Ayodhya be given for a mosque.",
+          "class": "verified_fact",
+          "src": [
+            "ay_pib",
+            "ay_city"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2020,
+          "year_end": 2020,
+          "period_label": "5 August 2020",
+          "title": "Foundation stone of the Ram Mandir is laid",
+          "description": "The Bhoomi Pujan, or foundation-laying ceremony, of the new Ram Mandir took place on 5 August 2020, marking the start of construction.",
+          "class": "verified_fact",
+          "src": [
+            "ay_pib",
+            "ay_ram"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2024,
+          "year_end": 2024,
+          "period_label": "22 January 2024",
+          "title": "Ram Mandir is consecrated",
+          "description": "The Pran Pratishtha, or consecration, of Ram Lalla at the Ram Mandir took place on 22 January 2024. The temple opened to the public the next day.",
+          "class": "verified_fact",
+          "src": [
+            "ay_pib",
+            "ay_ram"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Ram Janmabhoomi Mandir (Ram Mandir)",
+          "kind": "temple",
+          "built_period": "Construction began 2020; consecrated 22 January 2024",
+          "description": "A temple of Lord Ram built in the traditional Nagara style at the Ram Janmabhoomi site. It was built by the Shri Ram Janmabhoomi Teerth Kshetra Trust after the Supreme Court's 2019 verdict. The idol of Ram Lalla was installed in the sanctum on 22 January 2024. The temple opened to the public on 23 January 2024 and drew over half a million visitors on its first day.",
+          "class": "verified_fact",
+          "src": [
+            "ay_pib",
+            "ay_ram",
+            "ay_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Hanuman Garhi",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A major temple site in Ayodhya dedicated to Hanuman, often listed among the city's must-see places.",
+          "class": "interpretation",
+          "src": [
+            "ay_kiddle"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Ram ki Paidi",
+          "kind": "other",
+          "built_period": null,
+          "description": "A series of ghats on the Saryu river in Ayodhya, where the city's Diwali celebrations are held.",
+          "class": "interpretation",
+          "src": [
+            "ay_kiddle",
+            "ay_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Gulab Bari, Faizabad",
+          "kind": "building",
+          "built_period": "Built by Shuja-ud-Daula in his lifetime (before 1775)",
+          "description": "The Garden of Roses, which contains the tomb of Shuja-ud-Daula, the third Nawab of Awadh. A lime-plastered wall of Lakhauri bricks encloses the tomb, a mosque and an imambara. It is declared a monument of national importance.",
+          "class": "verified_fact",
+          "src": [
+            "ay_gulab",
+            "ay_fz"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Bahu Begum ka Maqbara",
+          "kind": "building",
+          "built_period": "Built after the death of Bahu Begum (1815 or 1816)",
+          "description": "The mausoleum of Bahu Begum, the wife of Nawab Shuja-ud-Daula, at Jawaharbagh in Faizabad. It was built at a reported cost of Rs 3 lakh and is considered one of the finest buildings of its kind in Awadh.",
+          "class": "verified_fact",
+          "src": [
+            "ay_asianage",
+            "ay_fz",
+            "ay_fzhist"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Ram Janmabhoomi Mandir (Ram Mandir)",
+          "description": "A temple of Lord Ram built in the traditional Nagara style at the Ram Janmabhoomi site. It was built by the Shri Ram Janmabhoomi Teerth Kshetra Trust after the Supreme Court's 2019 verdict. The idol of Ram Lalla was installed in the sanctum on 22 January 2024. The temple opened to the public on 23 January 2024 and drew over half a million visitors on its first day.",
+          "best_time": null,
+          "travel_info": "Ayodhya International Airport is in Ayodhya district. The city is the headquarters of the Ayodhya district and division.",
+          "src": [
+            "ay_pib",
+            "ay_ram",
+            "ay_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Hanuman Garhi",
+          "description": "A major temple site in Ayodhya dedicated to Hanuman, often listed among the city's must-see places.",
+          "best_time": null,
+          "travel_info": "Ayodhya International Airport is in Ayodhya district. The city is the headquarters of the Ayodhya district and division.",
+          "src": [
+            "ay_kiddle"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Ram ki Paidi",
+          "description": "A series of ghats on the Saryu river in Ayodhya, where the city's Diwali celebrations are held.",
+          "best_time": null,
+          "travel_info": "Ayodhya International Airport is in Ayodhya district. The city is the headquarters of the Ayodhya district and division.",
+          "src": [
+            "ay_kiddle",
+            "ay_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Gulab Bari, Faizabad",
+          "description": "The Garden of Roses, which contains the tomb of Shuja-ud-Daula, the third Nawab of Awadh. A lime-plastered wall of Lakhauri bricks encloses the tomb, a mosque and an imambara. It is declared a monument of national importance.",
+          "best_time": null,
+          "travel_info": "Ayodhya International Airport is in Ayodhya district. The city is the headquarters of the Ayodhya district and division.",
+          "src": [
+            "ay_gulab",
+            "ay_fz"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Bahu Begum ka Maqbara",
+          "description": "The mausoleum of Bahu Begum, the wife of Nawab Shuja-ud-Daula, at Jawaharbagh in Faizabad. It was built at a reported cost of Rs 3 lakh and is considered one of the finest buildings of its kind in Awadh.",
+          "best_time": null,
+          "travel_info": "Ayodhya International Airport is in Ayodhya district. The city is the headquarters of the Ayodhya district and division.",
+          "src": [
+            "ay_asianage",
+            "ay_fz",
+            "ay_fzhist"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages",
+          "description": "At the 2011 Census, about 83.0% of people in the district gave Hindi as their first language, 13.5% Awadhi and 3.1% Urdu.",
+          "class": "verified_fact",
+          "src": [
+            "ay_dist"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Diwali and the Deepotsav lamp record",
+          "description": "Ayodhya's Diwali celebration on the Saryu ghats has become a major event. In 2023 it was reported to have set a Guinness World Record, with 2,223,676 oil lamps lit.",
+          "class": "interpretation",
+          "src": [
+            "ay_kiddle"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Universities and colleges",
+          "description": "Dr. Ram Manohar Lohia Avadh University (1975) is at Faizabad, Acharya Narendra Deva University of Agriculture and Technology is at Kumarganj, and K.S. Saket P.G. College is in Ayodhya city.",
+          "class": "verified_fact",
+          "src": [
+            "ay_dist"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Ayodhya International Airport",
+          "description": "Ayodhya district has an international airport, Ayodhya International Airport.",
+          "class": "verified_fact",
+          "src": [
+            "ay_dist"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Capital city of Awadh before Lucknow",
+          "description": "Faizabad, now part of Ayodhya district, was the first capital of the Nawabs of Awadh, and many of its Nawabi tombs, gardens and palaces survive.",
+          "class": "verified_fact",
+          "src": [
+            "ay_fz",
+            "ay_fzhist"
+          ]
+        }
+      ],
+      "personalities": [
+        {
+          "name": "Shuja-ud-Daula",
+          "category": "Third Nawab of Awadh",
+          "birth_year": 1732,
+          "death_year": 1775,
+          "summary": "Developed Faizabad as the capital of Awadh and built Gulab Bari, where he is buried. He ruled from 1753 to 1775. One source gives 1774 as the year of his death.",
+          "class": "verified_fact",
+          "src": [
+            "ay_fzhist",
+            "ay_gulab"
+          ]
+        },
+        {
+          "name": "Bahu Begum",
+          "category": "Wife of Shuja-ud-Daula",
+          "birth_year": null,
+          "death_year": 1816,
+          "summary": "Married Shuja-ud-Daula in 1743 and lived in Faizabad at the Moti Mahal until her death at the age of about 86. Most of Faizabad's Muslim buildings are attributed to her. Sources give her year of death as 1815 or 1816.",
+          "class": "verified_fact",
+          "src": [
+            "ay_fzhist",
+            "ay_asianage",
+            "ay_fz"
+          ]
+        },
+        {
+          "name": "Ashfaqulla Khan",
+          "category": "Revolutionary and freedom fighter",
+          "birth_year": null,
+          "death_year": 1927,
+          "summary": "Hanged in Faizabad jail on 19 December 1927 for his role in the Kakori train robbery.",
+          "class": "verified_fact",
+          "src": [
+            "ay_fz"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "uttar-pradesh",
+      "slug": "lucknow",
+      "headquarters": "Lucknow",
+      "area_km2": 2528,
+      "population": 4589838,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Lucknow is the capital of Uttar Pradesh and the headquarters of the Lucknow district and division, on the Gomti river. The city is known as the City of Nawabs because it became the capital of Awadh in 1775 under Asaf-ud-Daula, whose rulers left monuments such as the Bara Imambara and Rumi Darwaza. The present district was created by the British in 1856 after they annexed Awadh. The city later played key parts in the Rebellion of 1857 and in the freedom movement.",
+      "src": [
+        "lk_dist",
+        "lk_city",
+        "lk_isd"
+      ],
+      "events": [
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Epic age (traditional belief)",
+          "title": "Tradition links the city's name to Lakshmana",
+          "description": "According to tradition, Lucknow is named after Lakshmana, the brother of Rama in the Ramayana. This is a local tradition, not proven history.",
+          "class": "legend",
+          "src": [
+            "lk_city"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1722,
+          "year_end": 1722,
+          "period_label": "1722",
+          "title": "Awadh under Saadat Khan: a Mughal province becomes almost independent",
+          "description": "Until about 1719 the subah of Awadh, which included Lucknow, was a province of the Mughal Empire administered by a governor appointed by the emperor. In 1722 Saadat Khan was given charge of Awadh. As Mughal rule weakened, Awadh became almost independent under the Nawabs, who later made Lucknow their capital.",
+          "class": "verified_fact",
+          "src": [
+            "lk_city",
+            "ay_asianage",
+            "ay_kiddle"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1775,
+          "year_end": 1775,
+          "period_label": "1775",
+          "title": "Asaf-ud-Daula makes Lucknow the capital of Awadh",
+          "description": "The fourth Nawab of Awadh moved the capital from Faizabad to Lucknow in 1775. Under him and his successors music and dance flourished and many monuments were built.",
+          "class": "verified_fact",
+          "src": [
+            "ay_fzhist",
+            "lk_nic",
+            "lk_city"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1784,
+          "year_end": 1784,
+          "period_label": "1784",
+          "title": "Bara Imambara and Rumi Darwaza are built",
+          "description": "Asaf-ud-Daula built the Bara Imambara in 1784 as part of a relief project for a major famine, which gave work to many people. The Rumi Darwaza was built in the same year.",
+          "class": "verified_fact",
+          "src": [
+            "lk_isd",
+            "lk_nga",
+            "lk_nic"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1801,
+          "year_end": 1801,
+          "period_label": "1801",
+          "title": "Awadh becomes a vassal state of the East India Company",
+          "description": "A treaty signed in 1801 made Awadh a vassal state, controlled by the East India Company. The Nawabs became more like ceremonial rulers.",
+          "class": "interpretation",
+          "src": [
+            "lk_kiddle",
+            "lk_oudh"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1856,
+          "year_end": 1856,
+          "period_label": "1856",
+          "title": "The British annex Awadh and create Lucknow district",
+          "description": "In 1856 the East India Company moved troops to the border and annexed Awadh for alleged maladministration. The Nawab, Wajid Ali Shah, was imprisoned and then exiled to Calcutta. The Lucknow district was created by the British in 1856.",
+          "class": "verified_fact",
+          "src": [
+            "lk_city",
+            "lk_dist",
+            "lk_oudh"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1857,
+          "year_end": 1858,
+          "period_label": "1857 to 1858",
+          "title": "Siege of Lucknow during the Rebellion of 1857",
+          "description": "During the Indian Rebellion of 1857 the British garrison in the Residency was besieged by rebel forces. Begum Hazrat Mahal proclaimed her young son Birjis Qadr the ruler of Awadh and ruled as regent from 5 July 1857 to 3 March 1858. The British took about 18 months to recover the region.",
+          "class": "verified_fact",
+          "src": [
+            "lk_city",
+            "lk_oudh"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1916,
+          "year_end": 1916,
+          "period_label": "1916",
+          "title": "Lucknow Pact is signed at the Congress session",
+          "description": "At the 1916 Indian National Congress session in Lucknow, Mahatma Gandhi, Jawaharlal Nehru and Muhammad Ali Jinnah met for the first time, and the Lucknow Pact was signed, bringing moderates and extremists together.",
+          "class": "verified_fact",
+          "src": [
+            "lk_city"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1925,
+          "year_end": 1927,
+          "period_label": "1925 to 1927",
+          "title": "Kakori conspiracy and the Kakori trial",
+          "description": "The Kakori train robbery took place on 9 August 1925, near Lucknow. The Kakori conspiracy, involving Ram Prasad Bismil, Ashfaq Ullah Khan, Rajendra Nath Lahiri, Roshan Singh and others, and the Kakori trial that followed in Lucknow, captured the imagination of the country.",
+          "class": "verified_fact",
+          "src": [
+            "lk_city",
+            "ay_fz"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2019,
+          "year_end": 2019,
+          "period_label": "December 2019",
+          "title": "Municipal area grows from 402 to 631 square km",
+          "description": "In December 2019, 88 villages were added to Lucknow's municipal limits, which increased the city's area from 402 to 631 square km.",
+          "class": "verified_fact",
+          "src": [
+            "lk_city"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Bara Imambara (Asafi Imambara)",
+          "kind": "building",
+          "built_period": "1784 (works continued to about 1791)",
+          "description": "Built by Nawab Asaf-ud-Daula in 1784 as part of a relief project for a major famine. The complex includes the Asafi Mosque and is famous for the Bhool Bhulaiya, a maze of identical passages about 75 cm wide.",
+          "class": "verified_fact",
+          "src": [
+            "lk_isd",
+            "lk_lex",
+            "lk_kiddle"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Rumi Darwaza",
+          "kind": "building",
+          "built_period": "1784",
+          "description": "A grand gateway built during the reign of Asaf-ud-Daula, near the Bara Imambara. It is one of Lucknow's best-known landmarks.",
+          "class": "verified_fact",
+          "src": [
+            "lk_nga",
+            "lk_lex",
+            "lk_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Chhota Imambara (Husainabad Imambara)",
+          "kind": "building",
+          "built_period": "1837",
+          "description": "The Husainabad Imambara was built by Muhammad Ali Shah in 1837. Together with the nearby Hussainabad Clock Tower it is among the attractions of the district.",
+          "class": "verified_fact",
+          "src": [
+            "lk_lex",
+            "lk_isd",
+            "lk_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "The Residency and Shaheed Smarak",
+          "kind": "building",
+          "built_period": null,
+          "description": "The ruined Residency, still scarred by gunfire, is where the British garrison was besieged by rebels in 1857. The site is now a park with a museum, and the Shaheed Smarak is nearby.",
+          "class": "verified_fact",
+          "src": [
+            "lk_city",
+            "lk_lex"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Jama Masjid",
+          "kind": "mosque",
+          "built_period": "1845",
+          "description": "One of the main mosques of old Lucknow, built in the Nawabi period.",
+          "class": "interpretation",
+          "src": [
+            "lk_lex"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Bara Imambara (Asafi Imambara)",
+          "description": "Built by Nawab Asaf-ud-Daula in 1784 as part of a relief project for a major famine. The complex includes the Asafi Mosque and is famous for the Bhool Bhulaiya, a maze of identical passages about 75 cm wide.",
+          "best_time": null,
+          "travel_info": "Lucknow is the capital of Uttar Pradesh. Charbagh Railway Station is the city's main station.",
+          "src": [
+            "lk_isd",
+            "lk_lex",
+            "lk_kiddle"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Rumi Darwaza",
+          "description": "A grand gateway built during the reign of Asaf-ud-Daula, near the Bara Imambara. It is one of Lucknow's best-known landmarks.",
+          "best_time": null,
+          "travel_info": "Lucknow is the capital of Uttar Pradesh. Charbagh Railway Station is the city's main station.",
+          "src": [
+            "lk_nga",
+            "lk_lex",
+            "lk_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Chhota Imambara (Husainabad Imambara)",
+          "description": "The Husainabad Imambara was built by Muhammad Ali Shah in 1837. Together with the nearby Hussainabad Clock Tower it is among the attractions of the district.",
+          "best_time": null,
+          "travel_info": "Lucknow is the capital of Uttar Pradesh. Charbagh Railway Station is the city's main station.",
+          "src": [
+            "lk_lex",
+            "lk_isd",
+            "lk_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "The Residency and Shaheed Smarak",
+          "description": "The ruined Residency, still scarred by gunfire, is where the British garrison was besieged by rebels in 1857. The site is now a park with a museum, and the Shaheed Smarak is nearby.",
+          "best_time": null,
+          "travel_info": "Lucknow is the capital of Uttar Pradesh. Charbagh Railway Station is the city's main station.",
+          "src": [
+            "lk_city",
+            "lk_lex"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Jama Masjid",
+          "description": "One of the main mosques of old Lucknow, built in the Nawabi period.",
+          "best_time": null,
+          "travel_info": "Lucknow is the capital of Uttar Pradesh. Charbagh Railway Station is the city's main station.",
+          "src": [
+            "lk_lex"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages",
+          "description": "At the 2011 Census, about 89.2% of people in the district gave Hindi as their first language, 7.6% Urdu and 1.6% Awadhi.",
+          "class": "verified_fact",
+          "src": [
+            "lk_dist"
+          ]
+        },
+        {
+          "topic": "art",
+          "title": "Music, dance and court culture of the Nawabs",
+          "description": "Under the Nawabs of Awadh, music and dance flourished in Lucknow, and the court's refined style shaped the city's culture.",
+          "class": "verified_fact",
+          "src": [
+            "lk_city",
+            "lk_oudh"
+          ]
+        },
+        {
+          "topic": "industry",
+          "title": "Education, commerce, aerospace and finance",
+          "description": "Lucknow is an important centre of education, commerce, aerospace and finance. Lucknow district's nominal GDP was reported as about Rs 1,31,200 crore in 2022 to 2023.",
+          "class": "verified_fact",
+          "src": [
+            "lk_city"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Nicknames of Lucknow",
+          "description": "Lucknow has been called the City of Nawabs, the Golden City of India, the Constantinople of the East and Shiraz-e-Hind.",
+          "class": "interpretation",
+          "src": [
+            "lk_city"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "A city of firsts and turning points",
+          "description": "Lucknow hosted the 1916 Congress session where the Lucknow Pact was signed, the 1857 siege of the Residency and the Kakori trial.",
+          "class": "verified_fact",
+          "src": [
+            "lk_city"
+          ]
+        }
+      ],
+      "personalities": [
+        {
+          "name": "Asaf-ud-Daula",
+          "category": "Fourth Nawab of Awadh",
+          "birth_year": 1748,
+          "death_year": 1797,
+          "summary": "Moved the capital of Awadh to Lucknow in 1775 and ruled until 1797. He built the Bara Imambara, the Rumi Darwaza and the Daulat Khana.",
+          "class": "verified_fact",
+          "src": [
+            "ay_fzhist",
+            "lk_nic"
+          ]
+        },
+        {
+          "name": "Wajid Ali Shah",
+          "category": "Last Nawab of Awadh",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Imprisoned and then exiled to Calcutta by the East India Company after the annexation of Awadh in 1856.",
+          "class": "verified_fact",
+          "src": [
+            "lk_city"
+          ]
+        },
+        {
+          "name": "Begum Hazrat Mahal",
+          "category": "Regent of Awadh in 1857 and 1858",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Wife of Wajid Ali Shah. In 1857 she proclaimed her young son Birjis Qadr the ruler of Awadh and ruled as regent against the British until March 1858.",
+          "class": "verified_fact",
+          "src": [
+            "lk_oudh",
+            "lk_city"
+          ]
+        },
+        {
+          "name": "Ram Prasad Bismil",
+          "category": "Revolutionary",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Named among the leaders of the Kakori conspiracy of 1925, whose trial took place in Lucknow.",
+          "class": "verified_fact",
+          "src": [
+            "lk_city"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "uttar-pradesh",
+      "slug": "mathura",
+      "headquarters": "Mathura",
+      "area_km2": 3333,
+      "population": 2547184,
+      "census_year": 2011,
+      "lat": 27.4925,
+      "lng": 77.67361,
+      "overview": "Mathura is a district in the Agra division of Uttar Pradesh, on the banks of the Yamuna, with its headquarters at Mathura. It lies at the centre of the cultural region of Braj and is traditionally the birthplace of Krishna. Vrindavan, Govardhan and Barsana, all in the district, are among the most important Krishna pilgrimage places. Mathura was also a capital of the Kushan dynasty and a famous centre of ancient art.",
+      "src": [
+        "mt_dist",
+        "mt_city",
+        "mt_isd"
+      ],
+      "events": [
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Epic age (traditional belief)",
+          "title": "Mathura as the birthplace of Krishna",
+          "description": "Mathura is believed to be the homeland and birthplace of Krishna, who belonged to the Yadu dynasty. A plaque of the Archaeological Survey of India at the Mathura Museum records that the city is mentioned in the Ramayana. These are religious traditions.",
+          "class": "legend",
+          "src": [
+            "mt_city",
+            "mt_dist"
+          ]
+        },
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Around the 1st to 3rd century CE",
+          "title": "Mathura becomes a capital of the Kushans and a centre of art",
+          "description": "Mathura was one of the two capitals of the Kushan dynasty, the other being Purushapura (Peshawar). Mathura art and culture reached its peak under the Kushan rulers Kanishka, Huvishka and Vasudeva.",
+          "class": "verified_fact",
+          "src": [
+            "mt_dist",
+            "mt_kiddle"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1018,
+          "year_end": 1018,
+          "period_label": "1018",
+          "title": "Mahmud of Ghazni attacks Mathura",
+          "description": "Mathura was sacked and many of its temples were destroyed by Mahmud of Ghazni, with the date given as 1018 in Wikipedia's account. A new temple at Katra, which replaced the earlier one, is said to have been built in 1150.",
+          "class": "verified_fact",
+          "src": [
+            "mt_dist",
+            "mt_kiddle"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1489,
+          "year_end": 1517,
+          "period_label": "1489 to 1517",
+          "title": "Sikandar Lodi's rule and the sack of Mathura",
+          "description": "Mathura was sacked again by Sikandar Lodi, who ruled the Delhi Sultanate from 1489 to 1517.",
+          "class": "verified_fact",
+          "src": [
+            "mt_dist"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1815,
+          "year_end": 1815,
+          "period_label": "1815",
+          "title": "Dwarkadheesh Temple is built",
+          "description": "Seth Gokuldas Parikh, the treasurer of Gwalior, built the Dwarkadheesh Temple in 1815, a few metres from the place believed to be Krishna's birthplace. Some accounts give 1814.",
+          "class": "verified_fact",
+          "src": [
+            "mt_dist"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Dwarkadheesh Temple",
+          "kind": "temple",
+          "built_period": "1815",
+          "description": "A major Krishna temple in Mathura, built in 1815 by Seth Gokuldas Parikh, the treasurer of Gwalior. It stands a few metres from the place believed to be Krishna's birthplace.",
+          "class": "verified_fact",
+          "src": [
+            "mt_dist",
+            "mt_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Mathura Museum",
+          "kind": "museum",
+          "built_period": null,
+          "description": "A museum in Mathura where a plaque of the Archaeological Survey of India records that the city is mentioned in the Ramayana. Mathura is famous for the Mathura school of Kushan-era art.",
+          "class": "verified_fact",
+          "src": [
+            "mt_city",
+            "mt_kiddle"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Vishram Ghat",
+          "kind": "other",
+          "built_period": null,
+          "description": "A well-known bathing ghat on the Yamuna river in Mathura, shown among the city's main sights.",
+          "class": "interpretation",
+          "src": [
+            "mt_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Vrindavan temples",
+          "kind": "temple",
+          "built_period": null,
+          "description": "Vrindavan has many Krishna temples, including the Radha Madanmohan, Radha Damodar and Radha Vallabh temples, Prem Mandir and the ISKCON temple.",
+          "class": "interpretation",
+          "src": [
+            "mt_vrin"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Barsana (Radha Rani Temple)",
+          "kind": "temple",
+          "built_period": null,
+          "description": "Barsana, in Mathura district, has the Radha Rani temple. Barsana is part of the Krishna pilgrimage circuit along with Mathura, Vrindavan and Govardhan.",
+          "class": "interpretation",
+          "src": [
+            "mt_dist",
+            "mt_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Govardhan: Mansi Ganga, Radha Kund and Kusum Sarovar",
+          "kind": "other",
+          "built_period": null,
+          "description": "Govardhan, in the district, has water bodies such as Mansi Ganga, Radha Kund and Kusum Sarovar, which are important pilgrimage places.",
+          "class": "interpretation",
+          "src": [
+            "mt_dist"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Dwarkadheesh Temple",
+          "description": "A major Krishna temple in Mathura, built in 1815 by Seth Gokuldas Parikh, the treasurer of Gwalior. It stands a few metres from the place believed to be Krishna's birthplace.",
+          "best_time": null,
+          "travel_info": "Mathura is about 57.6 km north of Agra and 146 to 166 km south-east of Delhi (sources differ). Vrindavan is about 14.5 km from Mathura and Govardhan about 22 km.",
+          "src": [
+            "mt_dist",
+            "mt_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Mathura Museum",
+          "description": "A museum in Mathura where a plaque of the Archaeological Survey of India records that the city is mentioned in the Ramayana. Mathura is famous for the Mathura school of Kushan-era art.",
+          "best_time": null,
+          "travel_info": "Mathura is about 57.6 km north of Agra and 146 to 166 km south-east of Delhi (sources differ). Vrindavan is about 14.5 km from Mathura and Govardhan about 22 km.",
+          "src": [
+            "mt_city",
+            "mt_kiddle"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Vishram Ghat",
+          "description": "A well-known bathing ghat on the Yamuna river in Mathura, shown among the city's main sights.",
+          "best_time": null,
+          "travel_info": "Mathura is about 57.6 km north of Agra and 146 to 166 km south-east of Delhi (sources differ). Vrindavan is about 14.5 km from Mathura and Govardhan about 22 km.",
+          "src": [
+            "mt_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Vrindavan temples",
+          "description": "Vrindavan has many Krishna temples, including the Radha Madanmohan, Radha Damodar and Radha Vallabh temples, Prem Mandir and the ISKCON temple.",
+          "best_time": null,
+          "travel_info": "Mathura is about 57.6 km north of Agra and 146 to 166 km south-east of Delhi (sources differ). Vrindavan is about 14.5 km from Mathura and Govardhan about 22 km.",
+          "src": [
+            "mt_vrin"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Barsana (Radha Rani Temple)",
+          "description": "Barsana, in Mathura district, has the Radha Rani temple. Barsana is part of the Krishna pilgrimage circuit along with Mathura, Vrindavan and Govardhan.",
+          "best_time": null,
+          "travel_info": "Mathura is about 57.6 km north of Agra and 146 to 166 km south-east of Delhi (sources differ). Vrindavan is about 14.5 km from Mathura and Govardhan about 22 km.",
+          "src": [
+            "mt_dist",
+            "mt_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Govardhan: Mansi Ganga, Radha Kund and Kusum Sarovar",
+          "description": "Govardhan, in the district, has water bodies such as Mansi Ganga, Radha Kund and Kusum Sarovar, which are important pilgrimage places.",
+          "best_time": null,
+          "travel_info": "Mathura is about 57.6 km north of Agra and 146 to 166 km south-east of Delhi (sources differ). Vrindavan is about 14.5 km from Mathura and Govardhan about 22 km.",
+          "src": [
+            "mt_dist"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages",
+          "description": "At the 2011 Census, about 75.2% of people in the district gave Hindi as their first language, 22.3% Braj Bhasha and 0.8% Urdu. Braj Bhasha is the traditional language of the Braj region.",
+          "class": "verified_fact",
+          "src": [
+            "mt_dist"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Janmashtami",
+          "description": "Janmashtami, the birthday of Krishna, is celebrated on a grand scale in Mathura every year. Holi celebrations in Mathura are also among its best-known festivals.",
+          "class": "interpretation",
+          "src": [
+            "mt_city"
+          ]
+        },
+        {
+          "topic": "custom",
+          "title": "The Krishna pilgrimage circuit",
+          "description": "Mathura is part of the Krishna circuit of pilgrimage places that also includes Vrindavan, Barsana, Govardhan, Kurukshetra and Dwarka. Mathura, Vrindavan, Barsana and Bhandirvan are considered centres of Radha and Krishna worship.",
+          "class": "verified_fact",
+          "src": [
+            "mt_city",
+            "mt_vrin"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Visitors far outnumber residents on festival days",
+          "description": "On normal days the floating population of Mathura's urban area is between 100,000 and 125,000 a day, and on festive and auspicious days it is more than twice that figure.",
+          "class": "verified_fact",
+          "src": [
+            "mt_dist"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Vrindavan",
+          "description": "Vrindavan, in Mathura district, had a population of 63,005 in 2011 and is one of the most sacred places in Vaishnavism.",
+          "class": "verified_fact",
+          "src": [
+            "mt_vrin",
+            "mt_dist"
+          ]
+        }
+      ],
+      "personalities": [
+        {
+          "name": "Krishna",
+          "category": "Central figure of Braj tradition",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Believed to have been born in Mathura into the Yadu dynasty. He is the central figure of Braj worship and of the Krishna pilgrimage circuit. This is a religious tradition.",
+          "class": "legend",
+          "src": [
+            "mt_city",
+            "mt_dist"
+          ]
+        },
+        {
+          "name": "Kanishka",
+          "category": "Kushan emperor",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "A Kushan emperor under whom Mathura, one of the dynasty's capitals, reached the peak of its art and culture, together with Huvishka and Vasudeva.",
+          "class": "verified_fact",
+          "src": [
+            "mt_dist",
+            "mt_kiddle"
+          ]
+        },
+        {
+          "name": "Seth Gokuldas Parikh",
+          "category": "Treasurer of Gwalior",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Built the Dwarkadheesh Temple in Mathura in 1815.",
+          "class": "verified_fact",
+          "src": [
+            "mt_dist"
+          ]
+        }
+      ]
+    }
+  ]
+}

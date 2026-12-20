@@ -10,7 +10,8 @@ import { makeT } from "@/lib/i18n";
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type R = any;
 
-export default async function Home() {
+export default async function Home({ searchParams }: { searchParams: Promise<{ deleted?: string }> }) {
+  const { deleted } = await searchParams;
   const lang = await getLang();
   const tr = makeT(lang);
   const supabase = await createClient();
@@ -23,6 +24,7 @@ export default async function Home() {
 
   return (
     <main className="keep-dark min-h-screen bg-[#0B1F3A] text-[#F3EBDD]">
+      {deleted && <p className="bg-[#C9A24B] px-4 py-2 text-center text-sm text-[#0B1F3A]">Your account and data have been deleted.</p>}
       <div className="flex justify-end px-4 pt-3"><LangToggle lang={lang} /></div>
       <section className="mx-auto flex min-h-[70vh] max-w-3xl flex-col items-center justify-center px-6 text-center">
         <Compass className="mb-4 text-[#C9A24B]" size={48} />

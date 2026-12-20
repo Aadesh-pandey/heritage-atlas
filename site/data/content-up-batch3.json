@@ -1,0 +1,1673 @@
+{
+  "sources": {
+    "vr_dist": {
+      "title": "Varanasi district",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Varanasi_district"
+    },
+    "vr_city": {
+      "title": "Varanasi",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Varanasi"
+    },
+    "vr_isd": {
+      "title": "District Level Information of Varanasi (Uttar Pradesh)",
+      "publisher": "IndiaStat",
+      "url": "https://www.indiastatdistricts.com/uttarpradesh/varanasi-district"
+    },
+    "vr_ic": {
+      "title": "Varanasi: Historic Cities of India",
+      "publisher": "Indian Culture Portal, Ministry of Culture, Government of India",
+      "url": "https://indianculture.gov.in/historic-cities-of-india/title=Varanasi/nid=2790202"
+    },
+    "vr_kid": {
+      "title": "Benares",
+      "publisher": "Kiddle (Wikipedia-based encyclopedia)",
+      "url": "https://kids.kiddle.co/Benares"
+    },
+    "st_dist": {
+      "title": "Sitapur district",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Sitapur_district"
+    },
+    "st_city": {
+      "title": "Sitapur",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Sitapur"
+    },
+    "st_isd": {
+      "title": "District Level Information of Sitapur (Uttar Pradesh)",
+      "publisher": "IndiaStat",
+      "url": "https://www.indiastatdistricts.com/uttarpradesh/sitapur-district"
+    },
+    "st_nic": {
+      "title": "Religious places",
+      "publisher": "District Sitapur, Government of Uttar Pradesh",
+      "url": "https://sitapur.nic.in/religious-places/"
+    },
+    "st_people": {
+      "title": "Famous personalities",
+      "publisher": "District Sitapur, Government of Uttar Pradesh",
+      "url": "https://sitapur.nic.in/famous-personalities/"
+    },
+    "st_eye": {
+      "title": "Brief History of our Eye Hospital",
+      "publisher": "Sitapur Eye Hospital",
+      "url": "https://sitapureyehospital.org/history"
+    },
+    "st_cehj": {
+      "title": "Improving cataract output in India: a joined-up approach",
+      "publisher": "Community Eye Health Journal",
+      "url": "https://cehjournal.org/?p=35077"
+    },
+    "st_nai": {
+      "title": "Naimisharanya",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Naimisharanya"
+    },
+    "st_vyasa": {
+      "title": "Vyasa Peetha",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Vyasa_Peetha"
+    },
+    "st_suta": {
+      "title": "Suta Gaddi",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Suta_Gaddi"
+    },
+    "st_rt": {
+      "title": "Chakratirth",
+      "publisher": "Rural Tourism, Ministry of Tourism, Government of India",
+      "url": "https://rural.tourism.gov.in/Chakratirth-attraction.html"
+    },
+    "st_rt2": {
+      "title": "Naimisaradya",
+      "publisher": "Rural Tourism, Ministry of Tourism, Government of India",
+      "url": "https://rural.tourism.gov.in/Naimisaradya-destination.html"
+    },
+    "st_temple": {
+      "title": "Shri Naimishnath Vishnu Temple",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Shri_Naimishnath_Vishnu_Temple"
+    },
+    "st_mis": {
+      "title": "Misrikh",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Misrikh"
+    },
+    "st_kh": {
+      "title": "Khairabad, Sitapur",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Khairabad,_Sitapur"
+    },
+    "am_dist": {
+      "title": "Amroha district",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Amroha_district"
+    },
+    "am_city": {
+      "title": "Amroha",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Amroha"
+    },
+    "am_isd": {
+      "title": "District Level Information of Jyotiba Phule Nagar / Amroha (Uttar Pradesh)",
+      "publisher": "IndiaStat",
+      "url": "https://www.indiastatdistricts.com/uttarpradesh/jyotibaphulenagar-amroha-district"
+    },
+    "am_places": {
+      "title": "Places to Visit",
+      "publisher": "District Amroha, Government of Uttar Pradesh",
+      "url": "https://amroha.nic.in/places-of-interest/"
+    },
+    "am_hist": {
+      "title": "History of Amroha",
+      "publisher": "District Amroha, Government of Uttar Pradesh",
+      "url": "https://amroha.nic.in/?p=23325"
+    },
+    "am_div": {
+      "title": "History and heritage of the Moradabad region",
+      "publisher": "Moradabad Division, Government of Uttar Pradesh",
+      "url": "https://moradabaddivision.nic.in/?p=6502"
+    },
+    "am_court": {
+      "title": "History",
+      "publisher": "District Court Amroha, eCourts, Government of India",
+      "url": "https://amroha.dcourts.gov.in/?p=5859"
+    },
+    "am_syed": {
+      "title": "Amrohi Syed",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Amrohi_Syed"
+    },
+    "am_local": {
+      "title": "Amroha",
+      "publisher": "amroha.co.in (local website, secondary source)",
+      "url": "https://amroha.co.in"
+    },
+    "am_maps": {
+      "title": "Jyotiba Phule Nagar District Map",
+      "publisher": "Maps of India",
+      "url": "https://www.mapsofindia.com/maps/uttarpradesh/districts/jyotibaphulenagar.htm"
+    },
+    "am_gaj": {
+      "title": "Gajraula",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Gajraula"
+    },
+    "ka_dist": {
+      "title": "Kaushambi district",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Kaushambi_district"
+    },
+    "ka_kos": {
+      "title": "Kosambi",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Kosambi"
+    },
+    "ka_isd": {
+      "title": "District Level Information of Kaushambi (Uttar Pradesh)",
+      "publisher": "IndiaStat",
+      "url": "https://www.indiastatdistricts.com/uttarpradesh/kaushambi-district"
+    },
+    "ka_up": {
+      "title": "Kaushambi",
+      "publisher": "Government of Uttar Pradesh (NRI portal)",
+      "url": "https://nri.up.gov.in/article/en/kaushambi2"
+    },
+    "ka_div": {
+      "title": "Kaushambi district",
+      "publisher": "Prayagraj Division, Government of Uttar Pradesh",
+      "url": "https://prayagrajdivision.nic.in/kaushambi-district/"
+    },
+    "ka_maps": {
+      "title": "Kaushambi District Map",
+      "publisher": "Maps of India",
+      "url": "https://www.mapsofindia.com/maps/uttarpradesh/districts/kaushambi.htm"
+    },
+    "ka_dara": {
+      "title": "Daranagar",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Daranagar"
+    }
+  },
+  "districts": [
+    {
+      "state_slug": "uttar-pradesh",
+      "slug": "varanasi",
+      "headquarters": "Varanasi",
+      "area_km2": 1535,
+      "population": 3676841,
+      "census_year": 2011,
+      "lat": 25.31889,
+      "lng": 83.01278,
+      "overview": "Varanasi, also called Benares or Kashi, is a district of Uttar Pradesh on the left bank of the Ganga, with the holy city of Varanasi as its headquarters. It is a sacred city for Hindus, Buddhists and Jains. Sarnath, where the Buddha gave his first sermon, lies nearby. The city is known for its ghats, the Kashi Vishwanath Temple, Banaras Hindu University, Ramnagar Fort and Banarasi silk.",
+      "src": [
+        "vr_dist",
+        "vr_city",
+        "vr_isd"
+      ],
+      "events": [
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Ancient (traditional belief)",
+          "title": "Varanasi in Hindu mythology",
+          "description": "According to Hindu mythology, Varanasi was founded by Shiva. This is a religious tradition, not proven history.",
+          "class": "legend",
+          "src": [
+            "vr_city"
+          ]
+        },
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "c. 1800 to 800 BCE (archaeological finds)",
+          "title": "Early settlement at Varanasi",
+          "description": "Recent excavations, including in 2014, found objects from as far back as about 800 BCE, and other finds suggest people lived in the area around 1800 BCE.",
+          "class": "interpretation",
+          "src": [
+            "vr_kid",
+            "vr_city"
+          ]
+        },
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Time of the Buddha (about 5th century BCE)",
+          "title": "The Buddha gives his first sermon at Sarnath",
+          "description": "When the Buddha lived, Varanasi was part of the Kingdom of Kashi. He gave his first sermon, The Setting in Motion of the Wheel of Dharma, at nearby Sarnath. Sources date it to about 500 BCE, the 5th century BCE or 528 BCE.",
+          "class": "interpretation",
+          "src": [
+            "vr_city",
+            "vr_kid",
+            "vr_ic"
+          ]
+        },
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "3rd century BCE (Ashoka's reign)",
+          "title": "Ashoka builds a stupa and pillar at Sarnath",
+          "description": "In Ashoka's time Buddhism was at its peak. At Sarnath, where the Buddha gave his first sermon, Ashoka raised a stupa and a pillar.",
+          "class": "verified_fact",
+          "src": [
+            "vr_ic"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 635,
+          "year_end": 635,
+          "period_label": "c. 635 CE",
+          "title": "The Chinese traveller Xuanzang visits Varanasi",
+          "description": "The Chinese traveller Xuanzang, also called Hiuen Tsiang, visited Varanasi around 635 CE.",
+          "class": "verified_fact",
+          "src": [
+            "vr_city"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "8th century CE",
+          "title": "Adi Shankara establishes Shiva worship as an official sect",
+          "description": "In the 8th century Adi Shankara made the worship of Shiva an official sect of Varanasi.",
+          "class": "verified_fact",
+          "src": [
+            "vr_city",
+            "vr_kid"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "18th century",
+          "title": "Raja Balwant Singh builds Ramnagar Fort",
+          "description": "Kashi Naresh Raja Balwant Singh built Ramnagar Fort in the 18th century. The Kashi Naresh has lived there since.",
+          "class": "verified_fact",
+          "src": [
+            "vr_isd",
+            "vr_ic",
+            "vr_kid"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1791,
+          "year_end": 1791,
+          "period_label": "1791",
+          "title": "Benares Sanskrit College is founded",
+          "description": "Benares Sanskrit College, described as India's oldest Sanskrit college, was founded in 1791.",
+          "class": "verified_fact",
+          "src": [
+            "vr_kid"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1898,
+          "year_end": 1898,
+          "period_label": "1898",
+          "title": "Annie Besant starts the Central Hindu School",
+          "description": "Annie Besant started the Central Hindu School in 1898 to bring people of all religions together. It later helped create Banaras Hindu University.",
+          "class": "verified_fact",
+          "src": [
+            "vr_kid"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1911,
+          "year_end": 1911,
+          "period_label": "1911 (some sources say 1910)",
+          "title": "Benares becomes a princely state",
+          "description": "The British made Benares a princely state, with Ramnagar as its capital. It did not include the city of Varanasi itself.",
+          "class": "verified_fact",
+          "src": [
+            "vr_kid",
+            "vr_city"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1916,
+          "year_end": 1916,
+          "period_label": "1916",
+          "title": "Banaras Hindu University is founded",
+          "description": "Madan Mohan Malaviya and Annie Besant founded Banaras Hindu University in 1916, India's first modern residential university.",
+          "class": "verified_fact",
+          "src": [
+            "vr_ic",
+            "vr_city",
+            "vr_kid"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1921,
+          "year_end": 1921,
+          "period_label": "1921",
+          "title": "Kashi Vidyapith is established",
+          "description": "Mahatma Gandhi Kashi Vidyapith was established in 1921 in response to Mahatma Gandhi's Non-cooperation movement.",
+          "class": "verified_fact",
+          "src": [
+            "vr_city"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2021,
+          "year_end": 2021,
+          "period_label": "2021",
+          "title": "Kashi Vishwanath Corridor is opened",
+          "description": "The Shri Kashi Vishwanath Corridor, which connects the temple with the Ganga ghats, was opened in 2021.",
+          "class": "verified_fact",
+          "src": [
+            "vr_kid"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Kashi Vishwanath Temple",
+          "kind": "temple",
+          "built_period": null,
+          "description": "The temple of Shiva that is the best-known shrine of Varanasi. The Shri Kashi Vishwanath Corridor, connecting the temple with the Ganga, was opened in 2021.",
+          "class": "verified_fact",
+          "src": [
+            "vr_isd",
+            "vr_kid",
+            "vr_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Ghats of Varanasi",
+          "kind": "other",
+          "built_period": null,
+          "description": "The riverfront ghats on the Ganga are the heart of the city. Notable ones include Dashashwamedh Ghat, Manikarnika Ghat, Panchganga Ghat and Harishchandra Ghat.",
+          "class": "verified_fact",
+          "src": [
+            "vr_isd",
+            "vr_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Ramnagar Fort",
+          "kind": "fort",
+          "built_period": "18th century",
+          "description": "A fort of cream-coloured Chunar sandstone on the eastern bank of the Ganga, opposite Tulsi Ghat. It was built by Raja Balwant Singh of Benares in the 18th century and is still the residence of the Kashi Naresh, the Maharaja of Banaras.",
+          "class": "verified_fact",
+          "src": [
+            "vr_isd",
+            "vr_ic"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Sarnath and the Dhamek Stupa",
+          "kind": "archaeological_site",
+          "built_period": null,
+          "description": "Sarnath, close to Varanasi, is where the Buddha gave his first sermon. Emperor Ashoka raised a stupa and a pillar here. The Dhamek Stupa is one of its best-known monuments.",
+          "class": "verified_fact",
+          "src": [
+            "vr_ic",
+            "vr_dist",
+            "vr_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Sankat Mochan Hanuman, Durga, Annapurna and Tulsi Manas temples",
+          "kind": "temple",
+          "built_period": null,
+          "description": "Among the other notable temples of the district are the Sankat Mochan Hanuman Temple, the Durga Temple, the Annapurna Temple, the New Vishwanath Temple and the Tulsi Manas Temple.",
+          "class": "verified_fact",
+          "src": [
+            "vr_isd",
+            "vr_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Banaras Hindu University",
+          "kind": "building",
+          "built_period": "1916",
+          "description": "Founded in 1916 by Madan Mohan Malaviya with Annie Besant, it is described as India's first modern residential university and one of the largest and oldest residential universities in Asia.",
+          "class": "verified_fact",
+          "src": [
+            "vr_isd",
+            "vr_city",
+            "vr_ic"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Kashi Vishwanath Temple",
+          "description": "The temple of Shiva that is the best-known shrine of Varanasi. The Shri Kashi Vishwanath Corridor, connecting the temple with the Ganga, was opened in 2021.",
+          "best_time": null,
+          "travel_info": "Varanasi lies about 121 km downstream of Prayagraj on the Ganga. Sarnath is a short distance from the city.",
+          "src": [
+            "vr_isd",
+            "vr_kid",
+            "vr_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Ghats of Varanasi",
+          "description": "The riverfront ghats on the Ganga are the heart of the city. Notable ones include Dashashwamedh Ghat, Manikarnika Ghat, Panchganga Ghat and Harishchandra Ghat.",
+          "best_time": null,
+          "travel_info": "Varanasi lies about 121 km downstream of Prayagraj on the Ganga. Sarnath is a short distance from the city.",
+          "src": [
+            "vr_isd",
+            "vr_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Ramnagar Fort",
+          "description": "A fort of cream-coloured Chunar sandstone on the eastern bank of the Ganga, opposite Tulsi Ghat. It was built by Raja Balwant Singh of Benares in the 18th century and is still the residence of the Kashi Naresh, the Maharaja of Banaras.",
+          "best_time": null,
+          "travel_info": "Varanasi lies about 121 km downstream of Prayagraj on the Ganga. Sarnath is a short distance from the city.",
+          "src": [
+            "vr_isd",
+            "vr_ic"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Sarnath and the Dhamek Stupa",
+          "description": "Sarnath, close to Varanasi, is where the Buddha gave his first sermon. Emperor Ashoka raised a stupa and a pillar here. The Dhamek Stupa is one of its best-known monuments.",
+          "best_time": null,
+          "travel_info": "Varanasi lies about 121 km downstream of Prayagraj on the Ganga. Sarnath is a short distance from the city.",
+          "src": [
+            "vr_ic",
+            "vr_dist",
+            "vr_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Sankat Mochan Hanuman, Durga, Annapurna and Tulsi Manas temples",
+          "description": "Among the other notable temples of the district are the Sankat Mochan Hanuman Temple, the Durga Temple, the Annapurna Temple, the New Vishwanath Temple and the Tulsi Manas Temple.",
+          "best_time": null,
+          "travel_info": "Varanasi lies about 121 km downstream of Prayagraj on the Ganga. Sarnath is a short distance from the city.",
+          "src": [
+            "vr_isd",
+            "vr_city"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Banaras Hindu University",
+          "description": "Founded in 1916 by Madan Mohan Malaviya with Annie Besant, it is described as India's first modern residential university and one of the largest and oldest residential universities in Asia.",
+          "best_time": null,
+          "travel_info": "Varanasi lies about 121 km downstream of Prayagraj on the Ganga. Sarnath is a short distance from the city.",
+          "src": [
+            "vr_isd",
+            "vr_city",
+            "vr_ic"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages",
+          "description": "At the 2011 Census, about 76.2% of people in the district gave Hindi as their first language, 19.7% Bhojpuri and 3.2% Urdu. Bhojpuri is the native tongue of Varanasi.",
+          "class": "verified_fact",
+          "src": [
+            "vr_dist"
+          ]
+        },
+        {
+          "topic": "art",
+          "title": "Banarasi silk",
+          "description": "Silk weaving, brocade and carpets are among the best-known crafts of Varanasi. Banarasi silk sarees are an important tradition of the city.",
+          "class": "verified_fact",
+          "src": [
+            "vr_city",
+            "vr_kid"
+          ]
+        },
+        {
+          "topic": "industry",
+          "title": "Silk, carpets, crafts, tourism and industry",
+          "description": "Silk weaving, carpets, crafts and tourism employ a significant number of local people. The Banaras Locomotive Works and Bharat Heavy Electricals are also located here.",
+          "class": "verified_fact",
+          "src": [
+            "vr_city"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "A centre of learning",
+          "description": "The district is home to Banaras Hindu University, Mahatma Gandhi Kashi Vidyapith, Sampurnanand Sanskrit Vishwavidyalaya and the Central Institute of Higher Tibetan Studies.",
+          "class": "verified_fact",
+          "src": [
+            "vr_dist",
+            "vr_isd"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "A city of Hindu, Buddhist and Jain thought",
+          "description": "The Indian Culture Portal describes Varanasi as a sacred city at the centre of Hindu, Buddhist and Jain thought.",
+          "class": "verified_fact",
+          "src": [
+            "vr_ic"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Genealogy registers",
+          "description": "The Hindu genealogy registers are kept at Varanasi, and many families come here to trace their ancestors.",
+          "class": "interpretation",
+          "src": [
+            "vr_city"
+          ]
+        }
+      ],
+      "personalities": [
+        {
+          "name": "Rani Lakshmibai (Manu Bai)",
+          "category": "Queen of Jhansi and 1857 rebel leader",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Born at Varanasi as Manu Bai. She later became the queen of Jhansi.",
+          "class": "verified_fact",
+          "src": [
+            "vr_ic"
+          ]
+        },
+        {
+          "name": "Tulsidas",
+          "category": "Poet-saint",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Wrote the Ramcharitmanas at Varanasi, one of the most loved works in Hindi literature.",
+          "class": "verified_fact",
+          "src": [
+            "vr_city"
+          ]
+        },
+        {
+          "name": "Madan Mohan Malaviya",
+          "category": "Educationist and freedom movement leader",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Founded Banaras Hindu University in 1916 together with Annie Besant.",
+          "class": "verified_fact",
+          "src": [
+            "vr_ic",
+            "vr_city"
+          ]
+        },
+        {
+          "name": "Annie Besant",
+          "category": "Educationist and social reformer",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Started the Central Hindu School in 1898 and, with Madan Mohan Malaviya, helped create Banaras Hindu University in 1916.",
+          "class": "verified_fact",
+          "src": [
+            "vr_kid",
+            "vr_city"
+          ]
+        },
+        {
+          "name": "Raja Balwant Singh",
+          "category": "Kashi Naresh, builder of Ramnagar Fort",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Built Ramnagar Fort in the 18th century.",
+          "class": "verified_fact",
+          "src": [
+            "vr_isd",
+            "vr_ic"
+          ]
+        },
+        {
+          "name": "Ustad Bismillah Khan",
+          "category": "Shehnai maestro associated with Varanasi",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Listed among the famous musicians and writers associated with Varanasi.",
+          "class": "interpretation",
+          "src": [
+            "vr_city"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "uttar-pradesh",
+      "slug": "sitapur",
+      "headquarters": "Sitapur",
+      "area_km2": 5743,
+      "population": 4483992,
+      "census_year": 2011,
+      "lat": 27.57,
+      "lng": 80.66,
+      "overview": "Sitapur is a district in the Lucknow division of Uttar Pradesh, about 90 km north of Lucknow, with its headquarters at Sitapur town. It is known for Naimisharanya, an ancient pilgrimage region in Misrikh tehsil, for the Sitapur Eye Hospital, and for an economy built on agriculture and sugar mills. After the British annexed Awadh in 1856 they made Sitapur the headquarters of a new district. Little is known about the district's earlier recorded history.",
+      "src": [
+        "st_dist",
+        "st_city",
+        "st_isd"
+      ],
+      "events": [
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Epic and Puranic age (traditional belief)",
+          "title": "Naimisharanya in the Puranas and the Mahabharata",
+          "description": "Naimisharanya, near modern Nimsar on the Gomti river, is described in the Mahabharata, the Puranas and the Ramayana. According to tradition, Brahma sent a divine wheel to mark the most sacred spot on earth, the sage Suta narrated the 18 Puranas to 88,000 sages here, and Vyasa composed the Puranas. These are religious traditions, not proven history.",
+          "class": "legend",
+          "src": [
+            "st_rt2",
+            "st_nai",
+            "st_suta",
+            "st_vyasa"
+          ]
+        },
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "1st century BCE (traditional claim)",
+          "title": "Tradition says Sitapur was founded by King Vikramaditya",
+          "description": "Sitapur's Wikipedia infobox says the town was founded by King Vikramaditya in the 1st century BCE and named after Sita. This is a traditional claim without documentary support, and the district's own article says little is known about its early history.",
+          "class": "legend",
+          "src": [
+            "st_city",
+            "st_dist"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1856,
+          "year_end": 1856,
+          "period_label": "1856",
+          "title": "The British make Sitapur a district headquarters",
+          "description": "After the British annexed Awadh in 1856, they selected Sitapur as the headquarters of a new district in Khairabad division.",
+          "class": "verified_fact",
+          "src": [
+            "st_dist"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1857,
+          "year_end": 1857,
+          "period_label": "1857",
+          "title": "Maulana Fazl-e-Haq Khairabadi and the revolt of 1857",
+          "description": "Maulana Fazl-e-Haq Khairabadi (1796 to 1861), a scholar of Khairabad in Sitapur district, played a vital role in the Revolt of 1857.",
+          "class": "verified_fact",
+          "src": [
+            "st_isd",
+            "st_kh"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1926,
+          "year_end": 1926,
+          "period_label": "1926 (one source says 1927)",
+          "title": "Sitapur Eye Hospital begins at Khairabad",
+          "description": "Dr. Mahesh Prasad Mehray began an eye hospital in 1926 as a thatched structure at Khairabad, about 5 miles from Sitapur. It grew into one of the biggest eye hospitals in the country. A journal article gives 1927 for its start.",
+          "class": "verified_fact",
+          "src": [
+            "st_eye",
+            "st_cehj"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1945,
+          "year_end": 1945,
+          "period_label": "1 October 1945",
+          "title": "The hospital moves into its Sitapur building",
+          "description": "The foundation of the present Eye Hospital building was laid in 1943, with a trust created from an initial donation of Rs 10,000 by Srimati Naraino Devi. The hospital shifted from Khairabad to the new building at Sitapur on 1 October 1945, with 192 general beds.",
+          "class": "verified_fact",
+          "src": [
+            "st_eye"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Chakra Tirtha (Naimisharanya)",
+          "kind": "other",
+          "built_period": null,
+          "description": "A circular sacred pond, said to be the spot where the divine chakra of Brahma fell and made a cavity that filled with holy water. The government's rural tourism portal calls it one of the most popular Hindu pilgrimage sites in Uttar Pradesh. The Naimishnath Vishnu Temple stands beside the tank and the Gomti river.",
+          "class": "legend",
+          "src": [
+            "st_nic",
+            "st_rt",
+            "st_temple",
+            "st_nai"
+          ],
+          "lat": 27.3485833,
+          "lng": 80.4864472
+        },
+        {
+          "name": "Lalita Devi Temple",
+          "kind": "temple",
+          "built_period": null,
+          "description": "The main temple of the Naimisharanya region, dedicated to Goddess Lalita, a form of Shakti. Tradition counts it among the Shakti Peethas.",
+          "class": "legend",
+          "src": [
+            "st_nic",
+            "st_rt2"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Vyas Gaddi and Suta Gaddi",
+          "kind": "other",
+          "built_period": null,
+          "description": "Places near Chakra Tirtha where, according to tradition, the sage Vyasa divided the Vedas into four and created the Puranas, and where the sage Suta narrated the 18 Puranas to 88,000 sages.",
+          "class": "legend",
+          "src": [
+            "st_nic",
+            "st_vyasa",
+            "st_suta"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Maharishi Dadhichi Ashram, Misrikh",
+          "kind": "other",
+          "built_period": null,
+          "description": "A holy ashram at Misrikh associated with the sage Dadhichi, near Naimisharanya, and a pilgrimage place of the district.",
+          "class": "interpretation",
+          "src": [
+            "st_nic",
+            "st_mis"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Shyamnath Temple, Sitapur",
+          "kind": "temple",
+          "built_period": null,
+          "description": "An old Shiva temple at Purana Sitapur, listed among the religious places of the district.",
+          "class": "interpretation",
+          "src": [
+            "st_nic"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Chakra Tirtha (Naimisharanya)",
+          "description": "A circular sacred pond, said to be the spot where the divine chakra of Brahma fell and made a cavity that filled with holy water. The government's rural tourism portal calls it one of the most popular Hindu pilgrimage sites in Uttar Pradesh. The Naimishnath Vishnu Temple stands beside the tank and the Gomti river.",
+          "best_time": null,
+          "travel_info": "Naimisharanya (Nimsar) is about 30 km from Sitapur town. Sitapur is about 90 km north of Lucknow.",
+          "src": [
+            "st_nic",
+            "st_rt",
+            "st_temple",
+            "st_nai"
+          ],
+          "lat": 27.3485833,
+          "lng": 80.4864472
+        },
+        {
+          "name": "Lalita Devi Temple",
+          "description": "The main temple of the Naimisharanya region, dedicated to Goddess Lalita, a form of Shakti. Tradition counts it among the Shakti Peethas.",
+          "best_time": null,
+          "travel_info": "Naimisharanya (Nimsar) is about 30 km from Sitapur town. Sitapur is about 90 km north of Lucknow.",
+          "src": [
+            "st_nic",
+            "st_rt2"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Vyas Gaddi and Suta Gaddi",
+          "description": "Places near Chakra Tirtha where, according to tradition, the sage Vyasa divided the Vedas into four and created the Puranas, and where the sage Suta narrated the 18 Puranas to 88,000 sages.",
+          "best_time": null,
+          "travel_info": "Naimisharanya (Nimsar) is about 30 km from Sitapur town. Sitapur is about 90 km north of Lucknow.",
+          "src": [
+            "st_nic",
+            "st_vyasa",
+            "st_suta"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Maharishi Dadhichi Ashram, Misrikh",
+          "description": "A holy ashram at Misrikh associated with the sage Dadhichi, near Naimisharanya, and a pilgrimage place of the district.",
+          "best_time": null,
+          "travel_info": "Naimisharanya (Nimsar) is about 30 km from Sitapur town. Sitapur is about 90 km north of Lucknow.",
+          "src": [
+            "st_nic",
+            "st_mis"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Shyamnath Temple, Sitapur",
+          "description": "An old Shiva temple at Purana Sitapur, listed among the religious places of the district.",
+          "best_time": null,
+          "travel_info": "Naimisharanya (Nimsar) is about 30 km from Sitapur town. Sitapur is about 90 km north of Lucknow.",
+          "src": [
+            "st_nic"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages",
+          "description": "At the 2011 Census, about 94.1% of people in the district gave Hindi (or a related language) as their first language and 5.6% Urdu.",
+          "class": "verified_fact",
+          "src": [
+            "st_dist"
+          ]
+        },
+        {
+          "topic": "industry",
+          "title": "Agriculture and sugar mills",
+          "description": "The economy of the district rests mainly on agriculture. The core crops are wheat, rice, urad, sugarcane, mustard, peppermint and groundnut. Sugar, plywood, paper, rice and flour mills are scattered across the district, and Sitapur has five sugar mills.",
+          "class": "verified_fact",
+          "src": [
+            "st_isd",
+            "st_kh"
+          ]
+        },
+        {
+          "topic": "custom",
+          "title": "Naimisharanya pilgrimage",
+          "description": "Naimisharanya, also called Neemsar, is one of Uttar Pradesh's best-known Hindu pilgrimage places. Pilgrims visit Chakra Tirtha, Lalita Devi Temple and Vyas Gaddi.",
+          "class": "verified_fact",
+          "src": [
+            "st_rt",
+            "st_rt2",
+            "st_nic"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Sitapur Eye Hospital",
+          "description": "The Eye Hospital founded by Dr. Mahesh Prasad Mehray became known across India and now runs outreach camps and branches. Its cataract services began in 1935.",
+          "class": "verified_fact",
+          "src": [
+            "st_eye",
+            "st_cehj"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Large villages and towns",
+          "description": "Misrikh (Neemsar) had a population of 18,390 and Hargaon about 20,920 in the census figures given by Wikipedia.",
+          "class": "interpretation",
+          "src": [
+            "st_mis",
+            "st_dist"
+          ]
+        }
+      ],
+      "personalities": [
+        {
+          "name": "Maulana Fazl-e-Haq Khairabadi",
+          "category": "Scholar and freedom fighter",
+          "birth_year": 1796,
+          "death_year": 1861,
+          "summary": "A scholar of Khairabad who played a vital role in the Revolt of 1857.",
+          "class": "verified_fact",
+          "src": [
+            "st_kh",
+            "st_isd"
+          ]
+        },
+        {
+          "name": "Dr. Mahesh Prasad Mehray",
+          "category": "Founder of Sitapur Eye Hospital",
+          "birth_year": 1900,
+          "death_year": null,
+          "summary": "Born in 1900 and from Allahabad, he began an eye hospital at Khairabad in 1926 that made Sitapur known across the world of eye care.",
+          "class": "verified_fact",
+          "src": [
+            "st_eye",
+            "st_people"
+          ]
+        },
+        {
+          "name": "Suta (Ugrashravas)",
+          "category": "Sage of the Puranas",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "According to tradition, the sage Suta narrated the 18 Puranas to 88,000 sages at Naimisharanya. This is a religious tradition.",
+          "class": "legend",
+          "src": [
+            "st_suta"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "uttar-pradesh",
+      "slug": "amroha",
+      "headquarters": "Amroha",
+      "area_km2": 2321,
+      "population": 1840221,
+      "census_year": 2011,
+      "lat": 28.774882,
+      "lng": 78.337612,
+      "overview": "Amroha is a district in the Moradabad division of western Uttar Pradesh, near the Ganga, with its headquarters at Amroha. It was created in 1997 from Moradabad district and was called Jyotiba Phule Nagar until it was renamed Amroha in 2012. The name is said to come from amr and vanam, the mango forest. It is known for mangoes and for its GI-tagged dholaks, and as the birthplace of the filmmaker Kamal Amrohi and the poet Jaun Elia.",
+      "src": [
+        "am_dist",
+        "am_city",
+        "am_isd"
+      ],
+      "events": [
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Ancient (traditional belief)",
+          "title": "Tradition says Amroha was built about 3,000 years ago",
+          "description": "District sources say it is also said that the city was built 3,000 years ago by Amarjodh, the king of Hastinapur, and rebuilt by Amba Devi, the sister of Prithviraj, the king of Delhi. These are local traditions.",
+          "class": "legend",
+          "src": [
+            "am_hist",
+            "am_div"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Before the Mughals",
+          "title": "Tyagi rulers in the region",
+          "description": "Afterwards, according to the district's history page, the area became the state of the Tyagis, who ruled until the Mughals arrived.",
+          "class": "interpretation",
+          "src": [
+            "am_hist"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1272,
+          "year_end": 1340,
+          "period_label": "c. 1272 to 1340",
+          "title": "Sufi saint Syed Sharfuddin Shah Wilayat settles in Amroha",
+          "description": "The Sufi saint Syed Sharfuddin Shah Wilayat, who died in 1340, is said to have arrived in Amroha around 1272. His shrine is among the best-known places of the town.",
+          "class": "interpretation",
+          "src": [
+            "am_syed"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": 1305,
+          "year_end": 1305,
+          "period_label": "20 December 1305",
+          "title": "Battle of Amroha",
+          "description": "On 20 December 1305 an army of the Delhi Sultanate crushed an invading Mongol army near Amroha. A local website is the source used here, so the date should be checked against a scholarly source.",
+          "class": "interpretation",
+          "src": [
+            "am_local"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Mughal period",
+          "title": "Amroha under the Mughals and Awadh",
+          "description": "The area of present Amroha district was part of the Moradabad sarkar of the Delhi Subah under the Mughal empire. Later it came under the control of Awadh.",
+          "class": "verified_fact",
+          "src": [
+            "am_court"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1801,
+          "year_end": 1801,
+          "period_label": "1801",
+          "title": "The area passes to the East India Company",
+          "description": "In 1801 this area came under the British East India Company.",
+          "class": "verified_fact",
+          "src": [
+            "am_div"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1997,
+          "year_end": 1997,
+          "period_label": "24 April 1997 (another account says 15 April)",
+          "title": "Jyotiba Phule Nagar district is created",
+          "description": "The district was carved out of Moradabad district by separating the Amroha, Dhanaura and Hasanpur tehsils. It was named Jyotiba Phule Nagar.",
+          "class": "verified_fact",
+          "src": [
+            "am_dist",
+            "am_isd"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2012,
+          "year_end": 2012,
+          "period_label": "2012",
+          "title": "The district is renamed Amroha",
+          "description": "In 2012 the district was renamed from Jyotiba Phule Nagar to Amroha.",
+          "class": "verified_fact",
+          "src": [
+            "am_dist",
+            "am_isd"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2023,
+          "year_end": 2023,
+          "period_label": "2023",
+          "title": "Amroha dholak receives a Geographical Indication tag",
+          "description": "In 2023 the Amroha dholak was assigned a Geographical Indication (GI) tag.",
+          "class": "verified_fact",
+          "src": [
+            "am_city"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Vasudev Temple and Tulsi Park",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A temple dedicated to Lord Krishna beside an old tank, with Janmashtami celebrated here. Local accounts call it 5,000 years old, which is a tradition rather than documented history.",
+          "class": "interpretation",
+          "src": [
+            "am_places",
+            "am_div"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Dargah of Hazrat Shah Vilayat",
+          "kind": "other",
+          "built_period": null,
+          "description": "The shrine of the Sufi saint Syed Sharfuddin Shah Wilayat, known locally as the shrine of scorpions. Local legend says scorpions here never harm people.",
+          "class": "legend",
+          "src": [
+            "am_places",
+            "am_div",
+            "am_syed",
+            "am_local"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Nasiruddin Sahib ki Majaar",
+          "kind": "other",
+          "built_period": null,
+          "description": "A shrine listed among the important places of Amroha by the district.",
+          "class": "interpretation",
+          "src": [
+            "am_hist",
+            "am_places"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Bayen ka Kuan",
+          "kind": "archaeological_site",
+          "built_period": null,
+          "description": "An old well in Amroha. The Archaeological Survey of India has taken over five ancient sites in the district, including the Bayen ka Kuan.",
+          "class": "verified_fact",
+          "src": [
+            "am_hist",
+            "am_div"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Tigri Dham",
+          "kind": "other",
+          "built_period": null,
+          "description": "A pilgrimage place on the Ganga where the Tigri fair is held. Tradition links the fair with Shravan Kumar.",
+          "class": "interpretation",
+          "src": [
+            "am_div",
+            "am_maps"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Vasudev Temple and Tulsi Park",
+          "description": "A temple dedicated to Lord Krishna beside an old tank, with Janmashtami celebrated here. Local accounts call it 5,000 years old, which is a tradition rather than documented history.",
+          "best_time": null,
+          "travel_info": "Amroha is about 130 km from Delhi and about 5 km from NH 24. The city is on the Delhi to Moradabad railway line.",
+          "src": [
+            "am_places",
+            "am_div"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Dargah of Hazrat Shah Vilayat",
+          "description": "The shrine of the Sufi saint Syed Sharfuddin Shah Wilayat, known locally as the shrine of scorpions. Local legend says scorpions here never harm people.",
+          "best_time": null,
+          "travel_info": "Amroha is about 130 km from Delhi and about 5 km from NH 24. The city is on the Delhi to Moradabad railway line.",
+          "src": [
+            "am_places",
+            "am_div",
+            "am_syed",
+            "am_local"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Nasiruddin Sahib ki Majaar",
+          "description": "A shrine listed among the important places of Amroha by the district.",
+          "best_time": null,
+          "travel_info": "Amroha is about 130 km from Delhi and about 5 km from NH 24. The city is on the Delhi to Moradabad railway line.",
+          "src": [
+            "am_hist",
+            "am_places"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Bayen ka Kuan",
+          "description": "An old well in Amroha. The Archaeological Survey of India has taken over five ancient sites in the district, including the Bayen ka Kuan.",
+          "best_time": null,
+          "travel_info": "Amroha is about 130 km from Delhi and about 5 km from NH 24. The city is on the Delhi to Moradabad railway line.",
+          "src": [
+            "am_hist",
+            "am_div"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Tigri Dham",
+          "description": "A pilgrimage place on the Ganga where the Tigri fair is held. Tradition links the fair with Shravan Kumar.",
+          "best_time": null,
+          "travel_info": "Amroha is about 130 km from Delhi and about 5 km from NH 24. The city is on the Delhi to Moradabad railway line.",
+          "src": [
+            "am_div",
+            "am_maps"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages",
+          "description": "Hindi and Urdu are the main languages of the district.",
+          "class": "interpretation",
+          "src": [
+            "am_maps"
+          ]
+        },
+        {
+          "topic": "art",
+          "title": "Dholak and tabla making",
+          "description": "Amroha is famous for making traditional percussion instruments, especially dholaks and tablas. Handmade dholaks are made from mango and sheesham wood, and the Amroha dholak has a Geographical Indication tag.",
+          "class": "verified_fact",
+          "src": [
+            "am_city",
+            "am_maps"
+          ]
+        },
+        {
+          "topic": "industry",
+          "title": "Mangoes, carpets, wood crafts and industry",
+          "description": "Amroha is known for its mango orchards. The city is also known for carpet making, wood handicrafts and dholak making. Gajraula is an important industrial town on NH 24.",
+          "class": "verified_fact",
+          "src": [
+            "am_city",
+            "am_places",
+            "am_maps"
+          ]
+        },
+        {
+          "topic": "festival",
+          "title": "Tigri fair",
+          "description": "The Tigri fair on the Ganga is held at Tigri Dham, and its history is traced by local experts to the story of Shravan Kumar. On the day of the fair people also donate lamps at sunset.",
+          "class": "interpretation",
+          "src": [
+            "am_div"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Where the name comes from",
+          "description": "The name Amroha is said to come from two Sanskrit words, amr meaning mango and vanam meaning forest.",
+          "class": "verified_fact",
+          "src": [
+            "am_isd"
+          ]
+        }
+      ],
+      "personalities": [
+        {
+          "name": "Kamal Amrohi",
+          "category": "Filmmaker and screenwriter",
+          "birth_year": 1918,
+          "death_year": null,
+          "summary": "Syed Amir Haider Kamal Naqvi, known as Kamal Amrohi, was born at Amroha on 17 January 1918. He was an eminent film director and screenwriter and the husband of the actress Meena Kumari.",
+          "class": "verified_fact",
+          "src": [
+            "am_isd",
+            "am_dist"
+          ]
+        },
+        {
+          "name": "Jaun Elia",
+          "category": "Urdu poet",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "A famous Urdu poet from Amroha, whom the people of the town still remember.",
+          "class": "verified_fact",
+          "src": [
+            "am_dist",
+            "am_div"
+          ]
+        },
+        {
+          "name": "Syed Sadequain Ahmed Naqvi",
+          "category": "Artist",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Listed among the notable people from Amroha as an artist.",
+          "class": "interpretation",
+          "src": [
+            "am_dist"
+          ]
+        },
+        {
+          "name": "Mohammad Shami",
+          "category": "Cricketer",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "An Indian cricketer listed among the notable people from Amroha district.",
+          "class": "interpretation",
+          "src": [
+            "am_dist"
+          ]
+        },
+        {
+          "name": "Ahmad Hasan Amrohi",
+          "category": "Islamic scholar",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "An Islamic scholar from Amroha.",
+          "class": "interpretation",
+          "src": [
+            "am_dist"
+          ]
+        },
+        {
+          "name": "Syed Sharfuddin Shah Wilayat",
+          "category": "Sufi saint",
+          "birth_year": null,
+          "death_year": 1340,
+          "summary": "The Sufi saint who is said to have arrived in Amroha around 1272 and made it a centre of Sufi tradition. His dargah is a revered site.",
+          "class": "interpretation",
+          "src": [
+            "am_syed",
+            "am_div"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "uttar-pradesh",
+      "slug": "kaushambi",
+      "headquarters": "Manjhanpur",
+      "area_km2": 1903,
+      "population": 1599596,
+      "census_year": 2011,
+      "lat": 25.338984,
+      "lng": 81.392899,
+      "overview": "Kaushambi is a district in the Prayagraj division of Uttar Pradesh with its headquarters at Manjhanpur. It was carved out of Allahabad (now Prayagraj) district on 4 April 1997. In ancient times Kosambi was the capital of the Vatsa kingdom, one of the sixteen mahajanapadas, and a prosperous trading city in the Buddha's time. It is also a sacred place of Jainism, and Kara, on the Ganga, was an important seat of governance under the Delhi Sultanate.",
+      "src": [
+        "ka_dist",
+        "ka_kos",
+        "ka_isd"
+      ],
+      "events": [
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Before the Mauryas (c. 6th century BCE)",
+          "title": "Kosambi is the capital of the Vatsa kingdom",
+          "description": "Before the Maurya Empire, Kosambi was the capital of the independent kingdom of Vatsa, one of the sixteen mahajanapadas. By the time of Gautama Buddha it was a very prosperous city with many wealthy merchants, and it was an important trading centre on the Ganga plain.",
+          "class": "verified_fact",
+          "src": [
+            "ka_kos",
+            "ka_div",
+            "ka_maps"
+          ]
+        },
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "3rd century BCE (Ashoka's reign)",
+          "title": "Ashoka places a pillar at Kosambi",
+          "description": "Ashoka considered Kaushambi important and placed a pillar there with inscriptions in Pali. A Jain temple was also built here. The pillar, which carries an edict to the Mahamattas of Kosambi, was later moved and now stands in the Prayagraj Fort.",
+          "class": "verified_fact",
+          "src": [
+            "ka_dist",
+            "ka_kos",
+            "ka_div"
+          ]
+        },
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Ancient (traditional belief)",
+          "title": "Birthplace of the sixth Jain Tirthankara",
+          "description": "Kaushambi is held sacred in Jainism as the birthplace of the sixth Tirthankara, Padmaprabha (Padam Prabhu).",
+          "class": "legend",
+          "src": [
+            "ka_isd",
+            "ka_dist"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Delhi Sultanate period",
+          "title": "Kara becomes a seat of governance",
+          "description": "Kara, on the south bank of the Ganga in this district, became an important centre of governance and was the capital of an iqta of the Delhi Sultanate.",
+          "class": "verified_fact",
+          "src": [
+            "ka_dist"
+          ]
+        },
+        {
+          "era": "medieval",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Mughal period",
+          "title": "Daranagar is founded by Dara Shikoh",
+          "description": "The town of Daranagar in the district was founded by the Mughal prince Dara Shikoh.",
+          "class": "verified_fact",
+          "src": [
+            "ka_dara"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1997,
+          "year_end": 1997,
+          "period_label": "4 April 1997 (one source says 24 April)",
+          "title": "Kaushambi district is created",
+          "description": "The district was carved out of Allahabad (now Prayagraj) district on 4 April 1997, with Manjhanpur as its headquarters.",
+          "class": "verified_fact",
+          "src": [
+            "ka_dist",
+            "ka_isd"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Kosam (ancient Kosambi) archaeological site",
+          "kind": "archaeological_site",
+          "built_period": "Ancient city, period of the Buddha onward",
+          "description": "The ruins of ancient Kosambi, the capital of the Vatsa kingdom, include a large stupa, the ruins of the Ghositarama Buddhist monastery, the city's defences and an Ashokan pillar. The finds from G. R. Sharma's excavations are kept in the Prof. G.R. Sharma Memorial Museum at Allahabad University, the Allahabad Museum and the State Museum, Lucknow.",
+          "class": "verified_fact",
+          "src": [
+            "ka_kos",
+            "ka_up",
+            "ka_dist"
+          ],
+          "lat": 25.338984,
+          "lng": 81.392899
+        },
+        {
+          "name": "Ashokan pillar of Kosambi",
+          "kind": "other",
+          "built_period": "3rd century BCE",
+          "description": "An Ashokan pillar with an inscription in Pali, issued to the Mahamattas of Kosambi, which shows that it was originally here. The pillar now stands inside the fort at Prayagraj.",
+          "class": "verified_fact",
+          "src": [
+            "ka_kos",
+            "ka_div",
+            "ka_dist"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Prabhosa (Prabhasgiri) Jain temple",
+          "kind": "temple",
+          "built_period": null,
+          "description": "A Jain temple and religious place on the bank of the Yamuna river at Manjhanpur, about 50 km north of Prayagraj. Kaushambi is considered the birthplace of the sixth Jain Tirthankara, Padmaprabha.",
+          "class": "verified_fact",
+          "src": [
+            "ka_up",
+            "ka_isd",
+            "ka_dist"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Sheetla Temple, Kara Dham",
+          "kind": "temple",
+          "built_period": null,
+          "description": "The Sheetla Temple of Kara Dham, on the south bank of the Ganga, is one of the district's main attractions. Kara is very old and was once the capital of an iqta of the Delhi Sultanate.",
+          "class": "verified_fact",
+          "src": [
+            "ka_up",
+            "ka_dist"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Kosam (ancient Kosambi) archaeological site",
+          "description": "The ruins of ancient Kosambi, the capital of the Vatsa kingdom, include a large stupa, the ruins of the Ghositarama Buddhist monastery, the city's defences and an Ashokan pillar. The finds from G. R. Sharma's excavations are kept in the Prof. G.R. Sharma Memorial Museum at Allahabad University, the Allahabad Museum and the State Museum, Lucknow.",
+          "best_time": null,
+          "travel_info": "The district is on the south-east side of Prayagraj. The nearest railway station is Bharwari, and Manauri Bazar connects Prayagraj and Kaushambi by rail and the SH-95 bridge.",
+          "src": [
+            "ka_kos",
+            "ka_up",
+            "ka_dist"
+          ],
+          "lat": 25.338984,
+          "lng": 81.392899
+        },
+        {
+          "name": "Ashokan pillar of Kosambi",
+          "description": "An Ashokan pillar with an inscription in Pali, issued to the Mahamattas of Kosambi, which shows that it was originally here. The pillar now stands inside the fort at Prayagraj.",
+          "best_time": null,
+          "travel_info": "The district is on the south-east side of Prayagraj. The nearest railway station is Bharwari, and Manauri Bazar connects Prayagraj and Kaushambi by rail and the SH-95 bridge.",
+          "src": [
+            "ka_kos",
+            "ka_div",
+            "ka_dist"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Prabhosa (Prabhasgiri) Jain temple",
+          "description": "A Jain temple and religious place on the bank of the Yamuna river at Manjhanpur, about 50 km north of Prayagraj. Kaushambi is considered the birthplace of the sixth Jain Tirthankara, Padmaprabha.",
+          "best_time": null,
+          "travel_info": "The district is on the south-east side of Prayagraj. The nearest railway station is Bharwari, and Manauri Bazar connects Prayagraj and Kaushambi by rail and the SH-95 bridge.",
+          "src": [
+            "ka_up",
+            "ka_isd",
+            "ka_dist"
+          ],
+          "lat": null,
+          "lng": null
+        },
+        {
+          "name": "Sheetla Temple, Kara Dham",
+          "description": "The Sheetla Temple of Kara Dham, on the south bank of the Ganga, is one of the district's main attractions. Kara is very old and was once the capital of an iqta of the Delhi Sultanate.",
+          "best_time": null,
+          "travel_info": "The district is on the south-east side of Prayagraj. The nearest railway station is Bharwari, and Manauri Bazar connects Prayagraj and Kaushambi by rail and the SH-95 bridge.",
+          "src": [
+            "ka_up",
+            "ka_dist"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [
+        {
+          "topic": "language",
+          "title": "Languages",
+          "description": "At the 2011 Census, about 98.6% of people in the district gave Hindi as their first language and 1.1% Urdu.",
+          "class": "verified_fact",
+          "src": [
+            "ka_dist"
+          ]
+        },
+        {
+          "topic": "industry",
+          "title": "Agriculture",
+          "description": "Agriculture is the backbone of the district's economy, and more than 90 percent of its people live in rural areas.",
+          "class": "verified_fact",
+          "src": [
+            "ka_isd",
+            "ka_dist"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "A sacred place of Jainism",
+          "description": "Kaushambi is one of the sacred places of Jainism, since it is the birthplace of the sixth Tirthankara, Padmaprabha.",
+          "class": "verified_fact",
+          "src": [
+            "ka_isd"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "The Allahabad pillar came from here",
+          "description": "The Ashokan pillar now in Prayagraj Fort carries an edict addressed to the Mahamattas of Kosambi, which shows it was originally set up here.",
+          "class": "verified_fact",
+          "src": [
+            "ka_kos",
+            "ka_div"
+          ]
+        },
+        {
+          "topic": "fact",
+          "title": "Excavations at Kosambi",
+          "description": "Excavations at Kosambi, led by G. R. Sharma, uncovered part of the residential area near the Ashokan pillar, the Ghositarama monastery, the defences near the eastern gateway and a tower at the north-eastern corner.",
+          "class": "verified_fact",
+          "src": [
+            "ka_kos",
+            "ka_up"
+          ]
+        }
+      ],
+      "personalities": [
+        {
+          "name": "Ashoka",
+          "category": "Mauryan emperor",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Placed a pillar with inscriptions in Pali at Kaushambi, which he considered an important place.",
+          "class": "verified_fact",
+          "src": [
+            "ka_dist",
+            "ka_kos"
+          ]
+        },
+        {
+          "name": "Padmaprabha (Padam Prabhu)",
+          "category": "Sixth Jain Tirthankara",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Kaushambi is held to be his birthplace, which makes it a sacred place for Jains. This is a religious tradition.",
+          "class": "legend",
+          "src": [
+            "ka_isd",
+            "ka_dist"
+          ]
+        },
+        {
+          "name": "Dara Shikoh",
+          "category": "Mughal prince and founder of Daranagar",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Founded the town of Daranagar in the district.",
+          "class": "verified_fact",
+          "src": [
+            "ka_dara"
+          ]
+        },
+        {
+          "name": "G. R. Sharma",
+          "category": "Archaeologist",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Led the excavations at Kosambi. The finds are kept in the museum at Allahabad University that bears his name.",
+          "class": "verified_fact",
+          "src": [
+            "ka_kos"
+          ]
+        }
+      ]
+    }
+  ]
+}

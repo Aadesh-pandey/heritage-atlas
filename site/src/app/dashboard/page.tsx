@@ -2,6 +2,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import Shell from "@/components/Shell";
 import { createClient } from "@/lib/supabase/server";
+import DeleteAccount from "@/components/DeleteAccount";
 import { getLang } from "@/lib/lang";
 import { makeT } from "@/lib/i18n";
 
@@ -75,6 +76,7 @@ export default async function Dashboard() {
         </section>
       </div>
       <Link href="/explore" className="mt-4 inline-block text-sm underline">{tr("Change location")}</Link>
+      <DeleteAccount />
     </Shell>
   );
 }
