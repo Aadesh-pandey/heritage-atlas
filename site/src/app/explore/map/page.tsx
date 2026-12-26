@@ -19,7 +19,9 @@ export default function MapPage() {
         </Link>
       </header>
       <div className="relative min-h-0 flex-1">
-        <WorldMap />
+        <div className="absolute inset-0">
+          <WorldMap />
+        </div>
       </div>
     </main>
   );

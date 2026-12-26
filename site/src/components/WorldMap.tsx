@@ -67,7 +67,9 @@ export default function WorldMap() {
         });
         const loaded = new Promise<void>((res) => map.once("load", () => res()));
         loaded.then(() => {
-          if (!cancelled) setStatus("ready");
+          if (cancelled) return;
+          map.resize();
+          setStatus("ready");
         });
 
         // Country outlines, used so that a tap anywhere inside a country works.
@@ -147,8 +149,8 @@ export default function WorldMap() {
   }, []);
 
   return (
-    <div className="relative h-full w-full bg-[#0B1F3A]">
-      <div ref={box} className="absolute inset-0" />
+    <div className="relative h-full min-h-[60vh] w-full bg-[#0B1F3A]">
+      <div ref={box} style={{ position: "absolute", top: 0, right: 0, bottom: 0, left: 0 }} />
 
       {status === "loading" && (
         <div className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center">
