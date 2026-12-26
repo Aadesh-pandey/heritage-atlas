@@ -1,0 +1,511 @@
+{
+ "state_slug": "tamil-nadu",
+ "sources": {
+  "tn_list": {
+   "title": "List of districts of Tamil Nadu",
+   "publisher": "Wikipedia (secondary source)",
+   "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Tamil_Nadu"
+  },
+  "tn_govt": {
+   "title": "Districts of Tamil Nadu (area and population cited by the list above)",
+   "publisher": "Government of Tamil Nadu",
+   "url": "https://www.tn.gov.in/district_view"
+  }
+ },
+ "districts": [
+  {
+   "slug": "ariyalur",
+   "name": "Ariyalur",
+   "headquarters": "Ariyalur",
+   "area_km2": 2027.6,
+   "population": 754894,
+   "census_year": 2011,
+   "overview": "Ariyalur is a district of Tamil Nadu, with its headquarters at Ariyalur. It was formed on 23 November 2007. The district covers about 2,027.6 square km. At the 2011 Census, its population was about 754,894.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "chengalpattu",
+   "name": "Chengalpattu",
+   "headquarters": "Chengalpattu",
+   "area_km2": 2802.6,
+   "population": 2556244,
+   "census_year": 2011,
+   "overview": "Chengalpattu is a district of Tamil Nadu, with its headquarters at Chengalpattu. It was formed on November 2019. The district covers about 2,802.6 square km. At the 2011 Census, its population was about 2,556,244.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "chennai",
+   "name": "Chennai (formerly Madras)",
+   "headquarters": "Chennai",
+   "area_km2": 462.3,
+   "population": 6748026,
+   "census_year": 2011,
+   "overview": "Chennai (formerly Madras) is a district of Tamil Nadu, with its headquarters at Chennai. It is one of the 13 districts the state had after the reorganisation of states in 1956. The figures below are for the Chennai district as enlarged in January 2018. The district covers about 462.3 square km. At the 2011 Census, its population was about 6,748,026.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "coimbatore",
+   "name": "Coimbatore",
+   "headquarters": "Coimbatore",
+   "area_km2": 4950.7,
+   "population": 3458045,
+   "census_year": 2011,
+   "overview": "Coimbatore is a district of Tamil Nadu, with its headquarters at Coimbatore. It is one of the 13 districts the state had after the reorganisation of states in 1956. The district covers about 4,950.7 square km. At the 2011 Census, its population was about 3,458,045.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "cuddalore",
+   "name": "Cuddalore",
+   "headquarters": "Cuddalore",
+   "area_km2": 3870,
+   "population": 2605914,
+   "census_year": 2011,
+   "overview": "Cuddalore is a district of Tamil Nadu, with its headquarters at Cuddalore. It was formed on 30 September 1993. The district covers about 3,870 square km. At the 2011 Census, its population was about 2,605,914.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "dharmapuri",
+   "name": "Dharmapuri",
+   "headquarters": "Dharmapuri",
+   "area_km2": 4735.7,
+   "population": 1506843,
+   "census_year": 2011,
+   "overview": "Dharmapuri is a district of Tamil Nadu, with its headquarters at Dharmapuri. It was formed on 2 October 1965. The district covers about 4,735.7 square km. At the 2011 Census, its population was about 1,506,843.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "dindigul",
+   "name": "Dindigul",
+   "headquarters": "Dindigul",
+   "area_km2": 6289.1,
+   "population": 2159775,
+   "census_year": 2011,
+   "overview": "Dindigul is a district of Tamil Nadu, with its headquarters at Dindigul. It was formed on 15 September 1985. The district covers about 6,289.1 square km. At the 2011 Census, its population was about 2,159,775.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "erode",
+   "name": "Erode",
+   "headquarters": "Erode",
+   "area_km2": 6036,
+   "population": 2251744,
+   "census_year": 2011,
+   "overview": "Erode is a district of Tamil Nadu, with its headquarters at Erode. It was formed on 31 August 1979. The district covers about 6,036 square km. At the 2011 Census, its population was about 2,251,744.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "kallakurichi",
+   "name": "Kallakurichi",
+   "headquarters": "Kallakurichi",
+   "area_km2": 3440.8,
+   "population": 1370281,
+   "census_year": 2011,
+   "overview": "Kallakurichi is a district of Tamil Nadu, with its headquarters at Kallakurichi. It was formed on 26 November 2019. The district covers about 3,440.8 square km. At the 2011 Census, its population was about 1,370,281.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "kancheepuram",
+   "name": "Kancheepuram",
+   "headquarters": "Kancheepuram",
+   "area_km2": 1800.2,
+   "population": 1166401,
+   "census_year": 2011,
+   "overview": "Kancheepuram is a district of Tamil Nadu, with its headquarters at Kancheepuram. It was formed on 1 July 1997. The district covers about 1,800.2 square km. At the 2011 Census, its population was about 1,166,401.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "kanniyakumari",
+   "name": "Kanniyakumari",
+   "headquarters": "Nagercoil",
+   "area_km2": 1729.2,
+   "population": 1870374,
+   "census_year": 2011,
+   "overview": "Kanniyakumari is a district of Tamil Nadu, with its headquarters at Nagercoil. It is one of the 13 districts the state had after the reorganisation of states in 1956. The district covers about 1,729.2 square km. At the 2011 Census, its population was about 1,870,374.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "karur",
+   "name": "Karur",
+   "headquarters": "Karur",
+   "area_km2": 3022.3,
+   "population": 1064493,
+   "census_year": 2011,
+   "overview": "Karur is a district of Tamil Nadu, with its headquarters at Karur. It was formed on 30 September 1995. The district covers about 3,022.3 square km. At the 2011 Census, its population was about 1,064,493.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "krishnagiri",
+   "name": "Krishnagiri",
+   "headquarters": "Krishnagiri",
+   "area_km2": 5414.4,
+   "population": 1883731,
+   "census_year": 2011,
+   "overview": "Krishnagiri is a district of Tamil Nadu, with its headquarters at Krishnagiri. It was formed on 9 February 2004. The district covers about 5,414.4 square km. At the 2011 Census, its population was about 1,883,731.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "madurai",
+   "name": "Madurai",
+   "headquarters": "Madurai",
+   "area_km2": 3846.4,
+   "population": 3038252,
+   "census_year": 2011,
+   "overview": "Madurai is a district of Tamil Nadu, with its headquarters at Madurai. It is one of the 13 districts the state had after the reorganisation of states in 1956. The district covers about 3,846.4 square km. At the 2011 Census, its population was about 3,038,252.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "mayiladuthurai",
+   "name": "Mayiladuthurai",
+   "headquarters": "Mayiladuthurai",
+   "area_km2": 1237.1,
+   "population": 918356,
+   "census_year": 2011,
+   "overview": "Mayiladuthurai is a district of Tamil Nadu, with its headquarters at Mayiladuthurai. It was formed in 2020 from Nagapattinam district; the list gives 28 December 2020, while other sources give 24 March 2020. The district covers about 1,237.1 square km. At the 2011 Census, its population was about 918,356.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "nagapattinam",
+   "name": "Nagapattinam",
+   "headquarters": "Nagapattinam",
+   "area_km2": 1459,
+   "population": 697069,
+   "census_year": 2011,
+   "overview": "Nagapattinam is a district of Tamil Nadu, with its headquarters at Nagapattinam. It was formed on 18 October 1991. The district covers about 1,459 square km. At the 2011 Census, its population was about 697,069.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "namakkal",
+   "name": "Namakkal",
+   "headquarters": "Namakkal",
+   "area_km2": 3573.4,
+   "population": 1726601,
+   "census_year": 2011,
+   "overview": "Namakkal is a district of Tamil Nadu, with its headquarters at Namakkal. It was formed on 1 January 1997. The district covers about 3,573.4 square km. At the 2011 Census, its population was about 1,726,601.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "the-nilgiris",
+   "name": "The Nilgiris",
+   "headquarters": "Ooty",
+   "area_km2": 2452.5,
+   "population": 735394,
+   "census_year": 2011,
+   "overview": "The Nilgiris is a district of Tamil Nadu, with its headquarters at Ooty. It is one of the 13 districts the state had after the reorganisation of states in 1956. The district covers about 2,452.5 square km. At the 2011 Census, its population was about 735,394.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "perambalur",
+   "name": "Perambalur",
+   "headquarters": "Perambalur",
+   "area_km2": 1836.6,
+   "population": 565223,
+   "census_year": 2011,
+   "overview": "Perambalur is a district of Tamil Nadu, with its headquarters at Perambalur. It was formed on 30 September 1995. The district covers about 1,836.6 square km. At the 2011 Census, its population was about 565,223.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "pudukkottai",
+   "name": "Pudukkottai",
+   "headquarters": "Pudukkottai",
+   "area_km2": 4847.8,
+   "population": 1618345,
+   "census_year": 2011,
+   "overview": "Pudukkottai is a district of Tamil Nadu, with its headquarters at Pudukkottai. It was formed on 14 January 1974. The district covers about 4,847.8 square km. At the 2011 Census, its population was about 1,618,345.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "ramanathapuram",
+   "name": "Ramanathapuram",
+   "headquarters": "Ramanathapuram",
+   "area_km2": 4243.1,
+   "population": 1353445,
+   "census_year": 2011,
+   "overview": "Ramanathapuram is a district of Tamil Nadu, with its headquarters at Ramanathapuram. It is one of the 13 districts the state had after the reorganisation of states in 1956. The district covers about 4,243.1 square km. At the 2011 Census, its population was about 1,353,445.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "ranipet",
+   "name": "Ranipet",
+   "headquarters": "Ranipet",
+   "area_km2": 2234.3,
+   "population": 1210277,
+   "census_year": 2011,
+   "overview": "Ranipet is a district of Tamil Nadu, with its headquarters at Ranipet. It was formed on November 2019. The district covers about 2,234.3 square km. At the 2011 Census, its population was about 1,210,277.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "salem",
+   "name": "Salem",
+   "headquarters": "Salem",
+   "area_km2": 5245,
+   "population": 3482056,
+   "census_year": 2011,
+   "overview": "Salem is a district of Tamil Nadu, with its headquarters at Salem. It is one of the 13 districts the state had after the reorganisation of states in 1956. The district covers about 5,245 square km. At the 2011 Census, its population was about 3,482,056.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "sivaganga",
+   "name": "Sivaganga",
+   "headquarters": "Sivaganga",
+   "area_km2": 4086,
+   "population": 1339101,
+   "census_year": 2011,
+   "overview": "Sivaganga is a district of Tamil Nadu, with its headquarters at Sivaganga. It was formed on 15 March 1985. The district covers about 4,086 square km. At the 2011 Census, its population was about 1,339,101.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "tenkasi",
+   "name": "Tenkasi",
+   "headquarters": "Tenkasi",
+   "area_km2": 2916.1,
+   "population": 1407627,
+   "census_year": 2011,
+   "overview": "Tenkasi is a district of Tamil Nadu, with its headquarters at Tenkasi. It was formed on 22 November 2019. The district covers about 2,916.1 square km. At the 2011 Census, its population was about 1,407,627.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "thanjavur",
+   "name": "Thanjavur",
+   "headquarters": "Thanjavur",
+   "area_km2": 3396.6,
+   "population": 2405890,
+   "census_year": 2011,
+   "overview": "Thanjavur is a district of Tamil Nadu, with its headquarters at Thanjavur. It is one of the 13 districts the state had after the reorganisation of states in 1956. The district covers about 3,396.6 square km. At the 2011 Census, its population was about 2,405,890.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "theni",
+   "name": "Theni",
+   "headquarters": "Theni",
+   "area_km2": 3066,
+   "population": 1245899,
+   "census_year": 2011,
+   "overview": "Theni is a district of Tamil Nadu, with its headquarters at Theni. It was formed on 25 July 1996. The district covers about 3,066 square km. At the 2011 Census, its population was about 1,245,899.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "thoothukkudi",
+   "name": "Thoothukkudi",
+   "headquarters": "Thoothukudi",
+   "area_km2": 4621,
+   "population": 1750176,
+   "census_year": 2011,
+   "overview": "Thoothukkudi is a district of Tamil Nadu, with its headquarters at Thoothukudi. It was formed on 20 October 1986. The district covers about 4,621 square km. At the 2011 Census, its population was about 1,750,176.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "tiruchirappalli",
+   "name": "Tiruchirappalli",
+   "headquarters": "Tiruchirappalli",
+   "area_km2": 4407,
+   "population": 2722290,
+   "census_year": 2011,
+   "overview": "Tiruchirappalli is a district of Tamil Nadu, with its headquarters at Tiruchirappalli. It is one of the 13 districts the state had after the reorganisation of states in 1956. The district covers about 4,407 square km. At the 2011 Census, its population was about 2,722,290.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "tirunelveli",
+   "name": "Tirunelveli",
+   "headquarters": "Tirunelveli",
+   "area_km2": 3842.4,
+   "population": 1665253,
+   "census_year": 2011,
+   "overview": "Tirunelveli is a district of Tamil Nadu, with its headquarters at Tirunelveli. It is one of the 13 districts the state had after the reorganisation of states in 1956. The district covers about 3,842.4 square km. At the 2011 Census, its population was about 1,665,253.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "tirupathur",
+   "name": "Tirupathur",
+   "headquarters": "Tirupattur",
+   "area_km2": 1792.9,
+   "population": 1111812,
+   "census_year": 2011,
+   "overview": "Tirupathur is a district of Tamil Nadu, with its headquarters at Tirupattur. It was formed on November 2019. The district covers about 1,792.9 square km. At the 2011 Census, its population was about 1,111,812.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "tiruppur",
+   "name": "Tiruppur",
+   "headquarters": "Tiruppur",
+   "area_km2": 5186.3,
+   "population": 2479052,
+   "census_year": 2011,
+   "overview": "Tiruppur is a district of Tamil Nadu, with its headquarters at Tiruppur. It was formed on 22 February 2009. The district covers about 5,186.3 square km. At the 2011 Census, its population was about 2,479,052.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "thiruvallur",
+   "name": "Tiruvallur",
+   "headquarters": "Tiruvallur",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Tiruvallur is a district of Tamil Nadu, with its headquarters at Tiruvallur. It was formed on 1 July 1997.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "tiruvannamalai",
+   "name": "Tiruvannamalai",
+   "headquarters": "Tiruvannamalai",
+   "area_km2": 6191,
+   "population": 2464875,
+   "census_year": 2011,
+   "overview": "Tiruvannamalai is a district of Tamil Nadu, with its headquarters at Tiruvannamalai. It was formed on 30 September 1989. The district covers about 6,191 square km. At the 2011 Census, its population was about 2,464,875.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "thiruvarur",
+   "name": "Thiruvarur",
+   "headquarters": "Thiruvarur",
+   "area_km2": 2161,
+   "population": 1264277,
+   "census_year": 2011,
+   "overview": "Thiruvarur is a district of Tamil Nadu, with its headquarters at Thiruvarur. It was formed on 1 January 1997. The district covers about 2,161 square km. At the 2011 Census, its population was about 1,264,277.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "vellore",
+   "name": "Vellore",
+   "headquarters": "Vellore",
+   "area_km2": 2222.1,
+   "population": 1614242,
+   "census_year": 2011,
+   "overview": "Vellore is a district of Tamil Nadu, with its headquarters at Vellore. It was formed on 30 September 1989. The district covers about 2,222.1 square km. At the 2011 Census, its population was about 1,614,242.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "viluppuram",
+   "name": "Viluppuram",
+   "headquarters": "Viluppuram",
+   "area_km2": 3725.5,
+   "population": 2093003,
+   "census_year": 2011,
+   "overview": "Viluppuram is a district of Tamil Nadu, with its headquarters at Viluppuram. It was formed on 30 September 1993. The district covers about 3,725.5 square km. At the 2011 Census, its population was about 2,093,003.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  },
+  {
+   "slug": "virudhunagar",
+   "name": "Virudhunagar",
+   "headquarters": "Virudhunagar",
+   "area_km2": 4288,
+   "population": 1942288,
+   "census_year": 2011,
+   "overview": "Virudhunagar is a district of Tamil Nadu, with its headquarters at Virudhunagar. It was formed on 15 March 1985. The district covers about 4,288 square km. At the 2011 Census, its population was about 1,942,288.",
+   "src": [
+    "tn_list",
+    "tn_govt"
+   ]
+  }
+ ]
+}

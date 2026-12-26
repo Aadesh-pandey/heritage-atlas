@@ -1,0 +1,322 @@
+{
+ "state_slug": "west-bengal",
+ "sources": {
+  "wb_list": {
+   "title": "List of Districts in West Bengal: Area, Population, Geographical Significance",
+   "publisher": "GeeksforGeeks (secondary source)",
+   "url": "https://www.geeksforgeeks.org/general-knowledge/list-of-districts-in-west-bengal/"
+  },
+  "wb_simple": {
+   "title": "List of districts of West Bengal",
+   "publisher": "Wikipedia (secondary source)",
+   "url": "https://simple.wikipedia.org/wiki/List_of_districts_of_West_Bengal"
+  },
+  "wb_byjus": {
+   "title": "List of districts in West Bengal (used to correct North 24 Parganas)",
+   "publisher": "BYJU'S Exam Prep (secondary source)",
+   "url": "https://byjusexamprep.com/current-affairs/list-of-districts-in-west-bengal"
+  }
+ },
+ "districts": [
+  {
+   "slug": "alipurduar",
+   "name": "Alipurduar",
+   "headquarters": "Alipurduar",
+   "area_km2": 3383,
+   "population": 1491250,
+   "census_year": 2011,
+   "overview": "Alipurduar is a district of West Bengal, with its headquarters at Alipurduar. It was established in 2014. The district covers about 3,383 square km. At the 2011 Census, its population was about 1,491,250.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "bankura",
+   "name": "Bankura",
+   "headquarters": "Bankura",
+   "area_km2": 6882,
+   "population": 3596674,
+   "census_year": 2011,
+   "overview": "Bankura is a district of West Bengal, with its headquarters at Bankura. It is listed as one of the districts established in 1947. The district covers about 6,882 square km. At the 2011 Census, its population was about 3,596,674.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "birbhum",
+   "name": "Birbhum",
+   "headquarters": "Suri",
+   "area_km2": 4545,
+   "population": 3502404,
+   "census_year": 2011,
+   "overview": "Birbhum is a district of West Bengal, with its headquarters at Suri. It is listed as one of the districts established in 1947. The district covers about 4,545 square km. At the 2011 Census, its population was about 3,502,404.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "cooch-behar",
+   "name": "Cooch Behar",
+   "headquarters": "Cooch Behar",
+   "area_km2": 3387,
+   "population": 2819086,
+   "census_year": 2011,
+   "overview": "Cooch Behar is a district of West Bengal, with its headquarters at Cooch Behar. It was established in 1950. The district covers about 3,387 square km. At the 2011 Census, its population was about 2,819,086.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "darjeeling",
+   "name": "Darjeeling",
+   "headquarters": "Darjeeling",
+   "area_km2": 2093,
+   "population": 1595181,
+   "census_year": 2011,
+   "overview": "Darjeeling is a district of West Bengal, with its headquarters at Darjeeling. It is listed as one of the districts established in 1947. The district covers about 2,093 square km. At the 2011 Census, its population was about 1,595,181.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "dakshin-dinajpur",
+   "name": "Dakshin Dinajpur",
+   "headquarters": "Balurghat",
+   "area_km2": 2219,
+   "population": 1676276,
+   "census_year": 2011,
+   "overview": "Dakshin Dinajpur is a district of West Bengal, with its headquarters at Balurghat. It was established in 1992. The district covers about 2,219 square km. At the 2011 Census, its population was about 1,676,276.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "hooghly",
+   "name": "Hooghly",
+   "headquarters": "Chinsurah",
+   "area_km2": 3149,
+   "population": 5519145,
+   "census_year": 2011,
+   "overview": "Hooghly is a district of West Bengal, with its headquarters at Chinsurah. It is listed as one of the districts established in 1947. The district covers about 3,149 square km. At the 2011 Census, its population was about 5,519,145.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "howrah",
+   "name": "Howrah",
+   "headquarters": "Howrah",
+   "area_km2": 1467,
+   "population": 4850029,
+   "census_year": 2011,
+   "overview": "Howrah is a district of West Bengal, with its headquarters at Howrah. It is listed as one of the districts established in 1947. The district covers about 1,467 square km. At the 2011 Census, its population was about 4,850,029.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "jalpaiguri",
+   "name": "Jalpaiguri",
+   "headquarters": "Jalpaiguri",
+   "area_km2": 2844,
+   "population": 2381596,
+   "census_year": 2011,
+   "overview": "Jalpaiguri is a district of West Bengal, with its headquarters at Jalpaiguri. It is listed as one of the districts established in 1947. The district covers about 2,844 square km. At the 2011 Census, its population was about 2,381,596.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "jhargram",
+   "name": "Jhargram",
+   "headquarters": "Jhargram",
+   "area_km2": 3038,
+   "population": 1136548,
+   "census_year": 2011,
+   "overview": "Jhargram is a district of West Bengal, with its headquarters at Jhargram. It was established in 2017. The district covers about 3,038 square km. At the 2011 Census, its population was about 1,136,548.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "kalimpong",
+   "name": "Kalimpong",
+   "headquarters": "Kalimpong",
+   "area_km2": 1044,
+   "population": 251642,
+   "census_year": 2011,
+   "overview": "Kalimpong is a district of West Bengal, with its headquarters at Kalimpong. It was established in 2017. The district covers about 1,044 square km. At the 2011 Census, its population was about 251,642.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "kolkata",
+   "name": "Kolkata",
+   "headquarters": "Kolkata",
+   "area_km2": 185,
+   "population": 4496694,
+   "census_year": 2011,
+   "overview": "Kolkata is a district of West Bengal, with its headquarters at Kolkata. It is listed as one of the districts established in 1947. The district covers about 185 square km. At the 2011 Census, its population was about 4,496,694.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "malda",
+   "name": "Malda",
+   "headquarters": "English Bazar",
+   "area_km2": 3733,
+   "population": 3988845,
+   "census_year": 2011,
+   "overview": "Malda is a district of West Bengal, with its headquarters at English Bazar. It is listed as one of the districts established in 1947. The district covers about 3,733 square km. At the 2011 Census, its population was about 3,988,845.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "murshidabad",
+   "name": "Murshidabad",
+   "headquarters": "Baharampur",
+   "area_km2": 5324,
+   "population": 7103807,
+   "census_year": 2011,
+   "overview": "Murshidabad is a district of West Bengal, with its headquarters at Baharampur. It is listed as one of the districts established in 1947. The district covers about 5,324 square km. At the 2011 Census, its population was about 7,103,807.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "nadia",
+   "name": "Nadia",
+   "headquarters": "Krishnanagar",
+   "area_km2": 3927,
+   "population": 5167601,
+   "census_year": 2011,
+   "overview": "Nadia is a district of West Bengal, with its headquarters at Krishnanagar. It is listed as one of the districts established in 1947. The district covers about 3,927 square km. At the 2011 Census, its population was about 5,167,601.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "north-24-parganas",
+   "name": "North 24 Parganas",
+   "headquarters": "Barasat",
+   "area_km2": 4094,
+   "population": 10009781,
+   "census_year": 2011,
+   "overview": "North 24 Parganas is a district of West Bengal, with its headquarters at Barasat. It was established in 1986. The district covers about 4,094 square km. At the 2011 Census, its population was about 10,009,781.",
+   "src": [
+    "wb_list",
+    "wb_simple",
+    "wb_byjus"
+   ]
+  },
+  {
+   "slug": "paschim-bardhaman",
+   "name": "Paschim Bardhaman",
+   "headquarters": "Asansol",
+   "area_km2": 1604,
+   "population": 2882031,
+   "census_year": 2011,
+   "overview": "Paschim Bardhaman is a district of West Bengal, with its headquarters at Asansol. It was established in 2017. The district covers about 1,604 square km. At the 2011 Census, its population was about 2,882,031.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "paschim-medinipur",
+   "name": "Paschim Medinipur",
+   "headquarters": "Medinipur",
+   "area_km2": 6308,
+   "population": 4776909,
+   "census_year": 2011,
+   "overview": "Paschim Medinipur is a district of West Bengal, with its headquarters at Medinipur. It was established in 2002. The district covers about 6,308 square km. At the 2011 Census, its population was about 4,776,909.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "purba-bardhaman",
+   "name": "Purba Bardhaman",
+   "headquarters": "Bardhaman",
+   "area_km2": 5432,
+   "population": 4835532,
+   "census_year": 2011,
+   "overview": "Purba Bardhaman is a district of West Bengal, with its headquarters at Bardhaman. It was established in 2017. The district covers about 5,432 square km. At the 2011 Census, its population was about 4,835,532.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "purba-medinipur",
+   "name": "Purba Medinipur",
+   "headquarters": "Tamluk",
+   "area_km2": 4736,
+   "population": 5095875,
+   "census_year": 2011,
+   "overview": "Purba Medinipur is a district of West Bengal, with its headquarters at Tamluk. It was established in 2002. The district covers about 4,736 square km. At the 2011 Census, its population was about 5,095,875.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "purulia",
+   "name": "Purulia",
+   "headquarters": "Purulia",
+   "area_km2": 6259,
+   "population": 2930115,
+   "census_year": 2011,
+   "overview": "Purulia is a district of West Bengal, with its headquarters at Purulia. It was established in 1956. The district covers about 6,259 square km. At the 2011 Census, its population was about 2,930,115.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "south-24-parganas",
+   "name": "South 24 Parganas",
+   "headquarters": "Alipore",
+   "area_km2": 9960,
+   "population": 8161961,
+   "census_year": 2011,
+   "overview": "South 24 Parganas is a district of West Bengal, with its headquarters at Alipore. It was established in 1986. The district covers about 9,960 square km. At the 2011 Census, its population was about 8,161,961.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  },
+  {
+   "slug": "uttar-dinajpur",
+   "name": "Uttar Dinajpur",
+   "headquarters": "Raiganj",
+   "area_km2": 3140,
+   "population": 3007134,
+   "census_year": 2011,
+   "overview": "Uttar Dinajpur is a district of West Bengal, with its headquarters at Raiganj. It was established in 1992. The district covers about 3,140 square km. At the 2011 Census, its population was about 3,007,134.",
+   "src": [
+    "wb_list",
+    "wb_simple"
+   ]
+  }
+ ]
+}

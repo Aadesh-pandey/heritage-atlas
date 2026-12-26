@@ -1,0 +1,836 @@
+{
+ "state_slug": "uttar-pradesh",
+ "sources": {
+  "up_list": {
+   "title": "List of districts of Uttar Pradesh",
+   "publisher": "Wikipedia (secondary source)",
+   "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Uttar_Pradesh"
+  },
+  "census_a01": {
+   "title": "Census 2011, Table A-01: Number of villages, towns, households, population and area",
+   "publisher": "Census of India (the figures are cited from this table by the source above)",
+   "url": "https://censusindia.gov.in/nada/index.php/catalog/42526/download/46152/A-1_NO_OF_VILLAGES_TOWNS_HOUSEHOLDS_POPULATION_AND_AREA.xlsx"
+  }
+ },
+ "districts": [
+  {
+   "slug": "aligarh",
+   "name": "Aligarh",
+   "headquarters": "Aligarh",
+   "area_km2": 3788,
+   "population": 3673889,
+   "census_year": 2011,
+   "overview": "Aligarh is a district of Uttar Pradesh, with its headquarters at Aligarh. It is one of the districts that already existed when India became independent in 1947. The district covers about 3,788 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,673,889.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "ambedkar-nagar",
+   "name": "Ambedkar Nagar",
+   "headquarters": "Akbarpur",
+   "area_km2": 2350,
+   "population": 2397888,
+   "census_year": 2011,
+   "overview": "Ambedkar Nagar is a district of Uttar Pradesh, with its headquarters at Akbarpur. It was formed on 29 September 1995. The district covers about 2,350 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,397,888.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "amethi",
+   "name": "Amethi",
+   "headquarters": "Gauriganj",
+   "area_km2": 2329.11,
+   "population": 2050133,
+   "census_year": 2011,
+   "overview": "Amethi is a district of Uttar Pradesh, with its headquarters at Gauriganj. It was formed on 1 July 2010. The district covers about 2,329.11 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,050,133.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "auraiya",
+   "name": "Auraiya",
+   "headquarters": "Auraiya",
+   "area_km2": 2016,
+   "population": 1379545,
+   "census_year": 2011,
+   "overview": "Auraiya is a district of Uttar Pradesh, with its headquarters at Auraiya. It was formed on 17 September 1997. The district covers about 2,016 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,379,545.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "azamgarh",
+   "name": "Azamgarh",
+   "headquarters": "Azamgarh",
+   "area_km2": 4054,
+   "population": 4613913,
+   "census_year": 2011,
+   "overview": "Azamgarh is a district of Uttar Pradesh, with its headquarters at Azamgarh. It is one of the districts that already existed when India became independent in 1947. The district covers about 4,054 square km. At the 2011 Census, adjusted to present boundaries, its population was about 4,613,913.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "budaun",
+   "name": "Budaun",
+   "headquarters": "Budaun",
+   "area_km2": 4234,
+   "population": 3127621,
+   "census_year": 2011,
+   "overview": "Budaun is a district of Uttar Pradesh, with its headquarters at Budaun. It is one of the districts that already existed when India became independent in 1947. The district covers about 4,234 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,127,621.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "baghpat",
+   "name": "Baghpat",
+   "headquarters": "Baghpat",
+   "area_km2": 1321,
+   "population": 1303048,
+   "census_year": 2011,
+   "overview": "Baghpat is a district of Uttar Pradesh, with its headquarters at Baghpat. It was formed on 17 September 1997. The district covers about 1,321 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,303,048.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "bahraich",
+   "name": "Bahraich",
+   "headquarters": "Bahraich",
+   "area_km2": 2981,
+   "population": 3487731,
+   "census_year": 2011,
+   "overview": "Bahraich is a district of Uttar Pradesh, with its headquarters at Bahraich. It is one of the districts that already existed when India became independent in 1947. The district covers about 2,981 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,487,731.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "ballia",
+   "name": "Ballia",
+   "headquarters": "Ballia",
+   "area_km2": 3349,
+   "population": 3239774,
+   "census_year": 2011,
+   "overview": "Ballia is a district of Uttar Pradesh, with its headquarters at Ballia. It is one of the districts that already existed when India became independent in 1947. The district covers about 3,349 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,239,774.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "balrampur",
+   "name": "Balrampur",
+   "headquarters": "Balrampur",
+   "area_km2": 4408,
+   "population": 2148665,
+   "census_year": 2011,
+   "overview": "Balrampur is a district of Uttar Pradesh, with its headquarters at Balrampur. It was formed on 22 May 1997. The district covers about 4,408 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,148,665.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "banda",
+   "name": "Banda",
+   "headquarters": "Banda",
+   "area_km2": 4402,
+   "population": 1799410,
+   "census_year": 2011,
+   "overview": "Banda is a district of Uttar Pradesh, with its headquarters at Banda. It is one of the districts that already existed when India became independent in 1947. The district covers about 4,402 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,799,410.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "bara-banki",
+   "name": "Barabanki",
+   "headquarters": "Barabanki",
+   "area_km2": 4120,
+   "population": 3260699,
+   "census_year": 2011,
+   "overview": "Barabanki is a district of Uttar Pradesh, with its headquarters at Barabanki. It is one of the districts that already existed when India became independent in 1947. The district covers about 4,120 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,260,699.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "bareilly",
+   "name": "Bareilly",
+   "headquarters": "Bareilly",
+   "area_km2": 2688,
+   "population": 4448359,
+   "census_year": 2011,
+   "overview": "Bareilly is a district of Uttar Pradesh, with its headquarters at Bareilly. It is one of the districts that already existed when India became independent in 1947. The district covers about 2,688 square km. At the 2011 Census, adjusted to present boundaries, its population was about 4,448,359.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "basti",
+   "name": "Basti",
+   "headquarters": "Basti",
+   "area_km2": 4561,
+   "population": 2464464,
+   "census_year": 2011,
+   "overview": "Basti is a district of Uttar Pradesh, with its headquarters at Basti. It is one of the districts that already existed when India became independent in 1947. The district covers about 4,561 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,464,464.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "bijnor",
+   "name": "Bijnor",
+   "headquarters": "Bijnor",
+   "area_km2": 4262,
+   "population": 3682713,
+   "census_year": 2011,
+   "overview": "Bijnor is a district of Uttar Pradesh, with its headquarters at Bijnor. It is one of the districts that already existed when India became independent in 1947. The district covers about 4,262 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,682,713.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "bulandshahr",
+   "name": "Bulandshahr",
+   "headquarters": "Bulandshahr",
+   "area_km2": 4441,
+   "population": 3499171,
+   "census_year": 2011,
+   "overview": "Bulandshahr is a district of Uttar Pradesh, with its headquarters at Bulandshahr. It is one of the districts that already existed when India became independent in 1947. The district covers about 4,441 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,499,171.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "chandauli",
+   "name": "Chandauli",
+   "headquarters": "Chandauli",
+   "area_km2": 2541,
+   "population": 1952756,
+   "census_year": 2011,
+   "overview": "Chandauli is a district of Uttar Pradesh, with its headquarters at Chandauli. It was formed on 22 May 1997. The district covers about 2,541 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,952,756.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "chitrakoot",
+   "name": "Chitrakoot",
+   "headquarters": "Chitrakoot",
+   "area_km2": 3216,
+   "population": 991730,
+   "census_year": 2011,
+   "overview": "Chitrakoot is a district of Uttar Pradesh, with its headquarters at Chitrakoot. It was formed on 6 May 1997. The district covers about 3,216 square km. At the 2011 Census, adjusted to present boundaries, its population was about 991,730.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "deoria",
+   "name": "Deoria",
+   "headquarters": "Deoria",
+   "area_km2": 2540,
+   "population": 3100946,
+   "census_year": 2011,
+   "overview": "Deoria is a district of Uttar Pradesh, with its headquarters at Deoria. It is one of the districts that already existed when India became independent in 1947. The district covers about 2,540 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,100,946.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "etah",
+   "name": "Etah",
+   "headquarters": "Etah",
+   "area_km2": 2431,
+   "population": 1774480,
+   "census_year": 2011,
+   "overview": "Etah is a district of Uttar Pradesh, with its headquarters at Etah. It is one of the districts that already existed when India became independent in 1947. The district covers about 2,431 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,774,480.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "etawah",
+   "name": "Etawah",
+   "headquarters": "Etawah",
+   "area_km2": 2311,
+   "population": 1581810,
+   "census_year": 2011,
+   "overview": "Etawah is a district of Uttar Pradesh, with its headquarters at Etawah. It is one of the districts that already existed when India became independent in 1947. The district covers about 2,311 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,581,810.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "farrukhabad",
+   "name": "Farrukhabad",
+   "headquarters": "Fatehgarh",
+   "area_km2": 2181,
+   "population": 1885204,
+   "census_year": 2011,
+   "overview": "Farrukhabad is a district of Uttar Pradesh, with its headquarters at Fatehgarh. It is one of the districts that already existed when India became independent in 1947. The district covers about 2,181 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,885,204.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "fatehpur",
+   "name": "Fatehpur",
+   "headquarters": "Fatehpur",
+   "area_km2": 4152,
+   "population": 2632733,
+   "census_year": 2011,
+   "overview": "Fatehpur is a district of Uttar Pradesh, with its headquarters at Fatehpur. It is one of the districts that already existed when India became independent in 1947. The district covers about 4,152 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,632,733.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "firozabad",
+   "name": "Firozabad",
+   "headquarters": "Firozabad",
+   "area_km2": 2407,
+   "population": 2498156,
+   "census_year": 2011,
+   "overview": "Firozabad is a district of Uttar Pradesh, with its headquarters at Firozabad. It was formed on 5 February 1989. The district covers about 2,407 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,498,156.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "gautam-buddha-nagar",
+   "name": "Gautam Buddha Nagar",
+   "headquarters": "Greater Noida",
+   "area_km2": 720,
+   "population": 1648115,
+   "census_year": 2011,
+   "overview": "Gautam Buddha Nagar is a district of Uttar Pradesh, with its headquarters at Greater Noida. It was formed on 6 September 1997. The district covers about 720 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,648,115.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "ghaziabad",
+   "name": "Ghaziabad",
+   "headquarters": "Ghaziabad",
+   "area_km2": 1179,
+   "population": 3343334,
+   "census_year": 2011,
+   "overview": "Ghaziabad is a district of Uttar Pradesh, with its headquarters at Ghaziabad. It was formed on 14 November 1976. The district covers about 1,179 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,343,334.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "ghazipur",
+   "name": "Ghazipur",
+   "headquarters": "Ghazipur",
+   "area_km2": 3377,
+   "population": 3620268,
+   "census_year": 2011,
+   "overview": "Ghazipur is a district of Uttar Pradesh, with its headquarters at Ghazipur. It is one of the districts that already existed when India became independent in 1947. The district covers about 3,377 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,620,268.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "gonda",
+   "name": "Gonda",
+   "headquarters": "Gonda",
+   "area_km2": 4003,
+   "population": 3433919,
+   "census_year": 2011,
+   "overview": "Gonda is a district of Uttar Pradesh, with its headquarters at Gonda. It is one of the districts that already existed when India became independent in 1947. The district covers about 4,003 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,433,919.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "gorakhpur",
+   "name": "Gorakhpur",
+   "headquarters": "Gorakhpur",
+   "area_km2": 3321,
+   "population": 4440895,
+   "census_year": 2011,
+   "overview": "Gorakhpur is a district of Uttar Pradesh, with its headquarters at Gorakhpur. It is one of the districts that already existed when India became independent in 1947. The district covers about 3,321 square km. At the 2011 Census, adjusted to present boundaries, its population was about 4,440,895.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "hamirpur",
+   "name": "Hamirpur",
+   "headquarters": "Hamirpur",
+   "area_km2": 4021,
+   "population": 1104285,
+   "census_year": 2011,
+   "overview": "Hamirpur is a district of Uttar Pradesh, with its headquarters at Hamirpur. It is one of the districts that already existed when India became independent in 1947. The district covers about 4,021 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,104,285.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "hapur",
+   "name": "Hapur",
+   "headquarters": "Hapur",
+   "area_km2": 649,
+   "population": 1338311,
+   "census_year": 2011,
+   "overview": "Hapur is a district of Uttar Pradesh, with its headquarters at Hapur. It was formed on 28 September 2011. The district covers about 649 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,338,311.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "hardoi",
+   "name": "Hardoi",
+   "headquarters": "Hardoi",
+   "area_km2": 5986,
+   "population": 4092845,
+   "census_year": 2011,
+   "overview": "Hardoi is a district of Uttar Pradesh, with its headquarters at Hardoi. It is one of the districts that already existed when India became independent in 1947. The district covers about 5,986 square km. At the 2011 Census, adjusted to present boundaries, its population was about 4,092,845.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "hathras",
+   "name": "Hathras",
+   "headquarters": "Hathras",
+   "area_km2": 1840,
+   "population": 1564708,
+   "census_year": 2011,
+   "overview": "Hathras is a district of Uttar Pradesh, with its headquarters at Hathras. It was formed on 3 May 1997. The district covers about 1,840 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,564,708.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "jalaun",
+   "name": "Jalaun",
+   "headquarters": "Orai",
+   "area_km2": 4565,
+   "population": 1689974,
+   "census_year": 2011,
+   "overview": "Jalaun is a district of Uttar Pradesh, with its headquarters at Orai. It is one of the districts that already existed when India became independent in 1947. The district covers about 4,565 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,689,974.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "jhansi",
+   "name": "Jhansi",
+   "headquarters": "Jhansi",
+   "area_km2": 5024,
+   "population": 1998603,
+   "census_year": 2011,
+   "overview": "Jhansi is a district of Uttar Pradesh, with its headquarters at Jhansi. It is one of the districts that already existed when India became independent in 1947. The district covers about 5,024 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,998,603.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "kannauj",
+   "name": "Kannauj",
+   "headquarters": "Kannauj",
+   "area_km2": 2093,
+   "population": 1656616,
+   "census_year": 2011,
+   "overview": "Kannauj is a district of Uttar Pradesh, with its headquarters at Kannauj. It was formed on 18 September 1997. The district covers about 2,093 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,656,616.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "kanpur-dehat",
+   "name": "Kanpur Dehat",
+   "headquarters": "Akbarpur",
+   "area_km2": 3021,
+   "population": 1796184,
+   "census_year": 2011,
+   "overview": "Kanpur Dehat is a district of Uttar Pradesh, with its headquarters at Akbarpur. It was formed on 23 April 1981. The district covers about 3,021 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,796,184.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "kanpur-nagar",
+   "name": "Kanpur Nagar",
+   "headquarters": "Kanpur",
+   "area_km2": 3155,
+   "population": 4581268,
+   "census_year": 2011,
+   "overview": "Kanpur Nagar is a district of Uttar Pradesh, with its headquarters at Kanpur. It is one of the districts that already existed when India became independent in 1947. The district covers about 3,155 square km. At the 2011 Census, adjusted to present boundaries, its population was about 4,581,268.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "kasganj",
+   "name": "Kasganj",
+   "headquarters": "Kasganj",
+   "area_km2": 1955,
+   "population": 1436719,
+   "census_year": 2011,
+   "overview": "Kasganj is a district of Uttar Pradesh, with its headquarters at Kasganj. It was formed on 15 April 2008. The district covers about 1,955 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,436,719.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "kushinagar",
+   "name": "Kushinagar",
+   "headquarters": "Padarauna",
+   "area_km2": 2905,
+   "population": 4021243,
+   "census_year": 2011,
+   "overview": "Kushinagar is a district of Uttar Pradesh, with its headquarters at Padarauna. It was formed on 13 May 1994. The district covers about 2,905 square km. At the 2011 Census, adjusted to present boundaries, its population was about 4,021,243.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "kheri",
+   "name": "Lakhimpur Kheri",
+   "headquarters": "Kheri",
+   "area_km2": 7680,
+   "population": 3564544,
+   "census_year": 2011,
+   "overview": "Lakhimpur Kheri is a district of Uttar Pradesh, with its headquarters at Kheri. It is one of the districts that already existed when India became independent in 1947. The district covers about 7,680 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,564,544.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "lalitpur",
+   "name": "Lalitpur",
+   "headquarters": "Lalitpur",
+   "area_km2": 5039,
+   "population": 1221592,
+   "census_year": 2011,
+   "overview": "Lalitpur is a district of Uttar Pradesh, with its headquarters at Lalitpur. It was formed on 1 March 1974. The district covers about 5,039 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,221,592.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "mahrajganj",
+   "name": "Maharajganj",
+   "headquarters": "Maharajganj",
+   "area_km2": 2952,
+   "population": 2684703,
+   "census_year": 2011,
+   "overview": "Maharajganj is a district of Uttar Pradesh, with its headquarters at Maharajganj. It was formed on 2 October 1989. The district covers about 2,952 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,684,703.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "mahoba",
+   "name": "Mahoba",
+   "headquarters": "Mahoba",
+   "area_km2": 3144,
+   "population": 875958,
+   "census_year": 2011,
+   "overview": "Mahoba is a district of Uttar Pradesh, with its headquarters at Mahoba. It was formed on 11 February 1995. The district covers about 3,144 square km. At the 2011 Census, adjusted to present boundaries, its population was about 875,958.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "mainpuri",
+   "name": "Mainpuri",
+   "headquarters": "Mainpuri",
+   "area_km2": 2760,
+   "population": 1868529,
+   "census_year": 2011,
+   "overview": "Mainpuri is a district of Uttar Pradesh, with its headquarters at Mainpuri. It is one of the districts that already existed when India became independent in 1947. The district covers about 2,760 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,868,529.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "mau",
+   "name": "Mau",
+   "headquarters": "Mau",
+   "area_km2": 1713,
+   "population": 2205968,
+   "census_year": 2011,
+   "overview": "Mau is a district of Uttar Pradesh, with its headquarters at Mau. It was formed on 19 November 1988. The district covers about 1,713 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,205,968.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "meerut",
+   "name": "Meerut",
+   "headquarters": "Meerut",
+   "area_km2": 2559,
+   "population": 3443689,
+   "census_year": 2011,
+   "overview": "Meerut is a district of Uttar Pradesh, with its headquarters at Meerut. It is one of the districts that already existed when India became independent in 1947. The district covers about 2,559 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,443,689.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "mirzapur",
+   "name": "Mirzapur",
+   "headquarters": "Mirzapur",
+   "area_km2": 4405,
+   "population": 2496970,
+   "census_year": 2011,
+   "overview": "Mirzapur is a district of Uttar Pradesh, with its headquarters at Mirzapur. It is one of the districts that already existed when India became independent in 1947. The district covers about 4,405 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,496,970.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "moradabad",
+   "name": "Moradabad",
+   "headquarters": "Moradabad",
+   "area_km2": 2233,
+   "population": 3126507,
+   "census_year": 2011,
+   "overview": "Moradabad is a district of Uttar Pradesh, with its headquarters at Moradabad. It is one of the districts that already existed when India became independent in 1947. The district covers about 2,233 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,126,507.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "muzaffarnagar",
+   "name": "Muzaffarnagar",
+   "headquarters": "Muzaffarnagar",
+   "area_km2": 2742,
+   "population": 2869934,
+   "census_year": 2011,
+   "overview": "Muzaffarnagar is a district of Uttar Pradesh, with its headquarters at Muzaffarnagar. It is one of the districts that already existed when India became independent in 1947. The district covers about 2,742 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,869,934.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "pilibhit",
+   "name": "Pilibhit",
+   "headquarters": "Pilibhit",
+   "area_km2": 3686,
+   "population": 2031007,
+   "census_year": 2011,
+   "overview": "Pilibhit is a district of Uttar Pradesh, with its headquarters at Pilibhit. It is one of the districts that already existed when India became independent in 1947. The district covers about 3,686 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,031,007.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "rae-bareli",
+   "name": "Rae Bareli",
+   "headquarters": "Rae Bareli",
+   "area_km2": 3937,
+   "population": 2903507,
+   "census_year": 2011,
+   "overview": "Rae Bareli is a district of Uttar Pradesh, with its headquarters at Rae Bareli. It is one of the districts that already existed when India became independent in 1947. The district covers about 3,937 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,903,507.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "rampur",
+   "name": "Rampur",
+   "headquarters": "Rampur",
+   "area_km2": 2367,
+   "population": 2335819,
+   "census_year": 2011,
+   "overview": "Rampur is a district of Uttar Pradesh, with its headquarters at Rampur. It was formed on 1 December 1949. The district covers about 2,367 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,335,819.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "saharanpur",
+   "name": "Saharanpur",
+   "headquarters": "Saharanpur",
+   "area_km2": 3689,
+   "population": 3466382,
+   "census_year": 2011,
+   "overview": "Saharanpur is a district of Uttar Pradesh, with its headquarters at Saharanpur. It is one of the districts that already existed when India became independent in 1947. The district covers about 3,689 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,466,382.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "sant-kabir-nagar",
+   "name": "Sant Kabir Nagar",
+   "headquarters": "Khalilabad",
+   "area_km2": 2390,
+   "population": 2199774,
+   "census_year": 2011,
+   "overview": "Sant Kabir Nagar is a district of Uttar Pradesh, with its headquarters at Khalilabad. It was formed on 5 September 1997. The district covers about 2,390 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,199,774.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "sambhal",
+   "name": "Sambhal",
+   "headquarters": "Bahjoi",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Sambhal is a district of Uttar Pradesh, with its headquarters at Bahjoi. It was formed on 3 May 2011.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "shahjahanpur",
+   "name": "Shahjahanpur",
+   "headquarters": "Shahjahanpur",
+   "area_km2": 4388,
+   "population": 3006538,
+   "census_year": 2011,
+   "overview": "Shahjahanpur is a district of Uttar Pradesh, with its headquarters at Shahjahanpur. It is one of the districts that already existed when India became independent in 1947. The district covers about 4,388 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,006,538.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "shamli",
+   "name": "Shamli",
+   "headquarters": "Shamli",
+   "area_km2": 1266,
+   "population": 1273578,
+   "census_year": 2011,
+   "overview": "Shamli is a district of Uttar Pradesh, with its headquarters at Shamli. It was formed on 3 May 2011. The district covers about 1,266 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,273,578.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "shrawasti",
+   "name": "Shravasti",
+   "headquarters": "Bhinga",
+   "area_km2": 1640,
+   "population": 1117361,
+   "census_year": 2011,
+   "overview": "Shravasti is a district of Uttar Pradesh, with its headquarters at Bhinga. It was formed on 22 May 1997. The district covers about 1,640 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,117,361.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "siddharthnagar",
+   "name": "Siddharthnagar",
+   "headquarters": "Siddharthnagar",
+   "area_km2": 2895,
+   "population": 2559297,
+   "census_year": 2011,
+   "overview": "Siddharthnagar is a district of Uttar Pradesh, with its headquarters at Siddharthnagar. It was formed on 29 December 1988. The district covers about 2,895 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,559,297.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "sonbhadra",
+   "name": "Sonbhadra",
+   "headquarters": "Robertsganj",
+   "area_km2": 6905,
+   "population": 1862559,
+   "census_year": 2011,
+   "overview": "Sonbhadra is a district of Uttar Pradesh, with its headquarters at Robertsganj. It was formed on 4 March 1989. The district covers about 6,905 square km. At the 2011 Census, adjusted to present boundaries, its population was about 1,862,559.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "sultanpur",
+   "name": "Sultanpur",
+   "headquarters": "Sultanpur",
+   "area_km2": 2457,
+   "population": 2249036,
+   "census_year": 2011,
+   "overview": "Sultanpur is a district of Uttar Pradesh, with its headquarters at Sultanpur. It is one of the districts that already existed when India became independent in 1947. The district covers about 2,457 square km. At the 2011 Census, adjusted to present boundaries, its population was about 2,249,036.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  },
+  {
+   "slug": "unnao",
+   "name": "Unnao",
+   "headquarters": "Unnao",
+   "area_km2": 4558,
+   "population": 3108367,
+   "census_year": 2011,
+   "overview": "Unnao is a district of Uttar Pradesh, with its headquarters at Unnao. It is one of the districts that already existed when India became independent in 1947. The district covers about 4,558 square km. At the 2011 Census, adjusted to present boundaries, its population was about 3,108,367.",
+   "src": [
+    "up_list",
+    "census_a01"
+   ]
+  }
+ ]
+}

@@ -3,6 +3,7 @@ import { Compass } from "lucide-react";
 import SearchBox from "@/components/SearchBox";
 import Credit from "@/components/Credit";
 import LangToggle from "@/components/LangToggle";
+import StartExploring from "@/components/StartExploring";
 import { createClient } from "@/lib/supabase/server";
 import { getLang } from "@/lib/lang";
 import { makeT } from "@/lib/i18n";
@@ -36,9 +37,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ d
         <div className="mt-6 w-full max-w-md">
           <SearchBox placeholder={tr("Search districts, monuments, people, events")} />
         </div>
-        <Link href="/explore" className="mt-8 rounded-lg bg-[#C9A24B] px-6 py-3 font-medium text-[#0B1F3A] transition hover:bg-[#d8b565]">
-          {tr("Start exploring")}
-        </Link>
+        <StartExploring label={tr("Start exploring")} />
       </section>
 
       {districts.length > 0 && (

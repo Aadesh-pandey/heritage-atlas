@@ -1,0 +1,420 @@
+{
+ "state_slug": "gujarat",
+ "sources": {
+  "gj_list": {
+   "title": "List of districts of Gujarat",
+   "publisher": "Wikipedia (secondary source)",
+   "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Gujarat"
+  }
+ },
+ "districts": [
+  {
+   "slug": "banas-kantha",
+   "name": "Banaskantha",
+   "headquarters": "Palanpur",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Banaskantha is a district of Gujarat, with its headquarters at Palanpur. It is one of the districts that existed when Gujarat became a state on 1 May 1960.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "arvalli",
+   "name": "Aravalli",
+   "headquarters": "Modasa",
+   "area_km2": 3217,
+   "population": 1051746,
+   "census_year": 2011,
+   "overview": "Aravalli is a district of Gujarat, with its headquarters at Modasa. It was formed on 15 August 2013. The district covers about 3,217 square km. At the 2011 Census, its population was about 1,051,746.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "patan",
+   "name": "Patan",
+   "headquarters": "Patan",
+   "area_km2": 5738,
+   "population": 1342746,
+   "census_year": 2011,
+   "overview": "Patan is a district of Gujarat, with its headquarters at Patan. It was formed on 2 October 2000. The district covers about 5,738 square km. At the 2011 Census, its population was about 1,342,746.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "gandhinagar",
+   "name": "Gandhinagar",
+   "headquarters": "Gandhinagar",
+   "area_km2": 2163,
+   "population": 1387478,
+   "census_year": 2011,
+   "overview": "Gandhinagar is a district of Gujarat, with its headquarters at Gandhinagar. It was formed on 1 May 1964. The district covers about 2,163 square km. At the 2011 Census, its population was about 1,387,478.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "mahesana",
+   "name": "Mehsana",
+   "headquarters": "Mehsana",
+   "area_km2": 4386,
+   "population": 2027727,
+   "census_year": 2011,
+   "overview": "Mehsana is a district of Gujarat, with its headquarters at Mehsana. It is one of the districts that existed when Gujarat became a state on 1 May 1960. The district covers about 4,386 square km. At the 2011 Census, its population was about 2,027,727.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "sabar-kantha",
+   "name": "Sabarkantha",
+   "headquarters": "Himmatnagar",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Sabarkantha is a district of Gujarat, with its headquarters at Himmatnagar. It is one of the districts that existed when Gujarat became a state on 1 May 1960.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "vav-tharad",
+   "name": "Vav-Tharad",
+   "headquarters": "Tharad",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Vav-Tharad is a district of Gujarat, with its headquarters at Tharad. It was formed on 2 October 2025.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "ahmedabad",
+   "name": "Ahmedabad",
+   "headquarters": "Ahmedabad",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Ahmedabad is a district of Gujarat, with its headquarters at Ahmedabad. It is one of the districts that existed when Gujarat became a state on 1 May 1960.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "anand",
+   "name": "Anand",
+   "headquarters": "Anand",
+   "area_km2": 2942,
+   "population": 2090276,
+   "census_year": 2011,
+   "overview": "Anand is a district of Gujarat, with its headquarters at Anand. It was formed on 2 October 1997. The district covers about 2,942 square km. At the 2011 Census, its population was about 2,090,276.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "chhotaudepur",
+   "name": "Chhota Udaipur",
+   "headquarters": "Chhota Udaipur",
+   "area_km2": 3237,
+   "population": 1071831,
+   "census_year": 2011,
+   "overview": "Chhota Udaipur is a district of Gujarat, with its headquarters at Chhota Udaipur. It was formed on 15 August 2013. The district covers about 3,237 square km. At the 2011 Census, its population was about 1,071,831.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "dahod",
+   "name": "Dahod",
+   "headquarters": "Dahod",
+   "area_km2": 3642,
+   "population": 2126558,
+   "census_year": 2011,
+   "overview": "Dahod is a district of Gujarat, with its headquarters at Dahod. It was formed on 2 October 1997. The district covers about 3,642 square km. At the 2011 Census, its population was about 2,126,558.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "kheda",
+   "name": "Kheda",
+   "headquarters": "Nadiad",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Kheda is a district of Gujarat, with its headquarters at Nadiad. It is one of the districts that existed when Gujarat became a state on 1 May 1960.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "mahisagar",
+   "name": "Mahisagar",
+   "headquarters": "Lunawada",
+   "area_km2": 2500,
+   "population": 994624,
+   "census_year": 2011,
+   "overview": "Mahisagar is a district of Gujarat, with its headquarters at Lunawada. It was formed on 15 August 2013. The district covers about 2,500 square km. At the 2011 Census, its population was about 994,624.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "panch-mahals",
+   "name": "Panchmahal",
+   "headquarters": "Godhra",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Panchmahal is a district of Gujarat, with its headquarters at Godhra. It is one of the districts that existed when Gujarat became a state on 1 May 1960.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "vadodara",
+   "name": "Vadodara",
+   "headquarters": "Vadodara",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Vadodara is a district of Gujarat, with its headquarters at Vadodara. It is one of the districts that existed when Gujarat became a state on 1 May 1960.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "surat",
+   "name": "Surat",
+   "headquarters": "Surat",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Surat is a district of Gujarat, with its headquarters at Surat. It is one of the districts that existed when Gujarat became a state on 1 May 1960.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "bharuch",
+   "name": "Bharuch",
+   "headquarters": "Bharuch",
+   "area_km2": 6524,
+   "population": 1550822,
+   "census_year": 2011,
+   "overview": "Bharuch is a district of Gujarat, with its headquarters at Bharuch. It is one of the districts that existed when Gujarat became a state on 1 May 1960. The district covers about 6,524 square km. At the 2011 Census, its population was about 1,550,822.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "dangs",
+   "name": "Dang",
+   "headquarters": "Ahwa",
+   "area_km2": 1764,
+   "population": 226769,
+   "census_year": 2011,
+   "overview": "Dang is a district of Gujarat, with its headquarters at Ahwa. It is one of the districts that existed when Gujarat became a state on 1 May 1960. The district covers about 1,764 square km. At the 2011 Census, its population was about 226,769.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "narmada",
+   "name": "Narmada",
+   "headquarters": "Rajpipla",
+   "area_km2": 2749,
+   "population": 590379,
+   "census_year": 2011,
+   "overview": "Narmada is a district of Gujarat, with its headquarters at Rajpipla. It was formed on 2 October 1997. The district covers about 2,749 square km. At the 2011 Census, its population was about 590,379.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "navsari",
+   "name": "Navsari",
+   "headquarters": "Navsari",
+   "area_km2": 2211,
+   "population": 1330711,
+   "census_year": 2011,
+   "overview": "Navsari is a district of Gujarat, with its headquarters at Navsari. It was formed on 2 October 1997. The district covers about 2,211 square km. At the 2011 Census, its population was about 1,330,711.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "tapi",
+   "name": "Tapi",
+   "headquarters": "Vyara",
+   "area_km2": 3435,
+   "population": 806489,
+   "census_year": 2011,
+   "overview": "Tapi is a district of Gujarat, with its headquarters at Vyara. It was formed on 2 October 2007. The district covers about 3,435 square km. At the 2011 Census, its population was about 806,489.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "valsad",
+   "name": "Valsad",
+   "headquarters": "Valsad",
+   "area_km2": 3034,
+   "population": 1703068,
+   "census_year": 2011,
+   "overview": "Valsad is a district of Gujarat, with its headquarters at Valsad. It was formed on 1 June 1966. The district covers about 3,034 square km. At the 2011 Census, its population was about 1,703,068.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "rajkot",
+   "name": "Rajkot",
+   "headquarters": "Rajkot",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Rajkot is a district of Gujarat, with its headquarters at Rajkot. It is one of the districts that existed when Gujarat became a state on 1 May 1960.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "amreli",
+   "name": "Amreli",
+   "headquarters": "Amreli",
+   "area_km2": 6760,
+   "population": 1513614,
+   "census_year": 2011,
+   "overview": "Amreli is a district of Gujarat, with its headquarters at Amreli. It is one of the districts that existed when Gujarat became a state on 1 May 1960. The district covers about 6,760 square km. At the 2011 Census, its population was about 1,513,614.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "bhavnagar",
+   "name": "Bhavnagar",
+   "headquarters": "Bhavnagar",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Bhavnagar is a district of Gujarat, with its headquarters at Bhavnagar. It is one of the districts that existed when Gujarat became a state on 1 May 1960.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "botad",
+   "name": "Botad",
+   "headquarters": "Botad",
+   "area_km2": 2564,
+   "population": 656005,
+   "census_year": 2011,
+   "overview": "Botad is a district of Gujarat, with its headquarters at Botad. It was formed on 15 August 2013. The district covers about 2,564 square km. At the 2011 Census, its population was about 656,005.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "devbhumi-dwarka",
+   "name": "Devbhoomi Dwarka",
+   "headquarters": "Khambhaliya",
+   "area_km2": 5684,
+   "population": 752484,
+   "census_year": 2011,
+   "overview": "Devbhoomi Dwarka is a district of Gujarat, with its headquarters at Khambhaliya. It was formed on 15 August 2013. The district covers about 5,684 square km. At the 2011 Census, its population was about 752,484.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "gir-somnath",
+   "name": "Gir Somnath",
+   "headquarters": "Veraval",
+   "area_km2": 3754,
+   "population": 1217477,
+   "census_year": 2011,
+   "overview": "Gir Somnath is a district of Gujarat, with its headquarters at Veraval. It was formed on 15 August 2013. The district covers about 3,754 square km. At the 2011 Census, its population was about 1,217,477.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "jamnagar",
+   "name": "Jamnagar",
+   "headquarters": "Jamnagar",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Jamnagar is a district of Gujarat, with its headquarters at Jamnagar. It is one of the districts that existed when Gujarat became a state on 1 May 1960.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "junagadh",
+   "name": "Junagadh",
+   "headquarters": "Junagadh",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Junagadh is a district of Gujarat, with its headquarters at Junagadh. It is one of the districts that existed when Gujarat became a state on 1 May 1960.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "kachchh",
+   "name": "Kutch",
+   "headquarters": "Bhuj",
+   "area_km2": 45652,
+   "population": 2090313,
+   "census_year": 2011,
+   "overview": "Kutch is a district of Gujarat, with its headquarters at Bhuj. It is one of the districts that existed when Gujarat became a state on 1 May 1960. The district covers about 45,652 square km. At the 2011 Census, its population was about 2,090,313.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "morbi",
+   "name": "Morbi",
+   "headquarters": "Morbi",
+   "area_km2": 4871,
+   "population": 960329,
+   "census_year": 2011,
+   "overview": "Morbi is a district of Gujarat, with its headquarters at Morbi. It was formed on 15 August 2013. The district covers about 4,871 square km. At the 2011 Census, its population was about 960,329.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "porbandar",
+   "name": "Porbandar",
+   "headquarters": "Porbandar",
+   "area_km2": 2294,
+   "population": 586062,
+   "census_year": 2011,
+   "overview": "Porbandar is a district of Gujarat, with its headquarters at Porbandar. It was formed on 2 October 1997. The district covers about 2,294 square km. At the 2011 Census, its population was about 586,062.",
+   "src": [
+    "gj_list"
+   ]
+  },
+  {
+   "slug": "surendranagar",
+   "name": "Surendranagar",
+   "headquarters": "Surendranagar",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Surendranagar is a district of Gujarat, with its headquarters at Surendranagar. It is one of the districts that existed when Gujarat became a state on 1 May 1960.",
+   "src": [
+    "gj_list"
+   ]
+  }
+ ]
+}

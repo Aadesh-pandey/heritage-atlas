@@ -1,0 +1,714 @@
+{
+  "sources": {
+    "h_pib": {
+      "title": "World Heritage Properties in India (list with years of inscription)",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/sep/doc2023919253701.pdf"
+    },
+    "h_nma": {
+      "title": "Dholavira: a Harappan City (World Heritage property details)",
+      "publisher": "National Monuments Authority, Government of India",
+      "url": "https://www.nma.gov.in/WriteReadData/RTF1984/1682685450.pdf"
+    },
+    "h_dh": {
+      "title": "Harappan-era Gujarat city Dholavira inscribed on UNESCO World Heritage List",
+      "publisher": "Deccan Herald",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fharappan-era-gujarat-city-dholavira-inscribed-on-unesco-world-heritage-list-1013461.html"
+    },
+    "h_outlook_gj": {
+      "title": "UNESCO World Heritage Sites in Gujarat",
+      "publisher": "Outlook Traveller",
+      "url": "https://www.outlooktraveller.com/amp/story/destinations/india/unesco-world-heritage-sites-in-gujarat"
+    },
+    "h_desh": {
+      "title": "Over 36.95 lakh tourists visited 18 heritage sites in Gujarat in 2024",
+      "publisher": "DeshGujarat",
+      "url": "https://deshgujarat.com/2025/04/17/over-36-95-lakh-tourists-visited-18-heritage-sites-in-gujarat-in-2024/"
+    },
+    "h_champaner": {
+      "title": "Champaner-Pavagadh Archaeological Park",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/Champaner-Pavagadh_Archaeological_Park"
+    },
+    "h_ttj": {
+      "title": "Gujarat's World Heritage Sites",
+      "publisher": "Travel Trade Journal",
+      "url": "https://www.pressreader.com/india/travel-trade-journal/20211216/281801402271995"
+    },
+    "h_outlook_wb": {
+      "title": "West Bengal's UNESCO World Heritage Sites: From Sundarbans To Santiniketan",
+      "publisher": "Outlook Traveller",
+      "url": "https://www.outlooktraveller.com/experiences/heritage/unesco-world-heritage-sites-in-west-bengal"
+    },
+    "h_herald": {
+      "title": "With Santiniketan and Hoysala, India now has 42 UNESCO heritage sites",
+      "publisher": "National Herald",
+      "url": "https://www.nationalheraldindia.com/national/with-santiniketan-hoysala-ensembles-inscription-india-now-has-42-unesco-heritage-sites"
+    },
+    "h_whc_sb": {
+      "title": "Sundarbans National Park",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/452/documents"
+    },
+    "gj_list": {
+      "title": "List of districts of Gujarat",
+      "publisher": "Wikipedia (secondary source)",
+      "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Gujarat"
+    },
+    "wb_list": {
+      "title": "List of Districts in West Bengal: Area, Population, Geographical Significance",
+      "publisher": "GeeksforGeeks (secondary source)",
+      "url": "https://www.geeksforgeeks.org/general-knowledge/list-of-districts-in-west-bengal/"
+    }
+  },
+  "districts": [
+    {
+      "state_slug": "gujarat",
+      "slug": "ahmedabad",
+      "headquarters": "Ahmedabad",
+      "area_km2": null,
+      "population": null,
+      "census_year": null,
+      "lat": null,
+      "lng": null,
+      "overview": "Ahmedabad is a district of Gujarat, with its headquarters at Ahmedabad. The walled city on the Sabarmati river was founded in 1411 by Sultan Ahmad Shah, and in 2017 it became India's first UNESCO World Heritage City. It is also closely linked with Mahatma Gandhi.",
+      "src": [
+        "h_outlook_gj",
+        "h_pib"
+      ],
+      "events": [
+        {
+          "era": "medieval",
+          "year_start": 1411,
+          "year_end": 1411,
+          "period_label": "1411",
+          "title": "Sultan Ahmad Shah founds Ahmedabad",
+          "description": "The walled city was founded in 1411 on the Sabarmati river by Sultan Ahmad Shah and keeps a rich architectural heritage from the Gujarat Sultanate period.",
+          "class": "verified_fact",
+          "src": [
+            "h_outlook_gj"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2017,
+          "year_end": 2017,
+          "period_label": "2017",
+          "title": "Ahmedabad becomes India's first UNESCO World Heritage City",
+          "description": "UNESCO inscribed the Historic City of Ahmadabad on the World Heritage List in 2017. It was the first city in India to receive the status.",
+          "class": "verified_fact",
+          "src": [
+            "h_pib",
+            "h_ttj"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Historic City of Ahmadabad (walled city and pols)",
+          "kind": "other",
+          "built_period": "Founded 1411",
+          "description": "The walled city of Ahmedabad, with its network of neighbourhoods called pols and fine medieval Islamic architecture from the Gujarat Sultanate period. It was inscribed by UNESCO in 2017 and is described as India's first World Heritage City.",
+          "class": "verified_fact",
+          "src": [
+            "h_pib",
+            "h_outlook_gj",
+            "h_ttj"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Historic City of Ahmadabad (walled city and pols)",
+          "description": "The walled city of Ahmedabad, with its network of neighbourhoods called pols and fine medieval Islamic architecture from the Gujarat Sultanate period. It was inscribed by UNESCO in 2017 and is described as India's first World Heritage City.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "h_pib",
+            "h_outlook_gj",
+            "h_ttj"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [],
+      "personalities": [
+        {
+          "name": "Sultan Ahmad Shah",
+          "category": "Founder of Ahmedabad",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Founded the walled city of Ahmedabad in 1411 on the bank of the Sabarmati.",
+          "class": "verified_fact",
+          "src": [
+            "h_outlook_gj"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "gujarat",
+      "slug": "kachchh",
+      "headquarters": "Bhuj",
+      "area_km2": 45652,
+      "population": 2090313,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Kutch (Kachchh) is the largest district of Gujarat, with its headquarters at Bhuj. It is the home of Dholavira, a Harappan city about 5,000 years old that UNESCO inscribed as a World Heritage Site in 2021. The district covers about 45,652 square km and had a population of about 2,090,313 at the 2011 Census.",
+      "src": [
+        "gj_list",
+        "h_outlook_gj",
+        "h_nma"
+      ],
+      "events": [
+        {
+          "era": "ancient",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "About 5,000 years ago (Harappan period)",
+          "title": "Dholavira flourishes as a Harappan city",
+          "description": "Dholavira in Kutch was an Indus Valley city of about 5,000 years ago, famous for its large reservoirs and advanced water works.",
+          "class": "interpretation",
+          "src": [
+            "h_outlook_gj"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1967,
+          "year_end": 1968,
+          "period_label": "1967 to 1968",
+          "title": "Jagatpati Joshi discovers Dholavira",
+          "description": "The Indian archaeologist Jagatpati Joshi discovered Dholavira in 1967 to 1968.",
+          "class": "verified_fact",
+          "src": [
+            "h_desh"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2021,
+          "year_end": 2021,
+          "period_label": "2021",
+          "title": "Dholavira is inscribed as a UNESCO World Heritage Site",
+          "description": "Dholavira: a Harappan City was added to the UNESCO World Heritage List in 2021, making it Gujarat's fourth World Heritage Site.",
+          "class": "verified_fact",
+          "src": [
+            "h_pib",
+            "h_dh"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Dholavira (Harappan city)",
+          "kind": "archaeological_site",
+          "built_period": "About 5,000 years ago",
+          "description": "A Harappan (Indus Valley) city described as about 5,000 years old, known for its massive reservoirs and advanced water works. It was discovered in 1967 to 1968 by the archaeologist Jagatpati Joshi and inscribed by UNESCO in 2021. The inscribed property covers 103 hectares.",
+          "class": "verified_fact",
+          "src": [
+            "h_nma",
+            "h_outlook_gj",
+            "h_desh",
+            "h_dh"
+          ],
+          "lat": 23.88841,
+          "lng": 70.2133
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Dholavira (Harappan city)",
+          "description": "A Harappan (Indus Valley) city described as about 5,000 years old, known for its massive reservoirs and advanced water works. It was discovered in 1967 to 1968 by the archaeologist Jagatpati Joshi and inscribed by UNESCO in 2021. The inscribed property covers 103 hectares.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "h_nma",
+            "h_outlook_gj",
+            "h_desh",
+            "h_dh"
+          ],
+          "lat": 23.88841,
+          "lng": 70.2133
+        }
+      ],
+      "culture": [],
+      "personalities": [
+        {
+          "name": "Jagatpati Joshi",
+          "category": "Archaeologist",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Discovered Dholavira in 1967 to 1968.",
+          "class": "verified_fact",
+          "src": [
+            "h_desh"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "gujarat",
+      "slug": "patan",
+      "headquarters": "Patan",
+      "area_km2": 5738,
+      "population": 1342746,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Patan is a district of Gujarat, with its headquarters at Patan. It was formed on 2 October 2000. It is the home of Rani-ki-Vav, the Queen's Stepwell, an 11th-century step-well on the Saraswati river that UNESCO inscribed as a World Heritage Site in 2014. The district covers about 5,738 square km and had a population of about 1,342,746 at the 2011 Census.",
+      "src": [
+        "gj_list",
+        "h_pib"
+      ],
+      "events": [
+        {
+          "era": "medieval",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Late 11th century",
+          "title": "Rani-ki-Vav is built at Patan",
+          "description": "The step-well was built in the late 11th century, in the time of the Chaulukya (Solanki) dynasty. One account credits Udaymati, the wife of King Bhimdev I, with building it.",
+          "class": "verified_fact",
+          "src": [
+            "h_desh",
+            "h_ttj"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2014,
+          "year_end": 2014,
+          "period_label": "2014",
+          "title": "Rani-ki-Vav is inscribed by UNESCO",
+          "description": "Rani-ki-Vav (the Queen's Stepwell) at Patan was inscribed on the UNESCO World Heritage List in 2014.",
+          "class": "verified_fact",
+          "src": [
+            "h_pib"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Rani-ki-Vav (the Queen's Stepwell)",
+          "kind": "building",
+          "built_period": "Late 11th century",
+          "description": "A step-well on the bank of the Saraswati river at Patan, built in the late 11th century in the Maru-Gurjara style under the Chaulukya (Solanki) dynasty. It is described as an inverted temple, richly carved with deities. One account says it was built by Udaymati, the wife of King Bhimdev I. UNESCO inscribed it in 2014.",
+          "class": "verified_fact",
+          "src": [
+            "h_pib",
+            "h_ttj",
+            "h_desh",
+            "h_outlook_gj"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Rani-ki-Vav (the Queen's Stepwell)",
+          "description": "A step-well on the bank of the Saraswati river at Patan, built in the late 11th century in the Maru-Gurjara style under the Chaulukya (Solanki) dynasty. It is described as an inverted temple, richly carved with deities. One account says it was built by Udaymati, the wife of King Bhimdev I. UNESCO inscribed it in 2014.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "h_pib",
+            "h_ttj",
+            "h_desh",
+            "h_outlook_gj"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [],
+      "personalities": [
+        {
+          "name": "Udaymati",
+          "category": "Queen and builder of Rani-ki-Vav (according to one account)",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Described as the daughter of Ra' Khengar of Junagadh and the wife of the Solanki king Bhimdev I, who built the step-well in the late 11th century.",
+          "class": "interpretation",
+          "src": [
+            "h_desh"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "gujarat",
+      "slug": "panch-mahals",
+      "headquarters": "Godhra",
+      "area_km2": null,
+      "population": null,
+      "census_year": null,
+      "lat": null,
+      "lng": null,
+      "overview": "Panchmahal is a district of Gujarat, with its headquarters at Godhra. It is the home of the Champaner-Pavagadh Archaeological Park, which UNESCO inscribed in 2004 as Gujarat's first World Heritage Site. The park includes the ruined city of Champaner and the Kalika Mata temple on Pavagadh Hill.",
+      "src": [
+        "gj_list",
+        "h_pib"
+      ],
+      "events": [
+        {
+          "era": "medieval",
+          "year_start": null,
+          "year_end": null,
+          "period_label": "Early medieval (Chavda dynasty)",
+          "title": "Vanraj Chavda founds Champaner",
+          "description": "The historic city of Champaner was founded by Vanraj Chavda, the most prominent king of the Chavda dynasty, near Pavagadh Hill.",
+          "class": "verified_fact",
+          "src": [
+            "h_champaner"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2004,
+          "year_end": 2004,
+          "period_label": "2004",
+          "title": "Champaner-Pavagadh is inscribed by UNESCO",
+          "description": "The Champaner-Pavagadh Archaeological Park was inscribed on the UNESCO World Heritage List in 2004, the first such site in Gujarat.",
+          "class": "verified_fact",
+          "src": [
+            "h_pib",
+            "h_desh"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Champaner-Pavagadh Archaeological Park",
+          "kind": "archaeological_site",
+          "built_period": null,
+          "description": "A UNESCO site that includes the ruined city of Champaner at the foot of Pavagadh Hill and the Kalika Mata temple complex on top of the hill. Champaner was founded by Vanraj Chavda, the most prominent king of the Chavda dynasty, and later flourished under the sultans. UNESCO inscribed it in 2004, Gujarat's first World Heritage Site.",
+          "class": "verified_fact",
+          "src": [
+            "h_pib",
+            "h_outlook_gj",
+            "h_champaner",
+            "h_desh"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Champaner-Pavagadh Archaeological Park",
+          "description": "A UNESCO site that includes the ruined city of Champaner at the foot of Pavagadh Hill and the Kalika Mata temple complex on top of the hill. Champaner was founded by Vanraj Chavda, the most prominent king of the Chavda dynasty, and later flourished under the sultans. UNESCO inscribed it in 2004, Gujarat's first World Heritage Site.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "h_pib",
+            "h_outlook_gj",
+            "h_champaner",
+            "h_desh"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [],
+      "personalities": [
+        {
+          "name": "Vanraj Chavda",
+          "category": "King of the Chavda dynasty",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "The most prominent king of the Chavda dynasty, who founded Champaner.",
+          "class": "verified_fact",
+          "src": [
+            "h_champaner"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "west-bengal",
+      "slug": "darjeeling",
+      "headquarters": "Darjeeling",
+      "area_km2": 2093,
+      "population": 1595181,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Darjeeling is a hill district of West Bengal, with its headquarters at Darjeeling. It is known for the Darjeeling Himalayan Railway, the narrow-gauge toy train that has run since 1881 and that UNESCO inscribed as a World Heritage Site in 1999. The district covers about 2,093 square km and had a population of about 1,595,181 at the 2011 Census.",
+      "src": [
+        "wb_list",
+        "h_outlook_wb"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1881,
+          "year_end": 1881,
+          "period_label": "1881",
+          "title": "The Darjeeling Himalayan Railway starts running",
+          "description": "The narrow-gauge Darjeeling Himalayan Railway has been pulling its small blue coaches into the hills since 1881, and opened Darjeeling's tea gardens and hill towns to the rest of the country.",
+          "class": "verified_fact",
+          "src": [
+            "h_outlook_wb"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1999,
+          "year_end": 1999,
+          "period_label": "1999",
+          "title": "The railway is inscribed by UNESCO",
+          "description": "The Darjeeling Himalayan Railway was inscribed in 1999. It was the first railway of the Mountain Railways of India, which the Nilgiri (2005) and Kalka-Shimla (2008) railways later joined.",
+          "class": "verified_fact",
+          "src": [
+            "h_pib",
+            "h_herald",
+            "h_outlook_wb"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Darjeeling Himalayan Railway",
+          "kind": "other",
+          "built_period": "Running since 1881",
+          "description": "A narrow-gauge toy train, with tracks only two feet apart, that has carried passengers from New Jalpaiguri up to Darjeeling for more than 140 years. Ghum on this line is India's highest railway station. UNESCO inscribed it in 1999 as the first of the Mountain Railways of India.",
+          "class": "verified_fact",
+          "src": [
+            "h_outlook_wb",
+            "h_herald",
+            "h_pib"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Darjeeling Himalayan Railway",
+          "description": "A narrow-gauge toy train, with tracks only two feet apart, that has carried passengers from New Jalpaiguri up to Darjeeling for more than 140 years. Ghum on this line is India's highest railway station. UNESCO inscribed it in 1999 as the first of the Mountain Railways of India.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "h_outlook_wb",
+            "h_herald",
+            "h_pib"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "west-bengal",
+      "slug": "south-24-parganas",
+      "headquarters": "Alipore",
+      "area_km2": 9960,
+      "population": 8161961,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "South 24 Parganas is a district of West Bengal, with its headquarters at Alipore. It was established in 1986. It is the gateway to the Sundarbans, the world's largest mangrove forest, which UNESCO inscribed in 1987. The district covers about 9,960 square km and had a population of about 8,161,961 at the 2011 Census.",
+      "src": [
+        "wb_list",
+        "h_herald"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1987,
+          "year_end": 1987,
+          "period_label": "1987",
+          "title": "Sundarbans National Park is inscribed by UNESCO",
+          "description": "The Indian portion of the Sundarbans, protected as the Sundarbans National Park, was inscribed on the World Heritage List in 1987 for its ever-changing landscape and rare wildlife.",
+          "class": "verified_fact",
+          "src": [
+            "h_herald",
+            "h_outlook_wb",
+            "h_pib"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Sundarbans National Park",
+          "kind": "other",
+          "built_period": null,
+          "description": "The Indian part of the Sundarbans, the world's largest mangrove forest, in the Ganges delta. The area of about 10,000 square km is shared with Bangladesh, and more than half of it is in India. It is home to tigers that swim between tidal islands. UNESCO inscribed it in 1987.",
+          "class": "verified_fact",
+          "src": [
+            "h_herald",
+            "h_outlook_wb",
+            "h_whc_sb"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Sundarbans National Park",
+          "description": "The Indian part of the Sundarbans, the world's largest mangrove forest, in the Ganges delta. The area of about 10,000 square km is shared with Bangladesh, and more than half of it is in India. It is home to tigers that swim between tidal islands. UNESCO inscribed it in 1987.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "h_herald",
+            "h_outlook_wb",
+            "h_whc_sb"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [],
+      "personalities": []
+    },
+    {
+      "state_slug": "west-bengal",
+      "slug": "birbhum",
+      "headquarters": "Suri",
+      "area_km2": 4545,
+      "population": 3502404,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Birbhum is a district of West Bengal, with its headquarters at Suri. It is the home of Santiniketan, the cultural landscape shaped by Rabindranath Tagore and his Visva-Bharati university, which UNESCO inscribed as a World Heritage Site in 2023. The district covers about 4,545 square km and had a population of about 3,502,404 at the 2011 Census.",
+      "src": [
+        "wb_list",
+        "h_outlook_wb"
+      ],
+      "events": [
+        {
+          "era": "modern",
+          "year_start": 1862,
+          "year_end": 1862,
+          "period_label": "1862",
+          "title": "Debendranath Tagore pauses at Bhubandanga and Santiniketan begins",
+          "description": "In 1862 Debendranath Tagore came upon a quiet stretch of land at Bhubandanga in Birbhum and stopped to meditate there under two chhatim trees. This is how Santiniketan began.",
+          "class": "verified_fact",
+          "src": [
+            "h_outlook_wb"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 1921,
+          "year_end": 1921,
+          "period_label": "1921",
+          "title": "Rabindranath Tagore establishes Visva-Bharati",
+          "description": "Rabindranath Tagore established the university Visva-Bharati in Santiniketan in 1921.",
+          "class": "verified_fact",
+          "src": [
+            "h_herald"
+          ]
+        },
+        {
+          "era": "modern",
+          "year_start": 2023,
+          "year_end": 2023,
+          "period_label": "17 September 2023",
+          "title": "Santiniketan is inscribed by UNESCO",
+          "description": "Santiniketan was inscribed on the UNESCO World Heritage List on 17 September 2023, for its direct association with the ideas, works and vision of Rabindranath Tagore and his associates.",
+          "class": "verified_fact",
+          "src": [
+            "h_herald",
+            "h_pib"
+          ]
+        }
+      ],
+      "monuments": [
+        {
+          "name": "Santiniketan",
+          "kind": "other",
+          "built_period": "From 1862",
+          "description": "A cultural landscape shaped by Rabindranath Tagore's ideas on education and art, with buildings that draw on rural Bengal and wider Asia. It is associated with the Bengal School of Art and early Indian modernism. UNESCO inscribed it in 2023, the third World Heritage Site of West Bengal.",
+          "class": "verified_fact",
+          "src": [
+            "h_outlook_wb",
+            "h_herald",
+            "h_pib"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "tourism": [
+        {
+          "name": "Santiniketan",
+          "description": "A cultural landscape shaped by Rabindranath Tagore's ideas on education and art, with buildings that draw on rural Bengal and wider Asia. It is associated with the Bengal School of Art and early Indian modernism. UNESCO inscribed it in 2023, the third World Heritage Site of West Bengal.",
+          "best_time": null,
+          "travel_info": null,
+          "src": [
+            "h_outlook_wb",
+            "h_herald",
+            "h_pib"
+          ],
+          "lat": null,
+          "lng": null
+        }
+      ],
+      "culture": [],
+      "personalities": [
+        {
+          "name": "Rabindranath Tagore",
+          "category": "Poet and founder of Visva-Bharati",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Established Visva-Bharati university in Santiniketan in 1921. His ideas on education and art shaped the place that UNESCO inscribed in 2023.",
+          "class": "verified_fact",
+          "src": [
+            "h_herald",
+            "h_outlook_wb"
+          ]
+        },
+        {
+          "name": "Debendranath Tagore",
+          "category": "Spiritual leader",
+          "birth_year": null,
+          "death_year": null,
+          "summary": "Stopped to meditate at Bhubandanga in Birbhum in 1862, where Santiniketan later grew.",
+          "class": "verified_fact",
+          "src": [
+            "h_outlook_wb"
+          ]
+        }
+      ]
+    },
+    {
+      "state_slug": "west-bengal",
+      "slug": "kolkata",
+      "headquarters": "Kolkata",
+      "area_km2": 185,
+      "population": 4496694,
+      "census_year": 2011,
+      "lat": null,
+      "lng": null,
+      "overview": "Kolkata is a district of West Bengal, with its headquarters at Kolkata. It is the state capital. Kolkata's Durga Puja is on UNESCO's list of the Intangible Cultural Heritage of humanity. The district covers about 185 square km and had a population of about 4,496,694 at the 2011 Census.",
+      "src": [
+        "wb_list",
+        "h_herald"
+      ],
+      "events": [],
+      "monuments": [],
+      "tourism": [],
+      "culture": [
+        {
+          "topic": "festival",
+          "title": "Durga Puja in Kolkata",
+          "description": "Durga Puja, the great autumn festival of Bengal, has been added to UNESCO's Intangible Cultural Heritage of humanity list.",
+          "class": "verified_fact",
+          "src": [
+            "h_herald"
+          ]
+        }
+      ],
+      "personalities": []
+    }
+  ]
+}

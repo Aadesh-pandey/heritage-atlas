@@ -1,0 +1,678 @@
+{
+ "state_slug": "madhya-pradesh",
+ "sources": {
+  "mp_list": {
+   "title": "List of districts of Madhya Pradesh",
+   "publisher": "Wikipedia (secondary source)",
+   "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Madhya_Pradesh"
+  },
+  "mp_maihar": {
+   "title": "Maihar district",
+   "publisher": "Wikipedia (secondary source)",
+   "url": "https://en.wikipedia.org/wiki/Maihar_district"
+  }
+ },
+ "districts": [
+  {
+   "slug": "bhopal",
+   "name": "Bhopal",
+   "headquarters": "Bhopal",
+   "area_km2": 2772,
+   "population": 2371061,
+   "census_year": 2011,
+   "overview": "Bhopal is a district in the Bhopal division of Madhya Pradesh, with its headquarters at Bhopal. The district covers about 2,772 square km. At the 2011 Census, its population was about 2,371,061.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "raisen",
+   "name": "Raisen",
+   "headquarters": "Raisen",
+   "area_km2": 8446,
+   "population": 1331597,
+   "census_year": 2011,
+   "overview": "Raisen is a district in the Bhopal division of Madhya Pradesh, with its headquarters at Raisen. The district covers about 8,446 square km. At the 2011 Census, its population was about 1,331,597.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "rajgarh",
+   "name": "Rajgarh",
+   "headquarters": "Rajgarh",
+   "area_km2": 6154,
+   "population": 1545814,
+   "census_year": 2011,
+   "overview": "Rajgarh is a district in the Bhopal division of Madhya Pradesh, with its headquarters at Rajgarh. The district covers about 6,154 square km. At the 2011 Census, its population was about 1,545,814.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "sehore",
+   "name": "Sehore",
+   "headquarters": "Sehore",
+   "area_km2": 6578,
+   "population": 1311332,
+   "census_year": 2011,
+   "overview": "Sehore is a district in the Bhopal division of Madhya Pradesh, with its headquarters at Sehore. The district covers about 6,578 square km. At the 2011 Census, its population was about 1,311,332.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "vidisha",
+   "name": "Vidisha",
+   "headquarters": "Vidisha",
+   "area_km2": 7371,
+   "population": 1458875,
+   "census_year": 2011,
+   "overview": "Vidisha is a district in the Bhopal division of Madhya Pradesh, with its headquarters at Vidisha. The district covers about 7,371 square km. At the 2011 Census, its population was about 1,458,875.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "morena",
+   "name": "Morena",
+   "headquarters": "Morena",
+   "area_km2": 4991,
+   "population": 1965970,
+   "census_year": 2011,
+   "overview": "Morena is a district in the Chambal division of Madhya Pradesh, with its headquarters at Morena. The district covers about 4,991 square km. At the 2011 Census, its population was about 1,965,970.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "bhind",
+   "name": "Bhind",
+   "headquarters": "Bhind",
+   "area_km2": 4459,
+   "population": 1703005,
+   "census_year": 2011,
+   "overview": "Bhind is a district in the Chambal division of Madhya Pradesh, with its headquarters at Bhind. The district covers about 4,459 square km. At the 2011 Census, its population was about 1,703,005.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "sheopur",
+   "name": "Sheopur",
+   "headquarters": "Sheopur",
+   "area_km2": 6585,
+   "population": 687861,
+   "census_year": 2011,
+   "overview": "Sheopur is a district in the Chambal division of Madhya Pradesh, with its headquarters at Sheopur. The district covers about 6,585 square km. At the 2011 Census, its population was about 687,861.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "gwalior",
+   "name": "Gwalior",
+   "headquarters": "Gwalior",
+   "area_km2": 5214,
+   "population": 2032036,
+   "census_year": 2011,
+   "overview": "Gwalior is a district in the Gwalior division of Madhya Pradesh, with its headquarters at Gwalior. The district covers about 5,214 square km. At the 2011 Census, its population was about 2,032,036.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "ashoknagar",
+   "name": "Ashoknagar",
+   "headquarters": "Ashoknagar",
+   "area_km2": 4674,
+   "population": 845071,
+   "census_year": 2011,
+   "overview": "Ashoknagar is a district in the Gwalior division of Madhya Pradesh, with its headquarters at Ashoknagar. The district covers about 4,674 square km. At the 2011 Census, its population was about 845,071.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "datia",
+   "name": "Datia",
+   "headquarters": "Datia",
+   "area_km2": 2038,
+   "population": 786754,
+   "census_year": 2011,
+   "overview": "Datia is a district in the Gwalior division of Madhya Pradesh, with its headquarters at Datia. The district covers about 2,038 square km. At the 2011 Census, its population was about 786,754.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "guna",
+   "name": "Guna",
+   "headquarters": "Guna",
+   "area_km2": 6485,
+   "population": 1241519,
+   "census_year": 2011,
+   "overview": "Guna is a district in the Gwalior division of Madhya Pradesh, with its headquarters at Guna. The district covers about 6,485 square km. At the 2011 Census, its population was about 1,241,519.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "shivpuri",
+   "name": "Shivpuri",
+   "headquarters": "Shivpuri",
+   "area_km2": 10278,
+   "population": 1726050,
+   "census_year": 2011,
+   "overview": "Shivpuri is a district in the Gwalior division of Madhya Pradesh, with its headquarters at Shivpuri. The district covers about 10,278 square km. At the 2011 Census, its population was about 1,726,050.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "indore",
+   "name": "Indore",
+   "headquarters": "Indore",
+   "area_km2": 3898,
+   "population": 3276697,
+   "census_year": 2011,
+   "overview": "Indore is a district in the Indore division of Madhya Pradesh, with its headquarters at Indore. The district covers about 3,898 square km. At the 2011 Census, its population was about 3,276,697.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "alirajpur",
+   "name": "Alirajpur",
+   "headquarters": "Alirajpur",
+   "area_km2": 3182,
+   "population": 728999,
+   "census_year": 2011,
+   "overview": "Alirajpur is a district in the Indore division of Madhya Pradesh, with its headquarters at Alirajpur. The district covers about 3,182 square km. At the 2011 Census, its population was about 728,999.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "barwani",
+   "name": "Barwani",
+   "headquarters": "Barwani",
+   "area_km2": 5432,
+   "population": 1385881,
+   "census_year": 2011,
+   "overview": "Barwani is a district in the Indore division of Madhya Pradesh, with its headquarters at Barwani. The district covers about 5,432 square km. At the 2011 Census, its population was about 1,385,881.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "burhanpur",
+   "name": "Burhanpur",
+   "headquarters": "Burhanpur",
+   "area_km2": 2473,
+   "population": 757847,
+   "census_year": 2011,
+   "overview": "Burhanpur is a district in the Indore division of Madhya Pradesh, with its headquarters at Burhanpur. The district covers about 2,473 square km. At the 2011 Census, its population was about 757,847.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "dhar",
+   "name": "Dhar",
+   "headquarters": "Dhar",
+   "area_km2": 8153,
+   "population": 2185793,
+   "census_year": 2011,
+   "overview": "Dhar is a district in the Indore division of Madhya Pradesh, with its headquarters at Dhar. The district covers about 8,153 square km. At the 2011 Census, its population was about 2,185,793.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "jhabua",
+   "name": "Jhabua",
+   "headquarters": "Jhabua",
+   "area_km2": 6782,
+   "population": 1025048,
+   "census_year": 2011,
+   "overview": "Jhabua is a district in the Indore division of Madhya Pradesh, with its headquarters at Jhabua. The district covers about 6,782 square km. At the 2011 Census, its population was about 1,025,048.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "khandwa-east-nimar",
+   "name": "Khandwa",
+   "headquarters": "Khandwa",
+   "area_km2": null,
+   "population": 1310061,
+   "census_year": 2011,
+   "overview": "Khandwa is a district in the Indore division of Madhya Pradesh, with its headquarters at Khandwa. At the 2011 Census, its population was about 1,310,061.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "khargone-west-nimar",
+   "name": "Khargone",
+   "headquarters": "Khargone",
+   "area_km2": null,
+   "population": 1873046,
+   "census_year": 2011,
+   "overview": "Khargone is a district in the Indore division of Madhya Pradesh, with its headquarters at Khargone. At the 2011 Census, its population was about 1,873,046.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "jabalpur",
+   "name": "Jabalpur",
+   "headquarters": "Jabalpur",
+   "area_km2": 5210,
+   "population": 2463289,
+   "census_year": 2011,
+   "overview": "Jabalpur is a district in the Jabalpur division of Madhya Pradesh, with its headquarters at Jabalpur. The district covers about 5,210 square km. At the 2011 Census, its population was about 2,463,289.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "balaghat",
+   "name": "Balaghat",
+   "headquarters": "Balaghat",
+   "area_km2": 9229,
+   "population": 1701698,
+   "census_year": 2011,
+   "overview": "Balaghat is a district in the Jabalpur division of Madhya Pradesh, with its headquarters at Balaghat. The district covers about 9,229 square km. At the 2011 Census, its population was about 1,701,698.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "chhindwara",
+   "name": "Chhindwara",
+   "headquarters": "Chhindwara",
+   "area_km2": 10293,
+   "population": 1716612,
+   "census_year": 2011,
+   "overview": "Chhindwara is a district in the Jabalpur division of Madhya Pradesh, with its headquarters at Chhindwara. The district covers about 10,293 square km. At the 2011 Census, its population was about 1,716,612.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "dindori",
+   "name": "Dindori",
+   "headquarters": "Dindori",
+   "area_km2": 7427,
+   "population": 704524,
+   "census_year": 2011,
+   "overview": "Dindori is a district in the Jabalpur division of Madhya Pradesh, with its headquarters at Dindori. The district covers about 7,427 square km. At the 2011 Census, its population was about 704,524.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "katni",
+   "name": "Katni",
+   "headquarters": "Katni",
+   "area_km2": null,
+   "population": 1292042,
+   "census_year": 2011,
+   "overview": "Katni is a district in the Jabalpur division of Madhya Pradesh, with its headquarters at Katni. At the 2011 Census, its population was about 1,292,042.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "mandla",
+   "name": "Mandla",
+   "headquarters": "Mandla",
+   "area_km2": 5805,
+   "population": 1054905,
+   "census_year": 2011,
+   "overview": "Mandla is a district in the Jabalpur division of Madhya Pradesh, with its headquarters at Mandla. The district covers about 5,805 square km. At the 2011 Census, its population was about 1,054,905.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "narsimhapur",
+   "name": "Narsinghpur",
+   "headquarters": "Narsinghpur",
+   "area_km2": 5133,
+   "population": 1091854,
+   "census_year": 2011,
+   "overview": "Narsinghpur is a district in the Jabalpur division of Madhya Pradesh, with its headquarters at Narsinghpur. The district covers about 5,133 square km. At the 2011 Census, its population was about 1,091,854.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "pandhurna",
+   "name": "Pandhurna",
+   "headquarters": "Pandhurna",
+   "area_km2": 1522,
+   "population": 374310,
+   "census_year": 2011,
+   "overview": "Pandhurna is a district in the Jabalpur division of Madhya Pradesh, with its headquarters at Pandhurna. It is one of the newly created districts of Madhya Pradesh. The district covers about 1,522 square km. At the 2011 Census, its population was about 374,310.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "seoni",
+   "name": "Seoni",
+   "headquarters": "Seoni",
+   "area_km2": 8758,
+   "population": 1379131,
+   "census_year": 2011,
+   "overview": "Seoni is a district in the Jabalpur division of Madhya Pradesh, with its headquarters at Seoni. The district covers about 8,758 square km. At the 2011 Census, its population was about 1,379,131.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "narmadapuram",
+   "name": "Narmadapuram",
+   "headquarters": "Narmadapuram",
+   "area_km2": 6698,
+   "population": 1241350,
+   "census_year": 2011,
+   "overview": "Narmadapuram is a district in the Narmadapuram division of Madhya Pradesh, with its headquarters at Narmadapuram. The district covers about 6,698 square km. At the 2011 Census, its population was about 1,241,350.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "betul",
+   "name": "Betul",
+   "headquarters": "Betul",
+   "area_km2": 10043,
+   "population": 1575362,
+   "census_year": 2011,
+   "overview": "Betul is a district in the Narmadapuram division of Madhya Pradesh, with its headquarters at Betul. The district covers about 10,043 square km. At the 2011 Census, its population was about 1,575,362.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "harda",
+   "name": "Harda",
+   "headquarters": "Harda",
+   "area_km2": 3339,
+   "population": 570465,
+   "census_year": 2011,
+   "overview": "Harda is a district in the Narmadapuram division of Madhya Pradesh, with its headquarters at Harda. The district covers about 3,339 square km. At the 2011 Census, its population was about 570,465.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "rewa",
+   "name": "Rewa",
+   "headquarters": "Rewa",
+   "area_km2": 6434,
+   "population": 1748461,
+   "census_year": 2011,
+   "overview": "Rewa is a district in the Rewa division of Madhya Pradesh, with its headquarters at Rewa. The district covers about 6,434 square km. At the 2011 Census, its population was about 1,748,461.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "maihar",
+   "name": "Maihar",
+   "headquarters": "Maihar",
+   "area_km2": 2722.79,
+   "population": null,
+   "census_year": null,
+   "overview": "Maihar is a district in the Rewa division of Madhya Pradesh, with its headquarters at Maihar. It was formed on 5 October 2023. The district covers about 2,722.79 square km.",
+   "src": [
+    "mp_list",
+    "mp_maihar"
+   ]
+  },
+  {
+   "slug": "mauganj",
+   "name": "Mauganj",
+   "headquarters": "Mauganj",
+   "area_km2": 1866,
+   "population": 616645,
+   "census_year": 2011,
+   "overview": "Mauganj is a district in the Rewa division of Madhya Pradesh, with its headquarters at Mauganj. It is one of the newly created districts of Madhya Pradesh. The district covers about 1,866 square km. At the 2011 Census, its population was about 616,645.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "satna",
+   "name": "Satna",
+   "headquarters": "Satna",
+   "area_km2": null,
+   "population": null,
+   "census_year": null,
+   "overview": "Satna is a district in the Rewa division of Madhya Pradesh, with its headquarters at Satna.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "sidhi",
+   "name": "Sidhi",
+   "headquarters": "Sidhi",
+   "area_km2": 4851,
+   "population": 1127033,
+   "census_year": 2011,
+   "overview": "Sidhi is a district in the Rewa division of Madhya Pradesh, with its headquarters at Sidhi. The district covers about 4,851 square km. At the 2011 Census, its population was about 1,127,033.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "singrauli",
+   "name": "Singrauli",
+   "headquarters": "Waidhan",
+   "area_km2": 5672,
+   "population": 1178273,
+   "census_year": 2011,
+   "overview": "Singrauli is a district in the Rewa division of Madhya Pradesh, with its headquarters at Waidhan. The district covers about 5,672 square km. At the 2011 Census, its population was about 1,178,273.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "sagar",
+   "name": "Sagar",
+   "headquarters": "Sagar",
+   "area_km2": 10252,
+   "population": 2378458,
+   "census_year": 2011,
+   "overview": "Sagar is a district in the Sagar division of Madhya Pradesh, with its headquarters at Sagar. The district covers about 10,252 square km. At the 2011 Census, its population was about 2,378,458.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "chhatarpur",
+   "name": "Chhatarpur",
+   "headquarters": "Chhatarpur",
+   "area_km2": 8687,
+   "population": 1762375,
+   "census_year": 2011,
+   "overview": "Chhatarpur is a district in the Sagar division of Madhya Pradesh, with its headquarters at Chhatarpur. The district covers about 8,687 square km. At the 2011 Census, its population was about 1,762,375.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "damoh",
+   "name": "Damoh",
+   "headquarters": "Damoh",
+   "area_km2": 7306,
+   "population": 1264219,
+   "census_year": 2011,
+   "overview": "Damoh is a district in the Sagar division of Madhya Pradesh, with its headquarters at Damoh. The district covers about 7,306 square km. At the 2011 Census, its population was about 1,264,219.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "niwari",
+   "name": "Niwari",
+   "headquarters": "Niwari",
+   "area_km2": 1170,
+   "population": 404807,
+   "census_year": 2011,
+   "overview": "Niwari is a district in the Sagar division of Madhya Pradesh, with its headquarters at Niwari. The district covers about 1,170 square km. At the 2011 Census, its population was about 404,807.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "panna",
+   "name": "Panna",
+   "headquarters": "Panna",
+   "area_km2": 7135,
+   "population": 1016520,
+   "census_year": 2011,
+   "overview": "Panna is a district in the Sagar division of Madhya Pradesh, with its headquarters at Panna. The district covers about 7,135 square km. At the 2011 Census, its population was about 1,016,520.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "tikamgarh",
+   "name": "Tikamgarh",
+   "headquarters": "Tikamgarh",
+   "area_km2": 3878,
+   "population": 1040359,
+   "census_year": 2011,
+   "overview": "Tikamgarh is a district in the Sagar division of Madhya Pradesh, with its headquarters at Tikamgarh. The district covers about 3,878 square km. At the 2011 Census, its population was about 1,040,359.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "shahdol",
+   "name": "Shahdol",
+   "headquarters": "Shahdol",
+   "area_km2": 6205,
+   "population": 1066063,
+   "census_year": 2011,
+   "overview": "Shahdol is a district in the Shahdol division of Madhya Pradesh, with its headquarters at Shahdol. The district covers about 6,205 square km. At the 2011 Census, its population was about 1,066,063.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "anuppur",
+   "name": "Anuppur",
+   "headquarters": "Anuppur",
+   "area_km2": 3746,
+   "population": 749237,
+   "census_year": 2011,
+   "overview": "Anuppur is a district in the Shahdol division of Madhya Pradesh, with its headquarters at Anuppur. The district covers about 3,746 square km. At the 2011 Census, its population was about 749,237.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "umaria",
+   "name": "Umaria",
+   "headquarters": "Umaria",
+   "area_km2": 4026,
+   "population": 644758,
+   "census_year": 2011,
+   "overview": "Umaria is a district in the Shahdol division of Madhya Pradesh, with its headquarters at Umaria. The district covers about 4,026 square km. At the 2011 Census, its population was about 644,758.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "ujjain",
+   "name": "Ujjain",
+   "headquarters": "Ujjain",
+   "area_km2": 6091,
+   "population": 1986864,
+   "census_year": 2011,
+   "overview": "Ujjain is a district in the Ujjain division of Madhya Pradesh, with its headquarters at Ujjain. The district covers about 6,091 square km. At the 2011 Census, its population was about 1,986,864.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "agar-malwa",
+   "name": "Agar Malwa",
+   "headquarters": "Agar",
+   "area_km2": 2785,
+   "population": 571275,
+   "census_year": 2011,
+   "overview": "Agar Malwa is a district in the Ujjain division of Madhya Pradesh, with its headquarters at Agar. The district covers about 2,785 square km. At the 2011 Census, its population was about 571,275.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "dewas",
+   "name": "Dewas",
+   "headquarters": "Dewas",
+   "area_km2": 7020,
+   "population": 1563715,
+   "census_year": 2011,
+   "overview": "Dewas is a district in the Ujjain division of Madhya Pradesh, with its headquarters at Dewas. The district covers about 7,020 square km. At the 2011 Census, its population was about 1,563,715.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "mandsaur",
+   "name": "Mandsaur",
+   "headquarters": "Mandsaur",
+   "area_km2": 5530,
+   "population": 1340411,
+   "census_year": 2011,
+   "overview": "Mandsaur is a district in the Ujjain division of Madhya Pradesh, with its headquarters at Mandsaur. The district covers about 5,530 square km. At the 2011 Census, its population was about 1,340,411.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "neemuch",
+   "name": "Neemuch",
+   "headquarters": "Neemuch",
+   "area_km2": 4267,
+   "population": 826067,
+   "census_year": 2011,
+   "overview": "Neemuch is a district in the Ujjain division of Madhya Pradesh, with its headquarters at Neemuch. The district covers about 4,267 square km. At the 2011 Census, its population was about 826,067.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "ratlam",
+   "name": "Ratlam",
+   "headquarters": "Ratlam",
+   "area_km2": 4861,
+   "population": 1455069,
+   "census_year": 2011,
+   "overview": "Ratlam is a district in the Ujjain division of Madhya Pradesh, with its headquarters at Ratlam. The district covers about 4,861 square km. At the 2011 Census, its population was about 1,455,069.",
+   "src": [
+    "mp_list"
+   ]
+  },
+  {
+   "slug": "shajapur",
+   "name": "Shajapur",
+   "headquarters": "Shajapur",
+   "area_km2": 3460,
+   "population": 941403,
+   "census_year": 2011,
+   "overview": "Shajapur is a district in the Ujjain division of Madhya Pradesh, with its headquarters at Shajapur. The district covers about 3,460 square km. At the 2011 Census, its population was about 941,403.",
+   "src": [
+    "mp_list"
+   ]
+  }
+ ]
+}

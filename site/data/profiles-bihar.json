@@ -1,0 +1,511 @@
+{
+ "state_slug": "bihar",
+ "sources": {
+  "bihar_list": {
+   "title": "List of districts of Bihar",
+   "publisher": "Wikipedia (secondary source)",
+   "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Bihar"
+  },
+  "bihar_govt": {
+   "title": "Table 2: Distribution of population, decadal growth rate, urban population, sex-ratio, density and literacy by district, Bihar, 2011 (provisional)",
+   "publisher": "Government of Bihar",
+   "url": "https://state.bihar.gov.in/main/cache/1/Figures/Table-002.pdf"
+  }
+ },
+ "districts": [
+  {
+   "slug": "araria",
+   "name": "Araria",
+   "headquarters": "Araria",
+   "area_km2": 2829,
+   "population": 2811569,
+   "census_year": 2011,
+   "overview": "Araria is a district of Bihar, with its headquarters at Araria. The district covers about 2,829 square km. At the 2011 Census, its population was about 2,811,569.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "arwal",
+   "name": "Arwal",
+   "headquarters": "Arwal",
+   "area_km2": 637,
+   "population": null,
+   "census_year": null,
+   "overview": "Arwal is a district of Bihar, with its headquarters at Arwal. The district covers about 637 square km.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "aurangabad",
+   "name": "Aurangabad",
+   "headquarters": "Aurangabad",
+   "area_km2": 3303,
+   "population": 2540073,
+   "census_year": 2011,
+   "overview": "Aurangabad is a district of Bihar, with its headquarters at Aurangabad. The district covers about 3,303 square km. At the 2011 Census, its population was about 2,540,073.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "banka",
+   "name": "Banka",
+   "headquarters": "Banka",
+   "area_km2": 3018,
+   "population": 2034763,
+   "census_year": 2011,
+   "overview": "Banka is a district of Bihar, with its headquarters at Banka. The district covers about 3,018 square km. At the 2011 Census, its population was about 2,034,763.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "begusarai",
+   "name": "Begusarai",
+   "headquarters": "Begusarai",
+   "area_km2": 1917,
+   "population": 2970541,
+   "census_year": 2011,
+   "overview": "Begusarai is a district of Bihar, with its headquarters at Begusarai. The district covers about 1,917 square km. At the 2011 Census, its population was about 2,970,541.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "bhagalpur",
+   "name": "Bhagalpur",
+   "headquarters": "Bhagalpur",
+   "area_km2": 2569,
+   "population": 3037766,
+   "census_year": 2011,
+   "overview": "Bhagalpur is a district of Bihar, with its headquarters at Bhagalpur. The district covers about 2,569 square km. At the 2011 Census, its population was about 3,037,766.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "bhojpur",
+   "name": "Bhojpur",
+   "headquarters": "Arrah",
+   "area_km2": 2473,
+   "population": 2728407,
+   "census_year": 2011,
+   "overview": "Bhojpur is a district of Bihar, with its headquarters at Arrah. The district covers about 2,473 square km. At the 2011 Census, its population was about 2,728,407.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "buxar",
+   "name": "Buxar",
+   "headquarters": "Buxar",
+   "area_km2": 1624,
+   "population": 1706352,
+   "census_year": 2011,
+   "overview": "Buxar is a district of Bihar, with its headquarters at Buxar. The district covers about 1,624 square km. At the 2011 Census, its population was about 1,706,352.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "darbhanga",
+   "name": "Darbhanga",
+   "headquarters": "Darbhanga",
+   "area_km2": 2278,
+   "population": 3937385,
+   "census_year": 2011,
+   "overview": "Darbhanga is a district of Bihar, with its headquarters at Darbhanga. The district covers about 2,278 square km. At the 2011 Census, its population was about 3,937,385.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "purbi-champaran",
+   "name": "East Champaran",
+   "headquarters": "Motihari",
+   "area_km2": 3969,
+   "population": 5099371,
+   "census_year": 2011,
+   "overview": "East Champaran is a district of Bihar, with its headquarters at Motihari. The district covers about 3,969 square km. At the 2011 Census, its population was about 5,099,371.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "gaya",
+   "name": "Gaya",
+   "headquarters": "Gaya",
+   "area_km2": 4978,
+   "population": 4391418,
+   "census_year": 2011,
+   "overview": "Gaya is a district of Bihar, with its headquarters at Gaya. The district covers about 4,978 square km. At the 2011 Census, its population was about 4,391,418.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "gopalganj",
+   "name": "Gopalganj",
+   "headquarters": "Gopalganj",
+   "area_km2": 2033,
+   "population": 2562012,
+   "census_year": 2011,
+   "overview": "Gopalganj is a district of Bihar, with its headquarters at Gopalganj. The district covers about 2,033 square km. At the 2011 Census, its population was about 2,562,012.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "jamui",
+   "name": "Jamui",
+   "headquarters": "Jamui",
+   "area_km2": 3099,
+   "population": 1760405,
+   "census_year": 2011,
+   "overview": "Jamui is a district of Bihar, with its headquarters at Jamui. The district covers about 3,099 square km. At the 2011 Census, its population was about 1,760,405.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "jehanabad",
+   "name": "Jehanabad",
+   "headquarters": "Jehanabad",
+   "area_km2": 1569,
+   "population": 1125313,
+   "census_year": 2011,
+   "overview": "Jehanabad is a district of Bihar, with its headquarters at Jehanabad. The district covers about 1,569 square km. At the 2011 Census, its population was about 1,125,313.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "khagaria",
+   "name": "Khagaria",
+   "headquarters": "Khagaria",
+   "area_km2": 1486,
+   "population": 1666886,
+   "census_year": 2011,
+   "overview": "Khagaria is a district of Bihar, with its headquarters at Khagaria. The district covers about 1,486 square km. At the 2011 Census, its population was about 1,666,886.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "kishanganj",
+   "name": "Kishanganj",
+   "headquarters": "Kishanganj",
+   "area_km2": 1884,
+   "population": 1690400,
+   "census_year": 2011,
+   "overview": "Kishanganj is a district of Bihar, with its headquarters at Kishanganj. The district covers about 1,884 square km. At the 2011 Census, its population was about 1,690,400.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "kaimur-bhabua",
+   "name": "Kaimur",
+   "headquarters": "Bhabua",
+   "area_km2": 3363,
+   "population": 1626384,
+   "census_year": 2011,
+   "overview": "Kaimur is a district of Bihar, with its headquarters at Bhabua. The district covers about 3,363 square km. At the 2011 Census, its population was about 1,626,384.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "katihar",
+   "name": "Katihar",
+   "headquarters": "Katihar",
+   "area_km2": 3056,
+   "population": 3071029,
+   "census_year": 2011,
+   "overview": "Katihar is a district of Bihar, with its headquarters at Katihar. The district covers about 3,056 square km. At the 2011 Census, its population was about 3,071,029.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "lakhisarai",
+   "name": "Lakhisarai",
+   "headquarters": "Lakhisarai",
+   "area_km2": 1229,
+   "population": 1000912,
+   "census_year": 2011,
+   "overview": "Lakhisarai is a district of Bihar, with its headquarters at Lakhisarai. The district covers about 1,229 square km. At the 2011 Census, its population was about 1,000,912.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "madhubani",
+   "name": "Madhubani",
+   "headquarters": "Madhubani",
+   "area_km2": 3501,
+   "population": 4487379,
+   "census_year": 2011,
+   "overview": "Madhubani is a district of Bihar, with its headquarters at Madhubani. The district covers about 3,501 square km. At the 2011 Census, its population was about 4,487,379.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "munger",
+   "name": "Munger",
+   "headquarters": "Munger",
+   "area_km2": 1419,
+   "population": 1367765,
+   "census_year": 2011,
+   "overview": "Munger is a district of Bihar, with its headquarters at Munger. The district covers about 1,419 square km. At the 2011 Census, its population was about 1,367,765.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "madhepura",
+   "name": "Madhepura",
+   "headquarters": "Madhepura",
+   "area_km2": 1787,
+   "population": 2001762,
+   "census_year": 2011,
+   "overview": "Madhepura is a district of Bihar, with its headquarters at Madhepura. The district covers about 1,787 square km. At the 2011 Census, its population was about 2,001,762.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "muzaffarpur",
+   "name": "Muzaffarpur",
+   "headquarters": "Muzaffarpur",
+   "area_km2": 3173,
+   "population": 4801062,
+   "census_year": 2011,
+   "overview": "Muzaffarpur is a district of Bihar, with its headquarters at Muzaffarpur. The district covers about 3,173 square km. At the 2011 Census, its population was about 4,801,062.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "nalanda",
+   "name": "Nalanda",
+   "headquarters": "Bihar Sharif",
+   "area_km2": 2354,
+   "population": 2877653,
+   "census_year": 2011,
+   "overview": "Nalanda is a district of Bihar, with its headquarters at Bihar Sharif. The district covers about 2,354 square km. At the 2011 Census, its population was about 2,877,653.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "nawada",
+   "name": "Nawada",
+   "headquarters": "Nawada",
+   "area_km2": 2492,
+   "population": 2219146,
+   "census_year": 2011,
+   "overview": "Nawada is a district of Bihar, with its headquarters at Nawada. The district covers about 2,492 square km. At the 2011 Census, its population was about 2,219,146.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "patna",
+   "name": "Patna",
+   "headquarters": "Patna",
+   "area_km2": 3202,
+   "population": 5838465,
+   "census_year": 2011,
+   "overview": "Patna is a district of Bihar, with its headquarters at Patna. The district covers about 3,202 square km. At the 2011 Census, its population was about 5,838,465.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "purnia",
+   "name": "Purnia",
+   "headquarters": "Purnia",
+   "area_km2": 3228,
+   "population": 3264619,
+   "census_year": 2011,
+   "overview": "Purnia is a district of Bihar, with its headquarters at Purnia. The district covers about 3,228 square km. At the 2011 Census, its population was about 3,264,619.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "rohtas",
+   "name": "Rohtas",
+   "headquarters": "Sasaram",
+   "area_km2": 3850,
+   "population": 2959918,
+   "census_year": 2011,
+   "overview": "Rohtas is a district of Bihar, with its headquarters at Sasaram. The district covers about 3,850 square km. At the 2011 Census, its population was about 2,959,918.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "saharsa",
+   "name": "Saharsa",
+   "headquarters": "Saharsa",
+   "area_km2": 1702,
+   "population": 1900661,
+   "census_year": 2011,
+   "overview": "Saharsa is a district of Bihar, with its headquarters at Saharsa. The district covers about 1,702 square km. At the 2011 Census, its population was about 1,900,661.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "samastipur",
+   "name": "Samastipur",
+   "headquarters": "Samastipur",
+   "area_km2": 2905,
+   "population": 4261566,
+   "census_year": 2011,
+   "overview": "Samastipur is a district of Bihar, with its headquarters at Samastipur. The district covers about 2,905 square km. At the 2011 Census, its population was about 4,261,566.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "sheohar",
+   "name": "Sheohar",
+   "headquarters": "Sheohar",
+   "area_km2": 349,
+   "population": 656246,
+   "census_year": 2011,
+   "overview": "Sheohar is a district of Bihar, with its headquarters at Sheohar. The district covers about 349 square km. At the 2011 Census, its population was about 656,246.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "sheikhpura",
+   "name": "Sheikhpura",
+   "headquarters": "Sheikhpura",
+   "area_km2": 689,
+   "population": 634927,
+   "census_year": 2011,
+   "overview": "Sheikhpura is a district of Bihar, with its headquarters at Sheikhpura. The district covers about 689 square km. At the 2011 Census, its population was about 634,927.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "saran",
+   "name": "Saran",
+   "headquarters": "Chhapra",
+   "area_km2": 2641,
+   "population": 3951862,
+   "census_year": 2011,
+   "overview": "Saran is a district of Bihar, with its headquarters at Chhapra. The district covers about 2,641 square km. At the 2011 Census, its population was about 3,951,862.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "sitamarhi",
+   "name": "Sitamarhi",
+   "headquarters": "Dumra",
+   "area_km2": 2199,
+   "population": 3423574,
+   "census_year": 2011,
+   "overview": "Sitamarhi is a district of Bihar, with its headquarters at Dumra. The district covers about 2,199 square km. At the 2011 Census, its population was about 3,423,574.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "supaul",
+   "name": "Supaul",
+   "headquarters": "Supaul",
+   "area_km2": 2410,
+   "population": 2229076,
+   "census_year": 2011,
+   "overview": "Supaul is a district of Bihar, with its headquarters at Supaul. The district covers about 2,410 square km. At the 2011 Census, its population was about 2,229,076.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "siwan",
+   "name": "Siwan",
+   "headquarters": "Siwan",
+   "area_km2": 2219,
+   "population": 3330464,
+   "census_year": 2011,
+   "overview": "Siwan is a district of Bihar, with its headquarters at Siwan. The district covers about 2,219 square km. At the 2011 Census, its population was about 3,330,464.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "vaishali",
+   "name": "Vaishali",
+   "headquarters": "Hajipur",
+   "area_km2": 2036,
+   "population": 3495021,
+   "census_year": 2011,
+   "overview": "Vaishali is a district of Bihar, with its headquarters at Hajipur. The district covers about 2,036 square km. At the 2011 Census, its population was about 3,495,021.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  },
+  {
+   "slug": "pashchim-champaran",
+   "name": "West Champaran",
+   "headquarters": "Bettiah",
+   "area_km2": 5229,
+   "population": 3935042,
+   "census_year": 2011,
+   "overview": "West Champaran is a district of Bihar, with its headquarters at Bettiah. The district covers about 5,229 square km. At the 2011 Census, its population was about 3,935,042.",
+   "src": [
+    "bihar_list",
+    "bihar_govt"
+   ]
+  }
+ ]
+}

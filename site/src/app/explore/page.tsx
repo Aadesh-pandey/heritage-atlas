@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Shell from "@/components/Shell";
 import SearchList from "@/components/SearchList";
 import { createClient } from "@/lib/supabase/server";
@@ -14,7 +15,8 @@ export default async function Explore() {
   }));
   return (
     <Shell crumbs={[{ label: tr("Home"), href: "/" }, { label: tr("Select country") }]}>
-      <h1 className="mb-4 font-serif text-2xl">{tr("Select your country")}</h1>
+      <h1 className="mb-2 font-serif text-2xl">{tr("Select your country")}</h1>
+      <Link href="/explore/map" className="no-print mb-4 inline-block rounded-lg border border-[#C9A24B] px-3 py-1.5 text-sm">Or explore on the world map</Link>
       {items.length ? <SearchList items={items} placeholder={tr("Search countries")} /> : <p>{tr("Information currently unavailable.")}</p>}
     </Shell>
   );

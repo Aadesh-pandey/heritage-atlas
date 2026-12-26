@@ -1,0 +1,452 @@
+{
+ "state_slug": "maharashtra",
+ "sources": {
+  "mh_list": {
+   "title": "List of districts of Maharashtra",
+   "publisher": "Wikipedia (secondary source)",
+   "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Maharashtra"
+  },
+  "mh_names": {
+   "title": "Ahmednagar district (officially Ahilyanagar district); district names in the Maharashtra district list",
+   "publisher": "Wikipedia (secondary source)",
+   "url": "https://en.wikipedia.org/wiki/Ahmednagar_district"
+  }
+ },
+ "districts": [
+  {
+   "slug": "ahilyanagar",
+   "name": "Ahilyanagar (formerly Ahmednagar)",
+   "headquarters": "Ahilyanagar",
+   "area_km2": 17048,
+   "population": 4543159,
+   "census_year": 2011,
+   "overview": "Ahilyanagar (formerly Ahmednagar) is a district in the Nashik division of Maharashtra, with its headquarters at Ahilyanagar. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 17,048 square km. At the 2011 Census, its population was about 4,543,159.",
+   "src": [
+    "mh_list",
+    "mh_names"
+   ]
+  },
+  {
+   "slug": "akola",
+   "name": "Akola",
+   "headquarters": "Akola",
+   "area_km2": 5428,
+   "population": 1813906,
+   "census_year": 2011,
+   "overview": "Akola is a district in the Amravati division of Maharashtra, with its headquarters at Akola. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 5,428 square km. At the 2011 Census, its population was about 1,813,906.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "amravati",
+   "name": "Amravati",
+   "headquarters": "Amravati",
+   "area_km2": 12235,
+   "population": 2888445,
+   "census_year": 2011,
+   "overview": "Amravati is a district in the Amravati division of Maharashtra, with its headquarters at Amravati. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 12,235 square km. At the 2011 Census, its population was about 2,888,445.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "chhatrapati-sambhajinagar",
+   "name": "Chhatrapati Sambhajinagar (formerly Aurangabad)",
+   "headquarters": "Chhatrapati Sambhajinagar",
+   "area_km2": 10100,
+   "population": 3701282,
+   "census_year": 2011,
+   "overview": "Chhatrapati Sambhajinagar (formerly Aurangabad) is a district in the Aurangabad division of Maharashtra, with its headquarters at Chhatrapati Sambhajinagar. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 10,100 square km. At the 2011 Census, its population was about 3,701,282.",
+   "src": [
+    "mh_list",
+    "mh_names"
+   ]
+  },
+  {
+   "slug": "beed",
+   "name": "Beed",
+   "headquarters": "Beed",
+   "area_km2": 10693,
+   "population": 2585049,
+   "census_year": 2011,
+   "overview": "Beed is a district in the Aurangabad division of Maharashtra, with its headquarters at Beed. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 10,693 square km. At the 2011 Census, its population was about 2,585,049.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "bhandara",
+   "name": "Bhandara",
+   "headquarters": "Bhandara",
+   "area_km2": 3717,
+   "population": 1200334,
+   "census_year": 2011,
+   "overview": "Bhandara is a district in the Nagpur division of Maharashtra, with its headquarters at Bhandara. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 3,717 square km. At the 2011 Census, its population was about 1,200,334.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "buldhana",
+   "name": "Buldhana",
+   "headquarters": "Buldhana",
+   "area_km2": 9661,
+   "population": 2586258,
+   "census_year": 2011,
+   "overview": "Buldhana is a district in the Amravati division of Maharashtra, with its headquarters at Buldhana. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 9,661 square km. At the 2011 Census, its population was about 2,586,258.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "chandrapur",
+   "name": "Chandrapur",
+   "headquarters": "Chandrapur",
+   "area_km2": 11443,
+   "population": 2204307,
+   "census_year": 2011,
+   "overview": "Chandrapur is a district in the Nagpur division of Maharashtra, with its headquarters at Chandrapur. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 11,443 square km. At the 2011 Census, its population was about 2,204,307.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "dhule",
+   "name": "Dhule",
+   "headquarters": "Dhule",
+   "area_km2": 7195,
+   "population": 2050862,
+   "census_year": 2011,
+   "overview": "Dhule is a district in the Nashik division of Maharashtra, with its headquarters at Dhule. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 7,195 square km. At the 2011 Census, its population was about 2,050,862.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "gadchiroli",
+   "name": "Gadchiroli",
+   "headquarters": "Gadchiroli",
+   "area_km2": 14412,
+   "population": 1072942,
+   "census_year": 2011,
+   "overview": "Gadchiroli is a district in the Nagpur division of Maharashtra, with its headquarters at Gadchiroli. It was formed on 26 August 1982. The district covers about 14,412 square km. At the 2011 Census, its population was about 1,072,942.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "gondia",
+   "name": "Gondia",
+   "headquarters": "Gondia",
+   "area_km2": 5234,
+   "population": 1322507,
+   "census_year": 2011,
+   "overview": "Gondia is a district in the Nagpur division of Maharashtra, with its headquarters at Gondia. It was formed on 1 May 1999. The district covers about 5,234 square km. At the 2011 Census, its population was about 1,322,507.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "hingoli",
+   "name": "Hingoli",
+   "headquarters": "Hingoli",
+   "area_km2": 4526,
+   "population": 1177345,
+   "census_year": 2011,
+   "overview": "Hingoli is a district in the Aurangabad division of Maharashtra, with its headquarters at Hingoli. It was formed on 1 May 1999. The district covers about 4,526 square km. At the 2011 Census, its population was about 1,177,345.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "jalgaon",
+   "name": "Jalgaon",
+   "headquarters": "Jalgaon",
+   "area_km2": 11765,
+   "population": 4229917,
+   "census_year": 2011,
+   "overview": "Jalgaon is a district in the Nashik division of Maharashtra, with its headquarters at Jalgaon. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 11,765 square km. At the 2011 Census, its population was about 4,229,917.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "jalna",
+   "name": "Jalna",
+   "headquarters": "Jalna",
+   "area_km2": 7687,
+   "population": 1959046,
+   "census_year": 2011,
+   "overview": "Jalna is a district in the Aurangabad division of Maharashtra, with its headquarters at Jalna. It was formed on 1 May 1981. The district covers about 7,687 square km. At the 2011 Census, its population was about 1,959,046.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "kolhapur",
+   "name": "Kolhapur",
+   "headquarters": "Kolhapur",
+   "area_km2": 7685,
+   "population": 3876001,
+   "census_year": 2011,
+   "overview": "Kolhapur is a district in the Pune division of Maharashtra, with its headquarters at Kolhapur. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 7,685 square km. At the 2011 Census, its population was about 3,876,001.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "latur",
+   "name": "Latur",
+   "headquarters": "Latur",
+   "area_km2": 7157,
+   "population": 2454196,
+   "census_year": 2011,
+   "overview": "Latur is a district in the Aurangabad division of Maharashtra, with its headquarters at Latur. It was formed on 16 August 1982. The district covers about 7,157 square km. At the 2011 Census, its population was about 2,454,196.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "mumbai",
+   "name": "Mumbai City",
+   "headquarters": "Mumbai",
+   "area_km2": 157,
+   "population": 3085411,
+   "census_year": 2011,
+   "overview": "Mumbai City is a district in the Konkan division of Maharashtra, with its headquarters at Mumbai. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 157 square km. At the 2011 Census, its population was about 3,085,411.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "mumbai-suburban",
+   "name": "Mumbai Suburban",
+   "headquarters": "Bandra",
+   "area_km2": 446,
+   "population": 9356962,
+   "census_year": 2011,
+   "overview": "Mumbai Suburban is a district in the Konkan division of Maharashtra, with its headquarters at Bandra. It was formed on 1 October 1990. The district covers about 446 square km. At the 2011 Census, its population was about 9,356,962.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "nagpur",
+   "name": "Nagpur",
+   "headquarters": "Nagpur",
+   "area_km2": 9892,
+   "population": 4653570,
+   "census_year": 2011,
+   "overview": "Nagpur is a district in the Nagpur division of Maharashtra, with its headquarters at Nagpur. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 9,892 square km. At the 2011 Census, its population was about 4,653,570.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "nanded",
+   "name": "Nanded",
+   "headquarters": "Nanded",
+   "area_km2": 10528,
+   "population": 3361292,
+   "census_year": 2011,
+   "overview": "Nanded is a district in the Aurangabad division of Maharashtra, with its headquarters at Nanded. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 10,528 square km. At the 2011 Census, its population was about 3,361,292.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "nandurbar",
+   "name": "Nandurbar",
+   "headquarters": "Nandurbar",
+   "area_km2": 5955,
+   "population": 1648295,
+   "census_year": 2011,
+   "overview": "Nandurbar is a district in the Nashik division of Maharashtra, with its headquarters at Nandurbar. It was formed on 1 July 1998. The district covers about 5,955 square km. At the 2011 Census, its population was about 1,648,295.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "nashik",
+   "name": "Nashik",
+   "headquarters": "Nashik",
+   "area_km2": 15582,
+   "population": 6107187,
+   "census_year": 2011,
+   "overview": "Nashik is a district in the Nashik division of Maharashtra, with its headquarters at Nashik. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 15,582 square km. At the 2011 Census, its population was about 6,107,187.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "dharashiv",
+   "name": "Dharashiv (formerly Osmanabad)",
+   "headquarters": "Dharashiv",
+   "area_km2": 7569,
+   "population": 1657576,
+   "census_year": 2011,
+   "overview": "Dharashiv (formerly Osmanabad) is a district in the Aurangabad division of Maharashtra, with its headquarters at Dharashiv. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 7,569 square km. At the 2011 Census, its population was about 1,657,576.",
+   "src": [
+    "mh_list",
+    "mh_names"
+   ]
+  },
+  {
+   "slug": "palghar",
+   "name": "Palghar",
+   "headquarters": "Palghar",
+   "area_km2": 5344,
+   "population": 2990116,
+   "census_year": 2011,
+   "overview": "Palghar is a district in the Konkan division of Maharashtra, with its headquarters at Palghar. It was formed on 1 August 2014. The district covers about 5,344 square km. At the 2011 Census, its population was about 2,990,116.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "parbhani",
+   "name": "Parbhani",
+   "headquarters": "Parbhani",
+   "area_km2": 6251,
+   "population": 1836086,
+   "census_year": 2011,
+   "overview": "Parbhani is a district in the Aurangabad division of Maharashtra, with its headquarters at Parbhani. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 6,251 square km. At the 2011 Census, its population was about 1,836,086.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "pune",
+   "name": "Pune",
+   "headquarters": "Pune",
+   "area_km2": 15643,
+   "population": 9429408,
+   "census_year": 2011,
+   "overview": "Pune is a district in the Pune division of Maharashtra, with its headquarters at Pune. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 15,643 square km. At the 2011 Census, its population was about 9,429,408.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "raigad",
+   "name": "Raigad",
+   "headquarters": "Alibag",
+   "area_km2": 7152,
+   "population": 2634200,
+   "census_year": 2011,
+   "overview": "Raigad is a district in the Konkan division of Maharashtra, with its headquarters at Alibag. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 7,152 square km. At the 2011 Census, its population was about 2,634,200.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "ratnagiri",
+   "name": "Ratnagiri",
+   "headquarters": "Ratnagiri",
+   "area_km2": 8208,
+   "population": 1615069,
+   "census_year": 2011,
+   "overview": "Ratnagiri is a district in the Konkan division of Maharashtra, with its headquarters at Ratnagiri. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 8,208 square km. At the 2011 Census, its population was about 1,615,069.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "sangli",
+   "name": "Sangli",
+   "headquarters": "Sangli",
+   "area_km2": 8578,
+   "population": 2822143,
+   "census_year": 2011,
+   "overview": "Sangli is a district in the Pune division of Maharashtra, with its headquarters at Sangli. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 8,578 square km. At the 2011 Census, its population was about 2,822,143.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "satara",
+   "name": "Satara",
+   "headquarters": "Satara",
+   "area_km2": 10480,
+   "population": 3003741,
+   "census_year": 2011,
+   "overview": "Satara is a district in the Pune division of Maharashtra, with its headquarters at Satara. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 10,480 square km. At the 2011 Census, its population was about 3,003,741.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "sindhudurg",
+   "name": "Sindhudurg",
+   "headquarters": "Oros",
+   "area_km2": 5207,
+   "population": 849651,
+   "census_year": 2011,
+   "overview": "Sindhudurg is a district in the Konkan division of Maharashtra, with its headquarters at Oros. It was formed on 1 May 1981. The district covers about 5,207 square km. At the 2011 Census, its population was about 849,651.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "solapur",
+   "name": "Solapur",
+   "headquarters": "Solapur",
+   "area_km2": 14895,
+   "population": 4317756,
+   "census_year": 2011,
+   "overview": "Solapur is a district in the Pune division of Maharashtra, with its headquarters at Solapur. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 14,895 square km. At the 2011 Census, its population was about 4,317,756.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "thane",
+   "name": "Thane",
+   "headquarters": "Thane",
+   "area_km2": 4214,
+   "population": 8070032,
+   "census_year": 2011,
+   "overview": "Thane is a district in the Konkan division of Maharashtra, with its headquarters at Thane. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 4,214 square km. At the 2011 Census, its population was about 8,070,032.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "wardha",
+   "name": "Wardha",
+   "headquarters": "Wardha",
+   "area_km2": 6310,
+   "population": 1300774,
+   "census_year": 2011,
+   "overview": "Wardha is a district in the Nagpur division of Maharashtra, with its headquarters at Wardha. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 6,310 square km. At the 2011 Census, its population was about 1,300,774.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "washim",
+   "name": "Washim",
+   "headquarters": "Washim",
+   "area_km2": 5150,
+   "population": 1197160,
+   "census_year": 2011,
+   "overview": "Washim is a district in the Amravati division of Maharashtra, with its headquarters at Washim. It was formed on 1 July 1998. The district covers about 5,150 square km. At the 2011 Census, its population was about 1,197,160.",
+   "src": [
+    "mh_list"
+   ]
+  },
+  {
+   "slug": "yavatmal",
+   "name": "Yavatmal",
+   "headquarters": "Yavatmal",
+   "area_km2": 13582,
+   "population": 2772348,
+   "census_year": 2011,
+   "overview": "Yavatmal is a district in the Amravati division of Maharashtra, with its headquarters at Yavatmal. It is one of the 26 districts that Maharashtra had when the state was formed on 1 May 1960. The district covers about 13,582 square km. At the 2011 Census, its population was about 2,772,348.",
+   "src": [
+    "mh_list"
+   ]
+  }
+ ]
+}
